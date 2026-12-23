@@ -21,7 +21,7 @@ using StationInvaders.Integration;
 using StationInvaders.VenusSkybox;
 using StationInvaders.UI;
 
-/// <summary>Assembles the Vertical Slice scene of Station Invaders (T-000825).</summary>
+/// <summary>Assembles the Vertical Slice scene of Station Invaders.</summary>
 public static class VerticalSliceBuilder
 {
     public const string ScenePath = "Assets/Scenes/VerticalSlice.unity";
@@ -200,7 +200,7 @@ public static class VerticalSliceBuilder
         }
 
         // Venus atmosphere sphere of the exterior export: its FBX material lost the cloud texture
-        // (black base, white emission). Use an unlit material with the Venus cloud texture of T-000824.
+        // (black base, white emission). Use an unlit material with the Venus cloud texture.
         var atmos = FindDeep(ext.transform, "SM_Exterior_Backdrop_Venus_Atmosphere_01");
         if (atmos != null)
         {

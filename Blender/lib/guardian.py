@@ -1,4 +1,4 @@
-"""Static CP-04 from T-000810. Keep the original rig and eight finishes out of the nave."""
+"""Static CP-04. Keep the original rig and eight finishes out of the nave."""
 from .kit import Batch, PROP, ROOT, V, X, Y, Z, G, S, R, E, bpy, rot
 
 PIP = ROOT.parent/"Assets/Models/Characters/Pip/Pip_Guardian.blend"

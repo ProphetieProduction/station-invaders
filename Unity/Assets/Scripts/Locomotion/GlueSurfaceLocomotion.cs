@@ -6,7 +6,7 @@ namespace StationInvaders.Locomotion
     public enum GlueLocomotionState { Attached, Flying, Reattaching }
 
     /// <summary>
-    /// Locomotion of the 6 cm glue (T-000817).
+    /// Locomotion of the 6 cm glue.
     /// Attached: slow, smooth crawl stuck to floors, walls and ceilings (360° adhesion). Concave edges
     /// (floor to wall) are climbed when the glue pushes into them; convex edges (over a rim) are wrapped.
     /// Flying: dynamic throw across the nave. Hold to charge (hop 0.6 m/s up to great 4.5 m/s), release to launch

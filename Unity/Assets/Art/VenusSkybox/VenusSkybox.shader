@@ -1,4 +1,4 @@
-// Station Invaders - Venus cloud skybox, T-000824.
+// Station Invaders - Venus cloud skybox.
 // Panoramic (equirectangular) skybox: ONE texture sample per pixel, no volumetrics.
 // Optional very slow drift around the vertical axis and a slow brightness breathing
 // (cloud thickness), never a day/night cycle. Both are driven by VenusSkyEnvironment.

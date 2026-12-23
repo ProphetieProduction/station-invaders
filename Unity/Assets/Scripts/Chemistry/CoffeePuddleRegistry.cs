@@ -5,7 +5,7 @@ using UnityEngine;
 namespace StationInvaders.Chemistry
 {
     /// <summary>
-    /// Public list of the coffee puddles currently in the scene (T-000820).
+    /// Public list of the coffee puddles currently in the scene.
     /// Read-only for other systems: enumerate <see cref="ActivePuddles"/>, or subscribe to
     /// <see cref="PuddleAdded"/> and <see cref="PuddleRemoved"/>. At most 6 puddles exist at once
     /// (PICO budget, level design section 15).

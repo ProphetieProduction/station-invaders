@@ -1,4 +1,4 @@
-# Station Invaders - kit de props 3D vie et science Terminus 2049 (T-000814)
+# Station Invaders - kit de props 3D vie et science Terminus 2049
 # Script Blender reproductible, headless :
 #   blender -b --factory-startup -P build_station_kit.py
 # Produit dans ce dossier : StationKit.blend, StationKit.glb, StationKit.fbx,
@@ -1253,7 +1253,7 @@ def main():
     board = np.ones((H, W, 4), np.float32)
     board[:, :, :3] = np.array([0.16, 0.14, 0.12], np.float32)
     draw_text(board, "STATION INVADERS - KIT DE PROPS VIE ET SCIENCE - TERMINUS 2049", 40, 30, 6, (0.93, 0.88, 0.78))
-    draw_text(board, "T-000814  -  1 UNITE = 1 M  -  LOW-POLY VR", 40, 82, 3, (0.75, 0.66, 0.52))
+    draw_text(board, "1 UNITE = 1 M  -  LOW-POLY VR", 40, 82, 3, (0.75, 0.66, 0.52))
     captions = {
         "Prop_CoffeeStation": "PROP-COFFEESTATION  STATION A CAFE ET TASSES",
         "Prop_CoffeePuddle": "PROP-COFFEEPUDDLE  FLAQUES DE CAFE",

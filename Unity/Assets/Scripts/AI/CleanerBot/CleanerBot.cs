@@ -19,8 +19,8 @@ namespace StationInvaders.CleanerBot
     }
 
     /// <summary>
-    /// Behaviour of the magnetic cleaner robot, the comic nemesis of the glue (T-000821).
-    /// Patrols on surfaces, goes to a detected coffee puddle (read through CoffeePuddleRegistry, T-000820),
+    /// Behaviour of the magnetic cleaner robot, the comic nemesis of the glue.
+    /// Patrols on surfaces, goes to a detected coffee puddle (read through CoffeePuddleRegistry),
     /// notices the glue in the open, warns before sucking (telegraph), sucks, and spits a caught glue
     /// further away. The glue can escape by crawling out of the suction cone, flattening, camouflaging
     /// or hiding. A charged glue that touches the robot short-circuits it for a few seconds.

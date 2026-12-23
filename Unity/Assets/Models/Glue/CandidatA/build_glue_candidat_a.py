@@ -1,4 +1,4 @@
-# Glue venusienne - Candidat A (organique bioluminescent) - T-000807
+# Glue venusienne - Candidat A (organique bioluminescent)
 # Rejouable : "C:\Program Files\Blender Foundation\Blender 5.2\blender.exe" -b --factory-startup --python-exit-code 1 -P build_glue_candidat_a.py
 # Produit dans ce dossier : Glue_CandidatA.blend, Glue_CandidatA.glb, Glue_CandidatA.fbx,
 #   renders/candidatA-{repos,gonfle,ecrase}.png, renders/candidatA-planche.png, renders/mesures.json

@@ -3,7 +3,7 @@ using UnityEngine;
 namespace StationInvaders.CleanerBot
 {
     /// <summary>
-    /// Placeholder look and readable state cues of the magnetic cleaner robot (T-000821).
+    /// Placeholder look and readable state cues of the magnetic cleaner robot.
     /// The 3D model (the cleaner robot model, disc about 0.45 m across, 0.15 m high) is another task:
     /// this builds a plain disc, a front brush, magnets underneath and a status light, without any logo.
     /// The status light colour and blink tell the state; an optional label shows the state name in the test scene.

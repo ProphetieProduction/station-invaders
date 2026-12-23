@@ -1,4 +1,4 @@
-# build_voices.py — Station Invaders voice pack (T-000815)
+# build_voices.py — Station Invaders voice pack
 # Procedural synthesis only: no samples, no recorded voice, no third-party bank.
 # Run with Blender's bundled Python (numpy included):
 #   & "C:\Program Files\Blender Foundation\Blender 5.2\5.2\python\bin\python.exe" build_voices.py

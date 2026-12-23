@@ -1,5 +1,5 @@
 # Robot nettoyeur magnetique - Station Invaders
-# T-000811 - staging Assets/Models/Props/CleanerBot/
+# Staging Assets/Models/Props/CleanerBot/
 #
 # Script Blender reproductible (Blender 5.2 LTS, headless) :
 #   blender -b --factory-startup -P build_cleaner_bot.py

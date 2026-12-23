@@ -9,7 +9,7 @@ namespace StationInvaders.Integration
     public enum SlicePhase { IntroNuages, IntroTransport, Libre, PetitLibere }
 
     /// <summary>
-    /// Slice loop (T-000825), no text: the glue arrives in the sample-collection airlock, sees the crew
+    /// Slice loop, no text: the glue arrives in the sample-collection airlock, sees the crew
     /// carry the sample pod with its young to the Halden lab and lock it in R-12, then plays freely.
     /// R-12 opens when the charged glue discharges into its lock (LockedDoor + ChargeReceiver);
     /// the young is then freed. End of slice.

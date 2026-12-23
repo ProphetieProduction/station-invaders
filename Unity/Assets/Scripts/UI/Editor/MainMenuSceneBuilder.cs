@@ -12,7 +12,7 @@ using StationInvaders.UI;
 
 namespace StationInvaders.UI.EditorTools
 {
-    /// <summary>Builds the MainMenu and Chapter1 scenes and the UI prefabs (T-000823). Re-runnable.</summary>
+    /// <summary>Builds the MainMenu and Chapter1 scenes and the UI prefabs. Re-runnable.</summary>
     public static class MainMenuSceneBuilder
     {
         const string MenuScene = "Assets/Scenes/MainMenu.unity";

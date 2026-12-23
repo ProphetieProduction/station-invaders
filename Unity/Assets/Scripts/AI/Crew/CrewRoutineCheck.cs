@@ -223,7 +223,7 @@ namespace StationInvaders.Crew
         {
             if (fatal != null) failures.Add(fatal);
             var sb = new StringBuilder();
-            sb.AppendLine("Crew routine check (T-000822) - " + (failures.Count == 0 ? "PASS" : "FAIL"));
+            sb.AppendLine("Crew routine check - " + (failures.Count == 0 ? "PASS" : "FAIL"));
             sb.AppendLine("Unity " + Application.unityVersion);
             foreach (var f in failures) sb.AppendLine("FAIL " + f);
             sb.AppendLine();

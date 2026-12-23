@@ -5,7 +5,7 @@ using UnityEngine;
 using StationInvaders.Chemistry;
 
 /// <summary>
-/// Builds the chemistry test scene (T-000820): coffee cup, electrical node (Prop_ElecNode), locked door.
+/// Builds the chemistry test scene: coffee cup, electrical node (Prop_ElecNode), locked door.
 /// Unity.exe -batchmode -quit -projectPath &lt;Unity folder&gt; -executeMethod ChemistryTestSceneBuilder.Build -logFile Logs/chemistry-build.log
 /// Does not touch EditorBuildSettings, BootTest or any other scene.
 /// </summary>

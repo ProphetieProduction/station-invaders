@@ -9,7 +9,7 @@ using UnityEngine.InputSystem.XR;
 using UnityEngine.Rendering;
 using StationInvaders.Locomotion;
 
-/// <summary>Builds the locomotion test scene (T-000817) and builds an Android APK of it for the PICO emulator.</summary>
+/// <summary>Builds the locomotion test scene and builds an Android APK of it for the PICO emulator.</summary>
 public static class LocomotionTestSetup
 {
     const string ScenePath = "Assets/Scenes/LocomotionTest.unity";

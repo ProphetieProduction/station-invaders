@@ -1,4 +1,4 @@
-﻿// Station Invaders - glue gelatineuse venusienne (nuage creme-peche translucide). T-000825.
+﻿// Station Invaders - glue gelatineuse venusienne (nuage creme-peche translucide).
 Shader "StationInvaders/GlueSquishy"
 {
     Properties

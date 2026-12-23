@@ -3,7 +3,7 @@ using UnityEngine;
 namespace StationInvaders.CleanerBot
 {
     /// <summary>
-    /// Magnetic surface motor of the cleaner robot (T-000821).
+    /// Magnetic surface motor of the cleaner robot.
     /// The robot stays glued to the surface under it (floor, wall, catwalk, vault) and keeps its up
     /// along the surface normal. It drives toward a goal on the same surface, or toward the edge where
     /// the goal surface meets the current one, then turns onto the new surface (floor to wall, wall to floor).

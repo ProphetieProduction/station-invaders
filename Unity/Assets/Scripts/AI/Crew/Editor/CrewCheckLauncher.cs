@@ -3,7 +3,7 @@ using UnityEditor.SceneManagement;
 using UnityEngine;
 
 /// <summary>
-/// Runs the crew test scene in play mode for the automatic check (T-000822).
+/// Runs the crew test scene in play mode for the automatic check.
 /// Unity.exe -batchmode -projectPath &lt;Unity folder&gt; -executeMethod CrewCheckLauncher.Run -crewCheck -logFile Logs/crew-check.log
 /// CrewRoutineCheck writes the report and quits play mode and the editor.
 /// </summary>

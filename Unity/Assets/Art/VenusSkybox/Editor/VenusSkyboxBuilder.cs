@@ -10,7 +10,7 @@ using UnityEngine.Rendering.Universal;
 using StationInvaders.VenusSkybox;
 
 /// <summary>
-/// Builds the Venus skybox assets, lighting profiles, URP mobile VR profile, test scene and PNG captures (T-000824).
+/// Builds the Venus skybox assets, lighting profiles, URP mobile VR profile, test scene and PNG captures.
 /// Unity.exe -batchmode -quit -projectPath &lt;Unity folder&gt; -executeMethod VenusSkyboxBuilder.Build -logFile Logs/venus-skybox-build.log
 /// Writes only inside Assets/Art/VenusSkybox/. Does not touch Blender/, Docs/, settings of the socle or other scenes.
 /// </summary>
@@ -298,7 +298,7 @@ public static class VenusSkyboxBuilder
     {
         var scene = EditorSceneManager.NewScene(NewSceneSetup.EmptyScene, NewSceneMode.Single);
 
-        // Placeholder of the great nave (24 x 14 x 12 m, +Y toward the bay) until the nave of T-000804 arrives.
+        // Placeholder of the great nave (24 x 14 x 12 m, +Y toward the bay) until the nave arrives.
         var root = new GameObject("Placeholder_Nef_EnAttente_T000804");
         var t = root.transform;
         Box("SM_Placeholder_Floor", t, new Vector3(0, -0.1f, 0), new Vector3(24, 0.2f, 14), mats["graphite"]);
@@ -334,7 +334,7 @@ public static class VenusSkyboxBuilder
         rubberSphere.transform.localPosition = new Vector3(0.6f, 0.5f, 1.2f);
         rubberSphere.GetComponent<MeshRenderer>().sharedMaterial = mats["ivory"];
 
-        // Anchor where the nave of T-000804 will be placed (origin at the centre of the floor).
+        // Anchor where the nave will be placed (origin at the centre of the floor).
         var anchor = new GameObject("Anchor_Nef_T000804");
         anchor.transform.position = Vector3.zero;
 
@@ -412,7 +412,7 @@ public static class VenusSkyboxBuilder
         DynamicGI.UpdateEnvironment();
         var env = UnityEngine.Object.FindFirstObjectByType<VenusSkyEnvironment>();
         var sb = new StringBuilder();
-        sb.AppendLine("VenusSkybox captures - T-000824 - " + DateTime.Now.ToString("yyyy-MM-dd HH:mm"));
+        sb.AppendLine("VenusSkybox captures - " + DateTime.Now.ToString("yyyy-MM-dd HH:mm"));
         string[] cams = { "Cam_Baie_CommeRef07", "Cam_Ciel_Bas", "Cam_Ciel_Horizon", "Cam_Ciel_Haut", "Cam_Interieur_LumiereChaude" };
         string[] outs = { "capture-01-baie-comme-ref07.png", "capture-02-ciel-bas-billows.png", "capture-03-ciel-horizon.png", "capture-04-ciel-haut-bandes.png", "capture-05-interieur-lumiere-chaude.png" };
         env.ApplyWatch(VenusWatch.Travail);

@@ -3,8 +3,8 @@ using UnityEngine;
 namespace StationInvaders.Chemistry
 {
     /// <summary>
-    /// Public view of one coffee puddle left by the glue (T-000820).
-    /// Other systems (for example the magnetic cleaner robot, T-000821) read puddles only through this
+    /// Public view of one coffee puddle left by the glue.
+    /// Other systems (for example the magnetic cleaner robot) read puddles only through this
     /// interface and through <see cref="CoffeePuddleRegistry"/>; they never need the concrete component.
     /// </summary>
     public interface ICoffeePuddle

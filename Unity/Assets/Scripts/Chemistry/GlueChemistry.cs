@@ -5,7 +5,7 @@ using UnityEngine;
 namespace StationInvaders.Chemistry
 {
     /// <summary>
-    /// Chemistry of the 6 cm glue (T-000820): coffee and electric charge.
+    /// Chemistry of the 6 cm glue: coffee and electric charge.
     ///
     /// Coffee (level design v3, section 9.5): absorbing coffee grows the glue slightly (+20 %) and gives a
     /// speed boost (about x1.5 for about 15 s). While boosted, the glue leaves coffee puddles behind it.
@@ -15,10 +15,10 @@ namespace StationInvaders.Chemistry
     /// leaks slowly (limited in time). Touching a receiver (door lock, access panel) discharges it:
     /// a full enough discharge opens the access or short-circuits the target.
     ///
-    /// Speed: <see cref="SpeedMultiplier"/> is the value other systems read. When the locomotion of T-000817
+    /// Speed: <see cref="SpeedMultiplier"/> is the value other systems read. When the locomotion
     /// (GlueSurfaceLocomotion, public field speedMultiplier) is on the same object, it is driven from here
     /// without editing that task's files. If another system also writes speedMultiplier, they must be combined
-    /// at assembly time (T-000825).
+    /// at assembly time.
     /// </summary>
     public class GlueChemistry : MonoBehaviour
     {

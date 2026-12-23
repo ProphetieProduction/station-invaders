@@ -1,4 +1,4 @@
-# T-000812 - Astronaute Terminus 2049 : modèle de base riggé, 3 variantes de tenue, 6 animations de routine.
+# Astronaute Terminus 2049 : modèle de base riggé, 3 variantes de tenue, 6 animations de routine.
 # Blender 5.2 LTS, mode arrière-plan :
 #   blender --background --factory-startup --python build_astronaut.py
 # Produit, dans ce dossier : Astronaut.blend, Astronaut_<Variante>.glb/.fbx, renders/*.png, checks.json.
@@ -530,7 +530,7 @@ def main():
     lengths = animate(rig)
     cam, floor, bg = setup_scene()
 
-    report = {"task": "T-000812", "blender": bpy.app.version_string, "variants": {}, "animations": lengths}
+    report = {"task": "astronaut", "blender": bpy.app.version_string, "variants": {}, "animations": lengths}
     for v, o in chars.items():
         o.modifiers.new("Triangulate", 'TRIANGULATE')
     bpy.context.view_layer.update()

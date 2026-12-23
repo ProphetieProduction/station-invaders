@@ -6,7 +6,7 @@ using UnityEngine.InputSystem;
 namespace StationInvaders.Chemistry
 {
     /// <summary>
-    /// Simple keyboard driver for the chemistry test scene only (the locomotion belongs to T-000817).
+    /// Simple keyboard driver for the chemistry test scene only (the locomotion is handled elsewhere).
     /// Arrows or WASD move the glue on the floor; E discharges into a nearby receiver.
     /// Does nothing while the automatic check drives the glue.
     /// </summary>

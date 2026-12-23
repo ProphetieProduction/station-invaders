@@ -13,7 +13,7 @@ using StationInvaders.Locomotion;
 namespace StationInvaders.UI.EditorTools
 {
     /// <summary>
-    /// Play-mode check of the main menu (T-000823). Launch WITHOUT -quit:
+    /// Play-mode check of the main menu. Launch WITHOUT -quit:
     /// Unity.exe -batchmode -projectPath Unity -executeMethod StationInvaders.UI.EditorTools.MainMenuCheck.Run -logFile Logs/ui-check.log
     /// </summary>
     [InitializeOnLoad]

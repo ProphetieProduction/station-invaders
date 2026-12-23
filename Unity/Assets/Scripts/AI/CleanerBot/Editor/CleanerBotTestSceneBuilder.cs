@@ -6,7 +6,7 @@ using StationInvaders.CleanerBot;
 using StationInvaders.Crew;
 
 /// <summary>
-/// Builds the cleaner robot test scene (T-000821): floor, back wall and ceiling plate for the magnetic rounds,
+/// Builds the cleaner robot test scene: floor, back wall and ceiling plate for the magnetic rounds,
 /// patrol waypoints, a placeholder glue and the placeholder robot Prop_CleanerBot (generic, no logo).
 /// Unity.exe -batchmode -quit -projectPath &lt;Unity folder&gt; -executeMethod CleanerBotTestSceneBuilder.Build -logFile Logs/cleanerbot-build.log
 /// Does not touch EditorBuildSettings, BootTest or any other scene.

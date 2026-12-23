@@ -10,7 +10,7 @@ using StationInvaders.Integration;
 using StationInvaders.Chemistry;
 using StationInvaders.Locomotion;
 
-/// <summary>Inspection, captures and play-mode check of the Vertical Slice scene (T-000825).</summary>
+/// <summary>Inspection, captures and play-mode check of the Vertical Slice scene.</summary>
 public static class VerticalSliceCheck
 {
     const string ScenePath = "Assets/Scenes/VerticalSlice.unity";

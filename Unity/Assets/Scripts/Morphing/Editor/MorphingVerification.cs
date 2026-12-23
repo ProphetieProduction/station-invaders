@@ -9,7 +9,7 @@ using StationInvaders.Morphing;
 namespace StationInvaders.Morphing.EditorTools
 {
     /// <summary>
-    /// Vérification de T-000818 en mode Play (batchmode) :
+    /// Vérification en mode Play (batchmode) :
     /// Unity.exe -batchmode -executeMethod StationInvaders.Morphing.EditorTools.MorphingVerification.Run -morphingReport <fichier>
     /// Contrôle : shape keys pilotées, gonfler fait monter et flotter, dégonfler fait redescendre,
     /// au repos la fente calibrée bloque, aplatie la glue passe, le reflet RF déclenche un sursaut visible et bref,

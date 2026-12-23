@@ -5,10 +5,10 @@ using StationInvaders.Morphing;
 namespace StationInvaders.CleanerBot
 {
     /// <summary>
-    /// View of the glue for the magnetic cleaner robot (T-000821). Put it on the glue root.
+    /// View of the glue for the magnetic cleaner robot. Put it on the glue root.
     /// Reads the existing glue components when they are present, without changing them:
-    /// GluePresence (crew, T-000822) tells whether the glue is in the open,
-    /// GlueMorphController (T-000818) tells whether it is flattened or camouflaged.
+    /// GluePresence (crew) tells whether the glue is in the open,
+    /// GlueMorphController tells whether it is flattened or camouflaged.
     /// </summary>
     public class CleanerBotGlueTarget : MonoBehaviour
     {

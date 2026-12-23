@@ -9,7 +9,7 @@ using StationInvaders.CleanerBot;
 namespace StationInvaders.Integration
 {
     /// <summary>
-    /// Assembly glue (T-000825) between the glue systems delivered by separate tasks.
+    /// Assembly glue between the glue systems delivered by separate tasks.
     /// It does not rewrite any system: it only feeds inputs and combines outputs.
     /// - Morphing input (keyboard fallback: G inflate, F flatten, C camouflage, T reset, Z/X twist).
     /// - speedMultiplier = coffee boost (GlueChemistry) x refuge vitality (GlueVitality).

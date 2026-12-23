@@ -1,4 +1,4 @@
-# Venus cloud skybox generator (T-000824, revision after refusal).
+# Venus cloud skybox generator (revision after refusal).
 # Usage: python generate_venus_skybox.py 2048 VenusClouds_Equirect_2048.png
 # Needs numpy, Pillow, scipy, numba.
 # Lower hemisphere: ray-marched heightfield of a cumulus deck seen from above
@@ -275,7 +275,7 @@ if __name__ == "__main__":
     pitch_for_bay(OUT)
 
 
-# --- Revision after the second refusal (T-000824) -----------------------------
+# --- Revision after the second refusal -----------------------------
 # The bay camera Cam_Baie_CommeRef07 looks slightly down (about -9 deg) with a
 # 58 deg vertical field: through the opening it sees elevations from about
 # -38 to +20 deg, so the upper part of the bay showed the banded ceiling above

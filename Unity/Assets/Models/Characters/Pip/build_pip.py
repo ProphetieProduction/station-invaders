@@ -1,6 +1,6 @@
-# build_pip.py — Pip, Comp Guardian (CP-04) de la station (Station Invaders, T-000810)
+# build_pip.py — Pip, Comp Guardian (CP-04) de la station (Station Invaders)
 # Rejouable : "C:\Program Files\Blender Foundation\Blender 5.2\blender.exe" -b --factory-startup --python-exit-code 1 -P build_pip.py
-# 1 unite = 1 m, Z en haut, avant (camera/visage) = +Y, comme le Char_Pip_Guardian de la nef (T-000804).
+# 1 unite = 1 m, Z en haut, avant (camera/visage) = +Y, comme le Char_Pip_Guardian de la nef.
 import bpy, bmesh, math, os, json, struct
 from mathutils import Vector, Matrix
 

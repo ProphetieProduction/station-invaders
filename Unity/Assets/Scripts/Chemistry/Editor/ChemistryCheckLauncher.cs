@@ -3,7 +3,7 @@ using UnityEditor.SceneManagement;
 using UnityEngine;
 
 /// <summary>
-/// Opens the chemistry test scene in play mode for the automatic check (T-000820).
+/// Opens the chemistry test scene in play mode for the automatic check.
 /// Unity.exe -batchmode -projectPath &lt;Unity folder&gt; -executeMethod ChemistryCheckLauncher.Run -chemistryCheck -logFile Logs/chemistry-check.log
 /// ChemistryCheck writes the report and quits the editor.
 /// </summary>

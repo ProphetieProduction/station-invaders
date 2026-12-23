@@ -10,7 +10,7 @@ using StationInvaders.Chemistry;
 namespace StationInvaders.CleanerBot
 {
     /// <summary>
-    /// Automatic check of the cleaner robot test scene, enabled only by -cleanerBotCheck (T-000821).
+    /// Automatic check of the cleaner robot test scene, enabled only by -cleanerBotCheck.
     /// 1. patrol: the robot visits floor waypoints, climbs the back wall, drives along it and comes back down;
     /// 2. coffee puddle: a puddle appears, the robot leaves its round, reaches it, sucks it up and resumes;
     /// 3. glue escape: the glue is noticed, the robot warns, the glue crawls out of the cone and escapes;
@@ -258,7 +258,7 @@ namespace StationInvaders.CleanerBot
         {
             if (fatal != null) failures.Add(fatal);
             var sb = new StringBuilder();
-            sb.AppendLine("Cleaner bot check (T-000821) - " + (failures.Count == 0 ? "PASS" : "FAIL"));
+            sb.AppendLine("Cleaner bot check - " + (failures.Count == 0 ? "PASS" : "FAIL"));
             sb.AppendLine("Unity " + Application.unityVersion);
             foreach (var f in failures) sb.AppendLine("FAIL " + f);
             sb.AppendLine();

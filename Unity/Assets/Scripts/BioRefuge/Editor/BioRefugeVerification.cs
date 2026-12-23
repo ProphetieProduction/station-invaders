@@ -10,7 +10,7 @@ using StationInvaders.BioRefuge;
 namespace StationInvaders.BioRefuge.EditorTools
 {
     /// <summary>
-    /// Vérification de T-000819 en mode Play (batchmode) :
+    /// Vérification en mode Play (batchmode) :
     /// Unity.exe -batchmode -executeMethod StationInvaders.BioRefuge.EditorTools.BioRefugeVerification.Run -bioRefugeReport <fichier>
     /// Contrôle : énergie stable dans l'aura, baisse dehors, plante-relais, aura qui suit l'humain factice, aucun HUD.
     /// </summary>

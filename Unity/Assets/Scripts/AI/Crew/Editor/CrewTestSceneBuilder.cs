@@ -5,7 +5,7 @@ using UnityEngine;
 using StationInvaders.Crew;
 
 /// <summary>
-/// Builds the crew schedule asset and the crew test scene with dummy points of interest (T-000822).
+/// Builds the crew schedule asset and the crew test scene with dummy points of interest.
 /// Unity.exe -batchmode -projectPath &lt;Unity folder&gt; -executeMethod CrewTestSceneBuilder.Build -logFile Logs/crew-build.log
 /// Does not touch EditorBuildSettings, BootTest or any other scene.
 /// </summary>

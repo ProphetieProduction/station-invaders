@@ -11,7 +11,7 @@ namespace StationInvaders.VenusSkybox
     }
 
     /// <summary>
-    /// Drives the Venus sky and the warm bay light for Station Invaders (T-000824).
+    /// Drives the Venus sky and the warm bay light for Station Invaders.
     /// - Assigns the Venus skybox material to RenderSettings and uses it as the ambient source.
     /// - Slowly drifts the clouds and makes the bay light breathe (cloud thickness, distant luminous storms),
     ///   never a fake sunrise or sunset (level design v3, section 3).
