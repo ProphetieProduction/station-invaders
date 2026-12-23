@@ -47,6 +47,9 @@ station-invaders/
 ├── Docs/
 │   ├── BRIEF.md               project brief
 │   ├── station-invaders-level-design.md   level design of the nave (v3)
+│   ├── methode-level-design-modulaire.md  modular level design method
+│   ├── blob-squishy-architecture.md       research on the soft Venusian glue
+│   ├── station-invaders-astra-blender-prompt.md  Blender prompt for the nave
 │   └── refs/                  reference images
 ├── Blender/                   nave source: build scripts, .blend file and FBX/GLB exports
 └── Unity/                     Unity 6 project (scenes, scripts, models, audio)
@@ -60,6 +63,9 @@ No public build is available yet. `Unity/README.md` describes the Unity project 
 
 - [Project brief](Docs/BRIEF.md)
 - [Level design v3](Docs/station-invaders-level-design.md) (in French)
+- [Modular level design method](Docs/methode-level-design-modulaire.md) (in French)
+- [Soft glue research](Docs/blob-squishy-architecture.md) (in French)
+- [Blender prompt for the nave](Docs/station-invaders-astra-blender-prompt.md) (in French)
 - [Vertical slice integration](Unity/Integration.md) (in French)
 
 ## Branding
