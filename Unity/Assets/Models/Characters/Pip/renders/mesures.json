@@ -1,0 +1,111 @@
+{
+  "triangles": 4596,
+  "triangles_par_objet": {
+    "Pip_Shell": 960,
+    "Pip_Core": 360,
+    "Pip_Face": 308,
+    "Pip_FaceRim": 384,
+    "Pip_EquatorTrim": 720,
+    "Pip_Camera": 540,
+    "Pip_Mic": 156,
+    "Pip_StatusLED": 120,
+    "Pip_StatusLED_Ring": 140,
+    "Pip_Halo": 576,
+    "Pip_Base": 92,
+    "Pip_BaseGlow": 240
+  },
+  "materiaux": [
+    "M_Pip_Core_Glow",
+    "M_Pip_Face",
+    "M_Pip_Graphite",
+    "M_Pip_Halo",
+    "M_Pip_Lens",
+    "M_Pip_Shell",
+    "M_Pip_StatusLED",
+    "M_Pip_Steel"
+  ],
+  "objets": [
+    "Char_Pip_Guardian",
+    "Pip_Rig",
+    "Pip_Shell",
+    "Pip_Core",
+    "Pip_Face",
+    "Pip_FaceRim",
+    "Pip_EquatorTrim",
+    "Pip_Camera",
+    "Pip_Mic",
+    "Pip_StatusLED",
+    "Pip_StatusLED_Ring",
+    "Pip_Halo",
+    "Pip_Base",
+    "Pip_BaseGlow"
+  ],
+  "os": [
+    "Pip_Root",
+    "Pip_Float",
+    "Pip_Orient",
+    "Pip_Halo",
+    "Pip_StatusLED"
+  ],
+  "actions": [
+    "Pip_Float",
+    "Pip_Orient",
+    "Pip_HaloPulse",
+    "Pip_Alert"
+  ],
+  "diametre_coque_m": 0.3,
+  "encombrement_m": [
+    0.3066,
+    0.3217,
+    0.3609
+  ],
+  "z_min_m": 0.0817,
+  "z_max_m": 0.4426,
+  "centre_orbe_z_m": 0.24,
+  "flottement_axe_vertical_ok": true,
+  "glb_nodes": [
+    "Pip_Halo",
+    "Pip_Halo",
+    "Pip_StatusLED",
+    "Pip_StatusLED_Ring",
+    "Pip_StatusLED",
+    "Pip_Base",
+    "Pip_BaseGlow",
+    "Pip_Camera",
+    "Pip_Core",
+    "Pip_EquatorTrim",
+    "Pip_Face",
+    "Pip_FaceRim",
+    "Pip_Mic",
+    "Pip_Shell",
+    "Pip_Orient",
+    "Pip_Float",
+    "Pip_Root",
+    "Pip_Rig",
+    "Char_Pip_Guardian"
+  ],
+  "glb_animations": [
+    "Pip_Float",
+    "Pip_Orient",
+    "Pip_HaloPulse",
+    "Pip_Alert"
+  ],
+  "glb_images": [
+    "T_Pip_Face_Emission",
+    "T_Pip_Shell_Emission",
+    "T_Pip_Shell_Normal",
+    "T_Pip_Shell_BaseColor",
+    "T_Pip_Shell_ORM"
+  ],
+  "glb_materials": [
+    "M_Pip_Halo",
+    "M_Pip_StatusLED",
+    "M_Pip_Steel",
+    "M_Pip_Graphite",
+    "M_Pip_Lens",
+    "M_Pip_Core_Glow",
+    "M_Pip_Face",
+    "M_Pip_Shell"
+  ],
+  "glb_skins": 1
+}

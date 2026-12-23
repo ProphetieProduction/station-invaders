@@ -1,0 +1,284 @@
+{
+  "unite": "1 unite = 1 m",
+  "props": {
+    "Prop_CoffeeStation": {
+      "objets": [
+        "Prop_CoffeeStation_Mesh"
+      ],
+      "triangles": {
+        "Prop_CoffeeStation_Mesh": 2768
+      },
+      "triangles_total": 2768,
+      "dimensions": {
+        "min": [
+          -0.5,
+          -0.33,
+          0.0
+        ],
+        "max": [
+          0.439,
+          0.225,
+          0.76
+        ],
+        "taille_m": [
+          0.939,
+          0.555,
+          0.76
+        ]
+      },
+      "materiaux": [
+        "M_StationKit_Atlas",
+        "M_StationKit_Coffee"
+      ],
+      "uv": [
+        [
+          "UVMap",
+          "UV1_Lightmap"
+        ]
+      ]
+    },
+    "Prop_CoffeePuddle": {
+      "objets": [
+        "Prop_CoffeePuddle_Mesh"
+      ],
+      "triangles": {
+        "Prop_CoffeePuddle_Mesh": 1968
+      },
+      "triangles_total": 1968,
+      "dimensions": {
+        "min": [
+          -0.0943,
+          -0.038,
+          -0.0026
+        ],
+        "max": [
+          0.074,
+          0.032,
+          0.022
+        ],
+        "taille_m": [
+          0.1683,
+          0.07,
+          0.0246
+        ]
+      },
+      "materiaux": [
+        "M_StationKit_Coffee"
+      ],
+      "uv": [
+        [
+          "UVMap",
+          "UV1_Lightmap"
+        ]
+      ]
+    },
+    "Prop_BioPlant": {
+      "objets": [
+        "Prop_BioPlant_Mesh"
+      ],
+      "triangles": {
+        "Prop_BioPlant_Mesh": 1136
+      },
+      "triangles_total": 1136,
+      "dimensions": {
+        "min": [
+          -0.1372,
+          -0.1352,
+          0.0
+        ],
+        "max": [
+          0.1163,
+          0.106,
+          0.324
+        ],
+        "taille_m": [
+          0.2535,
+          0.2412,
+          0.324
+        ]
+      },
+      "materiaux": [
+        "M_StationKit_Atlas",
+        "M_StationKit_Glass",
+        "M_StationKit_PlantGlow"
+      ],
+      "uv": [
+        [
+          "UVMap",
+          "UV1_Lightmap"
+        ]
+      ]
+    },
+    "Prop_HaldenCrate": {
+      "objets": [
+        "Prop_HaldenCrate_Mesh"
+      ],
+      "triangles": {
+        "Prop_HaldenCrate_Mesh": 2034
+      },
+      "triangles_total": 2034,
+      "dimensions": {
+        "min": [
+          -0.8908,
+          -0.238,
+          0.012
+        ],
+        "max": [
+          0.3508,
+          0.238,
+          0.688
+        ],
+        "taille_m": [
+          1.2415,
+          0.476,
+          0.676
+        ]
+      },
+      "materiaux": [
+        "M_StationKit_Atlas",
+        "M_StationKit_Label",
+        "M_StationKit_Label_Lot",
+        "M_StationKit_Label_Terminus"
+      ],
+      "uv": [
+        [
+          "UVMap",
+          "UV1_Lightmap"
+        ]
+      ]
+    },
+    "Prop_CardTable": {
+      "objets": [
+        "Prop_CardTable_Mesh"
+      ],
+      "triangles": {
+        "Prop_CardTable_Mesh": 2782
+      },
+      "triangles_total": 2782,
+      "dimensions": {
+        "min": [
+          -0.467,
+          -0.467,
+          0.0
+        ],
+        "max": [
+          0.467,
+          0.467,
+          0.876
+        ],
+        "taille_m": [
+          0.934,
+          0.934,
+          0.876
+        ]
+      },
+      "materiaux": [
+        "M_StationKit_Atlas",
+        "M_StationKit_CardBack"
+      ],
+      "uv": [
+        [
+          "UVMap",
+          "UV1_Lightmap"
+        ]
+      ]
+    },
+    "Prop_LabConsole": {
+      "objets": [
+        "Prop_LabConsole_Mesh"
+      ],
+      "triangles": {
+        "Prop_LabConsole_Mesh": 2292
+      },
+      "triangles_total": 2292,
+      "dimensions": {
+        "min": [
+          -0.48,
+          -0.37,
+          0.0
+        ],
+        "max": [
+          0.48,
+          0.38,
+          1.0147
+        ],
+        "taille_m": [
+          0.96,
+          0.75,
+          1.0147
+        ]
+      },
+      "materiaux": [
+        "M_StationKit_Atlas",
+        "M_StationKit_Coffee",
+        "M_StationKit_Glass",
+        "M_StationKit_Label",
+        "M_StationKit_PlantGlow"
+      ],
+      "uv": [
+        [
+          "UVMap",
+          "UV1_Lightmap"
+        ]
+      ]
+    },
+    "Prop_ElecNode": {
+      "objets": [
+        "Prop_ElecNode_Mesh",
+        "Prop_ElecNode_Panel_Mesh",
+        "Prop_ElecNode_Cable_Mesh"
+      ],
+      "triangles": {
+        "Prop_ElecNode_Mesh": 592,
+        "Prop_ElecNode_Panel_Mesh": 716,
+        "Prop_ElecNode_Cable_Mesh": 272
+      },
+      "triangles_total": 1580,
+      "dimensions": {
+        "min": [
+          -0.31,
+          -0.11,
+          -0.2014
+        ],
+        "max": [
+          1.4521,
+          0.08,
+          0.48
+        ],
+        "taille_m": [
+          1.7621,
+          0.19,
+          0.6814
+        ]
+      },
+      "materiaux": [
+        "M_StationKit_Atlas"
+      ],
+      "uv": [
+        [
+          "UVMap",
+          "UV1_Lightmap"
+        ],
+        [
+          "UVMap",
+          "UV1_Lightmap"
+        ],
+        [
+          "UVMap",
+          "UV1_Lightmap"
+        ]
+      ]
+    }
+  },
+  "triangles_total": 14560,
+  "materiaux": [
+    "M_StationKit_Atlas",
+    "M_StationKit_CardBack",
+    "M_StationKit_Coffee",
+    "M_StationKit_Glass",
+    "M_StationKit_Label",
+    "M_StationKit_Label_Lot",
+    "M_StationKit_Label_Terminus",
+    "M_StationKit_PlantGlow"
+  ]
+}

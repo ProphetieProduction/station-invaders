@@ -1,0 +1,25 @@
+{
+  "format": 1,
+  "cle": "pico",
+  "nom_jeu": "Station Invaders",
+  "slug": "station-invaders",
+  "societe": "Prophetie Production",
+  "identifiant": "com.prophetieproduction.stationinvaders",
+  "depot": "ProphetieProduction/station-invaders",
+  "evenement": "PICO Space Program",
+  "dossier": "Productions/Games/PICO-Space-Program",
+  "depot_git": ".",
+  "ecrit": "2026-12-22T03:14:06.551Z",
+  "ecrit_par": "studio",
+  "derogation": null,
+  "adopte": true,
+  "dossier_herite": "Productions/Games/PICO-Space-Program",
+  "nom_registre_herite": "PICO Space Program",
+  "historique": [
+    {
+      "quand": "2026-12-22T03:14:06.551Z",
+      "qui": "studio",
+      "action": "manifeste-projet-inscrit"
+    }
+  ]
+}

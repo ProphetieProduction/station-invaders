@@ -1,0 +1,46 @@
+{
+  "root": "Prop_CleanerBot",
+  "objects": [
+    "Prop_CleanerBot",
+    "Prop_CleanerBot_Body",
+    "Prop_CleanerBot_Brush_L",
+    "Prop_CleanerBot_Brush_R",
+    "Prop_CleanerBot_IntakeFlap",
+    "Prop_CleanerBot_LED",
+    "Prop_CleanerBot_SuctionDisc"
+  ],
+  "triangles": 5792,
+  "vertices": 3036,
+  "materials": [
+    "M_CleanerBot_Body",
+    "M_CleanerBot_LED"
+  ],
+  "dimensions_m": [
+    0.5369,
+    0.463,
+    0.157
+  ],
+  "min_m": [
+    -0.2519,
+    -0.238,
+    0.0
+  ],
+  "max_m": [
+    0.285,
+    0.225,
+    0.157
+  ],
+  "actions": [
+    "Anim_Brushes_Rotate_L",
+    "Anim_Brushes_Rotate_R",
+    "Anim_LED_Detect",
+    "Anim_LED_Detect_Ring",
+    "Anim_LED_Patrol",
+    "Anim_LED_Patrol_Ring",
+    "Anim_LED_Suction",
+    "Anim_LED_Suction_Ring",
+    "Anim_Magnetic_Suction_Body",
+    "Anim_Magnetic_Suction_Disc",
+    "Anim_Magnetic_Suction_Flap"
+  ]
+}

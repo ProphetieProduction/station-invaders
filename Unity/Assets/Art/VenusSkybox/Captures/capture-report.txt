@@ -1,0 +1,12 @@
+VenusSkybox captures - 2026-12-22 00:42
+capture-01-baie-comme-ref07.png <- Cam_Baie_CommeRef07 (quart 1)
+capture-02-ciel-bas-billows.png <- Cam_Ciel_Bas (quart 1)
+capture-03-ciel-horizon.png <- Cam_Ciel_Horizon (quart 1)
+capture-04-ciel-haut-bandes.png <- Cam_Ciel_Haut (quart 1)
+capture-05-interieur-lumiere-chaude.png <- Cam_Interieur_LumiereChaude (quart 1)
+capture-06-interieur-quart3-veille.png <- Cam_Interieur_LumiereChaude (quart 3)
+Shader: StationInvaders/VenusSkybox supported=True passes=1
+Skybox assigned: M_Venus_Clouds
+Ambient mode: Skybox
+Placeholder triangles: 1812 in 25 renderers; lights: 1
+Active colour space: Linear

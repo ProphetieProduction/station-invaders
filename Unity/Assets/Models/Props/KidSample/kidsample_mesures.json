@@ -1,0 +1,95 @@
+{
+  "unite": "1 unite = 1 m",
+  "petit_dans_capsule": {
+    "largeur_x_m": 0.03136,
+    "profondeur_y_m": 0.02706,
+    "hauteur_z_m": 0.028,
+    "z_min_m": 0.013,
+    "z_max_m": 0.041
+  },
+  "capsule": {
+    "largeur_x_m": 0.0542,
+    "profondeur_y_m": 0.0544,
+    "hauteur_z_m": 0.0632,
+    "z_min_m": 0.0,
+    "z_max_m": 0.0632
+  },
+  "triangles": {
+    "Prop_KidSample_Petit": 6128,
+    "Prop_KidSample_Noyau": 440,
+    "Prop_KidSample_Capsule": 3932,
+    "Prop_KidSample_Capsule_Verre": 512
+  },
+  "materiaux": [
+    "M_KidSample_Gel_AquaMenthe",
+    "M_KidSample_Visage",
+    "M_KidSample_Noyau",
+    "M_KidSample_Capsule",
+    "M_KidSample_Verre"
+  ],
+  "shape_keys": [
+    "Basis",
+    "pulse",
+    "appel",
+    "clin_oeil"
+  ],
+  "animation": {
+    "nom": "Kid_Appel",
+    "images": [
+      1,
+      49
+    ],
+    "fps": 24
+  },
+  "textures": [
+    "T_KidSample_Capsule_BaseColor.png",
+    "T_KidSample_Capsule_Emission.png",
+    "T_KidSample_Capsule_Normal.png",
+    "T_KidSample_Capsule_ORM.png",
+    "T_KidSample_Gel_BaseColor.png",
+    "T_KidSample_Gel_Emission.png",
+    "T_KidSample_Gel_Normal.png",
+    "T_KidSample_Gel_ORM.png",
+    "T_KidSample_Glass_BaseColor.png",
+    "T_KidSample_Glass_Normal.png",
+    "T_KidSample_Glass_ORM.png"
+  ],
+  "triangles_total": 11012,
+  "petit_par_image": {
+    "1": {
+      "largeur_x_m": 0.03136,
+      "profondeur_y_m": 0.02706,
+      "hauteur_z_m": 0.028,
+      "z_min_m": 0.013,
+      "z_max_m": 0.041
+    },
+    "7": {
+      "largeur_x_m": 0.03344,
+      "profondeur_y_m": 0.02827,
+      "hauteur_z_m": 0.02685,
+      "z_min_m": 0.013,
+      "z_max_m": 0.03985
+    },
+    "18": {
+      "largeur_x_m": 0.03336,
+      "profondeur_y_m": 0.0267,
+      "hauteur_z_m": 0.02968,
+      "z_min_m": 0.0162,
+      "z_max_m": 0.04588
+    },
+    "31": {
+      "largeur_x_m": 0.03352,
+      "profondeur_y_m": 0.02689,
+      "hauteur_z_m": 0.02923,
+      "z_min_m": 0.013,
+      "z_max_m": 0.04223
+    }
+  },
+  "petit_seul": {
+    "largeur_x_m": 0.03136,
+    "profondeur_y_m": 0.02706,
+    "hauteur_z_m": 0.028,
+    "z_min_m": 0.0,
+    "z_max_m": 0.028
+  }
+}

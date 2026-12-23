@@ -1,0 +1,162 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 113fef8f4a835df49bb530decfcb3e8d, type: 3}
+  m_Name: CrewSchedule_3Quarts
+  m_EditorClassIdentifier: Assembly-CSharp::StationInvaders.Crew.CrewSchedule
+  shifts:
+  - id: Q1
+    label: Quart 1 - Travail / labo
+    durationSeconds: 240
+    interiorLightLevel: 1
+    interiorLightTint: {r: 1, g: 1, b: 1, a: 1}
+  - id: Q2
+    label: Quart 2 - Pause cafe / sport / cartes
+    durationSeconds: 240
+    interiorLightLevel: 0.85
+    interiorLightTint: {r: 1, g: 0.95, b: 0.88, a: 1}
+  - id: Q3
+    label: Quart 3 - Veille / repos
+    durationSeconds: 240
+    interiorLightLevel: 0.35
+    interiorLightTint: {r: 0.85, g: 0.88, b: 1, a: 1}
+  entries:
+  - member: 0
+    shiftIndex: 0
+    startSeconds: 0
+    poiId: POI_Suitports
+    activity: 0
+    departureTellSeconds: 8
+    patrolPoiIds: []
+    patrolDwellSeconds: 12
+  - member: 0
+    shiftIndex: 0
+    startSeconds: 120
+    poiId: POI_SasCollecte
+    activity: 0
+    departureTellSeconds: 8
+    patrolPoiIds: []
+    patrolDwellSeconds: 12
+  - member: 0
+    shiftIndex: 1
+    startSeconds: 0
+    poiId: POI_Cafe_Mara
+    activity: 1
+    departureTellSeconds: 8
+    patrolPoiIds: []
+    patrolDwellSeconds: 12
+  - member: 0
+    shiftIndex: 1
+    startSeconds: 110
+    poiId: POI_Cartes_Mara
+    activity: 3
+    departureTellSeconds: 8
+    patrolPoiIds: []
+    patrolDwellSeconds: 12
+  - member: 0
+    shiftIndex: 2
+    startSeconds: 0
+    poiId: POI_Couchette_Mara
+    activity: 4
+    departureTellSeconds: 8
+    patrolPoiIds: []
+    patrolDwellSeconds: 12
+  - member: 1
+    shiftIndex: 0
+    startSeconds: 0
+    poiId: POI_RacksBromo
+    activity: 0
+    departureTellSeconds: 8
+    patrolPoiIds: []
+    patrolDwellSeconds: 12
+  - member: 1
+    shiftIndex: 0
+    startSeconds: 130
+    poiId: POI_PostePerso
+    activity: 0
+    departureTellSeconds: 8
+    patrolPoiIds: []
+    patrolDwellSeconds: 12
+  - member: 1
+    shiftIndex: 1
+    startSeconds: 0
+    poiId: POI_Sport_Tapis
+    activity: 2
+    departureTellSeconds: 8
+    patrolPoiIds: []
+    patrolDwellSeconds: 12
+  - member: 1
+    shiftIndex: 1
+    startSeconds: 110
+    poiId: POI_Cartes_Idris
+    activity: 3
+    departureTellSeconds: 8
+    patrolPoiIds: []
+    patrolDwellSeconds: 12
+  - member: 1
+    shiftIndex: 2
+    startSeconds: 0
+    poiId: POI_Ronde_Labo
+    activity: 5
+    departureTellSeconds: 8
+    patrolPoiIds:
+    - POI_Ronde_Postes
+    - POI_Ronde_Serre
+    - POI_Ronde_Suitports
+    patrolDwellSeconds: 14
+  - member: 2
+    shiftIndex: 0
+    startSeconds: 0
+    poiId: POI_LaboHalden
+    activity: 0
+    departureTellSeconds: 8
+    patrolPoiIds: []
+    patrolDwellSeconds: 12
+  - member: 2
+    shiftIndex: 0
+    startSeconds: 140
+    poiId: POI_LaboHalden_R12
+    activity: 0
+    departureTellSeconds: 8
+    patrolPoiIds: []
+    patrolDwellSeconds: 12
+  - member: 2
+    shiftIndex: 1
+    startSeconds: 0
+    poiId: POI_Cafe_SooJin
+    activity: 1
+    departureTellSeconds: 8
+    patrolPoiIds: []
+    patrolDwellSeconds: 12
+  - member: 2
+    shiftIndex: 1
+    startSeconds: 110
+    poiId: POI_Cartes_SooJin
+    activity: 3
+    departureTellSeconds: 8
+    patrolPoiIds: []
+    patrolDwellSeconds: 12
+  - member: 2
+    shiftIndex: 2
+    startSeconds: 0
+    poiId: POI_Couchette_SooJin
+    activity: 4
+    departureTellSeconds: 8
+    patrolPoiIds: []
+    patrolDwellSeconds: 12
+  greeting:
+    stealthUntilSeconds: 300
+    firstGreeter: 1
+    noticeRadius: 4
+    noticeSeconds: 1.5
+    greetingSeconds: 3
+    repeatCooldownSeconds: 25
+  walkSpeed: 1.1

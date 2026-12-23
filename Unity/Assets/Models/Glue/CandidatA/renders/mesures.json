@@ -1,0 +1,37 @@
+{
+  "triangles": {
+    "repos": 7724,
+    "gonfle": 7724,
+    "ecrase": 7724
+  },
+  "dimensions_m": {
+    "repos": {
+      "largeur_x": 0.04211,
+      "profondeur_y": 0.04341,
+      "hauteur_z": 0.06,
+      "base_z": 0.0
+    },
+    "gonfle": {
+      "largeur_x": 0.08081,
+      "profondeur_y": 0.08182,
+      "hauteur_z": 0.084,
+      "base_z": 0.0
+    },
+    "ecrase": {
+      "largeur_x": 0.05663,
+      "profondeur_y": 0.05692,
+      "hauteur_z": 0.042,
+      "base_z": 0.0
+    }
+  },
+  "shape_keys": [
+    "repos",
+    "gonfle",
+    "ecrase"
+  ],
+  "materials": [
+    "M_Glue_Membrane_Bio",
+    "M_Glue_Inner_Dark"
+  ],
+  "fbx": "ok"
+}

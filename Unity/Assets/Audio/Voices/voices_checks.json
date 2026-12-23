@@ -1,0 +1,192 @@
+[
+  {
+    "duration": 1.49,
+    "peak_dbfs": -1.0,
+    "rms_dbfs": -17.65,
+    "clipped_samples": 0,
+    "dc": -1e-06,
+    "file": "VO_WorkConversation_Mara.wav",
+    "voice": "Mara",
+    "intention": "WorkConversation"
+  },
+  {
+    "duration": 1.63,
+    "peak_dbfs": -1.0,
+    "rms_dbfs": -18.29,
+    "clipped_samples": 0,
+    "dc": 0.0,
+    "file": "VO_WorkConversation_Idris.wav",
+    "voice": "Idris",
+    "intention": "WorkConversation"
+  },
+  {
+    "duration": 1.31,
+    "peak_dbfs": -1.0,
+    "rms_dbfs": -16.66,
+    "clipped_samples": 0,
+    "dc": -3e-06,
+    "file": "VO_WorkConversation_Soojin.wav",
+    "voice": "Soojin",
+    "intention": "WorkConversation"
+  },
+  {
+    "duration": 1.06,
+    "peak_dbfs": -1.0,
+    "rms_dbfs": -15.62,
+    "clipped_samples": 0,
+    "dc": 0.0,
+    "file": "VO_GreetingGlue_Mara.wav",
+    "voice": "Mara",
+    "intention": "GreetingGlue"
+  },
+  {
+    "duration": 1.18,
+    "peak_dbfs": -1.0,
+    "rms_dbfs": -16.68,
+    "clipped_samples": 0,
+    "dc": 0.0,
+    "file": "VO_GreetingGlue_Idris.wav",
+    "voice": "Idris",
+    "intention": "GreetingGlue"
+  },
+  {
+    "duration": 0.97,
+    "peak_dbfs": -1.0,
+    "rms_dbfs": -15.53,
+    "clipped_samples": 0,
+    "dc": 4e-06,
+    "file": "VO_GreetingGlue_Soojin.wav",
+    "voice": "Soojin",
+    "intention": "GreetingGlue"
+  },
+  {
+    "duration": 0.785,
+    "peak_dbfs": -1.0,
+    "rms_dbfs": -17.03,
+    "clipped_samples": 0,
+    "dc": -1e-05,
+    "file": "VO_Surprise_Mara.wav",
+    "voice": "Mara",
+    "intention": "Surprise"
+  },
+  {
+    "duration": 0.915,
+    "peak_dbfs": -1.0,
+    "rms_dbfs": -17.7,
+    "clipped_samples": 0,
+    "dc": 1e-06,
+    "file": "VO_Surprise_Idris.wav",
+    "voice": "Idris",
+    "intention": "Surprise"
+  },
+  {
+    "duration": 0.715,
+    "peak_dbfs": -1.0,
+    "rms_dbfs": -17.12,
+    "clipped_samples": 0,
+    "dc": 9e-06,
+    "file": "VO_Surprise_Soojin.wav",
+    "voice": "Soojin",
+    "intention": "Surprise"
+  },
+  {
+    "duration": 2.078,
+    "peak_dbfs": -1.0,
+    "rms_dbfs": -19.69,
+    "clipped_samples": 0,
+    "dc": -0.0,
+    "file": "VO_CardsLaugh_Mara.wav",
+    "voice": "Mara",
+    "intention": "CardsLaugh"
+  },
+  {
+    "duration": 2.095,
+    "peak_dbfs": -1.0,
+    "rms_dbfs": -20.01,
+    "clipped_samples": 0,
+    "dc": -0.0,
+    "file": "VO_CardsLaugh_Idris.wav",
+    "voice": "Idris",
+    "intention": "CardsLaugh"
+  },
+  {
+    "duration": 2.075,
+    "peak_dbfs": -1.0,
+    "rms_dbfs": -18.85,
+    "clipped_samples": 0,
+    "dc": -0.0,
+    "file": "VO_CardsLaugh_Soojin.wav",
+    "voice": "Soojin",
+    "intention": "CardsLaugh"
+  },
+  {
+    "duration": 2.47,
+    "peak_dbfs": -1.0,
+    "rms_dbfs": -19.16,
+    "clipped_samples": 0,
+    "dc": 2e-06,
+    "file": "VO_EndShiftFatigue_Mara.wav",
+    "voice": "Mara",
+    "intention": "EndShiftFatigue"
+  },
+  {
+    "duration": 2.8,
+    "peak_dbfs": -1.0,
+    "rms_dbfs": -19.86,
+    "clipped_samples": 0,
+    "dc": 1e-06,
+    "file": "VO_EndShiftFatigue_Idris.wav",
+    "voice": "Idris",
+    "intention": "EndShiftFatigue"
+  },
+  {
+    "duration": 2.29,
+    "peak_dbfs": -1.0,
+    "rms_dbfs": -18.49,
+    "clipped_samples": 0,
+    "dc": -1e-06,
+    "file": "VO_EndShiftFatigue_Soojin.wav",
+    "voice": "Soojin",
+    "intention": "EndShiftFatigue"
+  },
+  {
+    "duration": 0.54,
+    "peak_dbfs": -1.0,
+    "rms_dbfs": -7.03,
+    "clipped_samples": 0,
+    "dc": -0.0,
+    "file": "PIP_Friendly_01.wav",
+    "voice": "Pip",
+    "intention": "Friendly"
+  },
+  {
+    "duration": 0.69,
+    "peak_dbfs": -1.0,
+    "rms_dbfs": -7.43,
+    "clipped_samples": 0,
+    "dc": -0.0,
+    "file": "PIP_Friendly_02.wav",
+    "voice": "Pip",
+    "intention": "Friendly"
+  },
+  {
+    "duration": 0.64,
+    "peak_dbfs": -1.0,
+    "rms_dbfs": -9.3,
+    "clipped_samples": 0,
+    "dc": -0.0,
+    "file": "PIP_Alert_01.wav",
+    "voice": "Pip",
+    "intention": "Alert"
+  },
+  {
+    "duration": 0.975,
+    "peak_dbfs": -1.0,
+    "rms_dbfs": -8.82,
+    "clipped_samples": 0,
+    "dc": -0.0,
+    "file": "PIP_Alert_02.wav",
+    "voice": "Pip",
+    "intention": "Alert"
+  }
+]

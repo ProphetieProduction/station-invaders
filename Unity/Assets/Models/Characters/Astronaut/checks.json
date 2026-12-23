@@ -1,0 +1,63 @@
+{
+  "task": "T-000812",
+  "blender": "5.2.1 LTS",
+  "variants": {
+    "Equipage": {
+      "triangles": 3352,
+      "materials": 9,
+      "bones_weighted": 20
+    },
+    "Labo": {
+      "triangles": 3648,
+      "materials": 9,
+      "bones_weighted": 20
+    },
+    "Technique": {
+      "triangles": 4292,
+      "materials": 10,
+      "bones_weighted": 20
+    }
+  },
+  "animations": {
+    "Anim_Microgravite": 120,
+    "Anim_Cafe": 120,
+    "Anim_Console": 120,
+    "Anim_Dormir_Sangle": 150,
+    "Anim_Cartes": 120,
+    "Anim_Saluer": 90
+  },
+  "props_triangles": {
+    "cup": 88,
+    "cards": 96,
+    "strap": 48,
+    "console": 104
+  },
+  "bones": [
+    "Root",
+    "Hips",
+    "Spine",
+    "Chest",
+    "Neck",
+    "Head",
+    "Shoulder.L",
+    "UpperArm.L",
+    "Forearm.L",
+    "Hand.L",
+    "Prop_Cards_L",
+    "Shoulder.R",
+    "UpperArm.R",
+    "Forearm.R",
+    "Hand.R",
+    "Prop_Cup",
+    "Prop_Cards_R",
+    "Prop_Strap",
+    "Thigh.L",
+    "Shin.L",
+    "Foot.L",
+    "Thigh.R",
+    "Shin.R",
+    "Foot.R",
+    "Prop_Strap_Hips",
+    "Prop_Console"
+  ]
+}

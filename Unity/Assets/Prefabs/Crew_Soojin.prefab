@@ -1,0 +1,155 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &1103743976257219129
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 5510099449535758367}
+  - component: {fileID: 7726417393257617618}
+  - component: {fileID: 4463844198613191292}
+  - component: {fileID: 5324694008163847835}
+  m_Layer: 0
+  m_Name: Crew_Soojin
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &5510099449535758367
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1103743976257219129}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 9, y: 0, z: 1.8}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 5290486015652489113}
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &7726417393257617618
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1103743976257219129}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0ef58249a4c006d4f8692bc0c6d61390, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::StationInvaders.Crew.CrewMember
+  memberId: 2
+  displayName: Soojin
+  body: {fileID: 5290486015652489113}
+  head: {fileID: 0}
+  arm: {fileID: 0}
+  activityProp: {fileID: 0}
+  statusRing: {fileID: 0}
+  turnSpeed: 120
+--- !u!114 &4463844198613191292
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1103743976257219129}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 76b570db1b5da7745bf597df0e2dea4e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::StationInvaders.Crew.CrewPlaceholderVisual
+  member: {fileID: 7726417393257617618}
+  statusRing: {fileID: 0}
+  departureMarker: {fileID: 0}
+  propTravail: {fileID: 0}
+  propCafe: {fileID: 0}
+  propSport: {fileID: 0}
+  propCartes: {fileID: 0}
+  propSommeil: {fileID: 0}
+--- !u!114 &5324694008163847835
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1103743976257219129}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c4b3f34927d8a8448960f938967f0c4e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::StationInvaders.BioRefuge.BioRefugeSource
+  kind: 0
+  radius: 3
+  centerOffset: {x: 0, y: 0, z: 0}
+  refugeActive: 1
+--- !u!1001 &5683873121084244082
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 5510099449535758367}
+    m_Modifications:
+    - target: {fileID: -8679921383154817045, guid: 2fa8c529b422e604db3157aff4be4000, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2fa8c529b422e604db3157aff4be4000, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.25534618
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2fa8c529b422e604db3157aff4be4000, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2fa8c529b422e604db3157aff4be4000, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.7071068
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2fa8c529b422e604db3157aff4be4000, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0.7071068
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2fa8c529b422e604db3157aff4be4000, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2fa8c529b422e604db3157aff4be4000, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2fa8c529b422e604db3157aff4be4000, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2fa8c529b422e604db3157aff4be4000, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: -8679921383154817045, guid: 2fa8c529b422e604db3157aff4be4000, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 919132149155446097, guid: 2fa8c529b422e604db3157aff4be4000, type: 3}
+      propertyPath: m_Name
+      value: Astronaut_Soojin
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 2fa8c529b422e604db3157aff4be4000, type: 3}
+--- !u!4 &5290486015652489113 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: 2fa8c529b422e604db3157aff4be4000, type: 3}
+  m_PrefabInstance: {fileID: 5683873121084244082}
+  m_PrefabAsset: {fileID: 0}

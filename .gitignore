@@ -1,0 +1,155 @@
+# Keep the license file tracked even if a parent ignore rule excludes extensionless files.
+!LICENSE
+!LICENSE.*
+
+# Station Invaders — Unity 6 + 3D sources + Android build artifacts
+
+# ---- Unity generated folders ----
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+**/[Ll]ibrary/
+**/[Tt]emp/
+**/[Oo]bj/
+**/[Bb]uild/
+**/[Bb]uilds/
+**/[Ll]ogs/
+**/[Uu]ser[Ss]ettings/
+**/[Mm]emoryCaptures/
+**/[Rr]ecordings/
+
+# Asset meta data for ignored folders
+!/[Aa]ssets/**/*.meta
+
+# ---- Unity / IDE generated project files ----
+*.csproj
+*.unityproj
+*.sln
+*.slnx
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+.vs/
+.idea/
+.vscode/
+.gradle/
+ExportedObj/
+.consulo/
+*.pidb.meta
+*.pdb.meta
+*.mdb.meta
+sysinfo.txt
+crashlytics-build.properties
+
+# ---- Unity build output ----
+*.apk
+*.aab
+*.unitypackage
+*.unitypackage.meta
+*.app
+/[Aa]ssets/[Aa]ssetStoreTools*
+/[Aa]ssets/[Pp]lugins/[Ee]ditor/JetBrains*
+/[Aa]ssets/[Ss]treamingAssets/aa*
+/[Aa]ssets/[Aa]ddressable[Aa]ssets[Dd]ata/*/*.bin*
+/[Aa]ssets/[Aa]ddressable[Aa]ssets[Dd]ata/link.xml*
+/[Ss]erver[Dd]ata/
+
+# ---- Android / Gradle ----
+*.aar
+*.dex
+*.ap_
+*.keystore
+*.jks
+local.properties
+/[Aa]ssets/[Pp]lugins/[Aa]ndroid/.gradle/
+**/[Aa]ndroid[Pp]roject/
+**/.cxx/
+
+# ---- 3D source backups and caches ----
+*.blend1
+*.blend2
+*.blend[0-9]*
+*.blend@
+Blender/**/__pycache__/
+__pycache__/
+*.pyc
+
+# ---- OS files ----
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ---- Secrets ----
+.env
+.env.*
+*.pem
+*.key
+
+# ---- Unity 6 project sources ----
+# The repository root ignores every extension it does not whitelist; Unity scenes,
+# settings and .meta files must be versioned for the project to reopen correctly.
+Unity/.utmp/
+!Unity/**/*.unity
+!Unity/**/*.asset
+!Unity/**/*.meta
+!Unity/**/*.mat
+!Unity/**/*.prefab
+!Unity/**/*.inputactions
+!Unity/**/*.wlt
+!Unity/**/*.asmdef
+!Unity/**/*.asmref
+!Unity/**/*.shader
+!Unity/**/*.shadergraph
+!Unity/**/*.hlsl
+!Unity/**/*.png
+!Unity/**/*.jpg
+!Unity/**/*.tga
+!Unity/**/*.exr
+!Unity/**/*.hdr
+!Unity/**/*.fbx
+!Unity/**/*.glb
+!Unity/**/*.gltf
+!Unity/**/*.anim
+!Unity/**/*.controller
+!Unity/**/*.overrideController
+!Unity/**/*.mask
+!Unity/**/*.physicMaterial
+!Unity/**/*.mixer
+!Unity/**/*.renderTexture
+!Unity/**/*.lighting
+!Unity/**/*.playable
+!Unity/**/*.preset
+!Unity/**/*.signal
+!Unity/**/*.ttf
+!Unity/**/*.otf
+!Unity/**/*.wav
+!Unity/**/*.ogg
+!Unity/**/*.mp3
+
+# Re-apply generated/IDE ignores after the whitelist above.
+Unity/**/[Ll]ibrary/
+Unity/**/[Tt]emp/
+Unity/**/[Oo]bj/
+Unity/**/[Bb]uild/
+Unity/**/[Bb]uilds/
+Unity/**/[Ll]ogs/
+Unity/**/[Uu]ser[Ss]ettings/
+Unity/**/[Mm]emoryCaptures/
+Unity/**/*.csproj
+Unity/**/*.sln
+Unity/**/*.slnx
+Unity/.vsconfig
