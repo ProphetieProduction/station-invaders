@@ -1,0 +1,373 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2000" height="1900" viewBox="0 0 2000 1900" font-family="DejaVu Sans, Arial, sans-serif">
+<rect width="2000" height="1900" fill="#FBF8F1"/>
+<text x="40.0" y="52.0" font-size="30" fill="#2B2722" text-anchor="start" font-weight="bold">Station Invaders — Tableau 1 · Sortir du sas de collecte</text>
+<text x="40.0" y="80.0" font-size="15" fill="#2B2722" text-anchor="start" font-weight="normal">Planche cotée du blueprint modulaire · mètres · glue 6 cm (aplatie jusqu'à 2 cm) · proposition à valider avant modélisation</text>
+<text x="40.0" y="104.0" font-size="15" fill="#2B2722" text-anchor="start" font-weight="bold">Action : Rejoindre le premier refuge biologique depuis le berceau du sas, en lisant la patrouille du robot nettoyeur magnétique.</text>
+<text x="40.0" y="150.0" font-size="20" fill="#2B2722" text-anchor="start" font-weight="bold">1 · Plan de dessus</text>
+<line x1="158.0" y1="168.0" x2="158.0" y2="1032.0" stroke="#E6E0D4" stroke-width="1"/>
+<text x="158.0" y="1050.0" font-size="11" fill="#7A7268" text-anchor="middle" font-weight="normal">-14</text>
+<line x1="318.0" y1="168.0" x2="318.0" y2="1032.0" stroke="#E6E0D4" stroke-width="1"/>
+<text x="318.0" y="1050.0" font-size="11" fill="#7A7268" text-anchor="middle" font-weight="normal">-13</text>
+<line x1="478.0" y1="168.0" x2="478.0" y2="1032.0" stroke="#E6E0D4" stroke-width="1"/>
+<text x="478.0" y="1050.0" font-size="11" fill="#7A7268" text-anchor="middle" font-weight="normal">-12</text>
+<line x1="638.0" y1="168.0" x2="638.0" y2="1032.0" stroke="#E6E0D4" stroke-width="1"/>
+<text x="638.0" y="1050.0" font-size="11" fill="#7A7268" text-anchor="middle" font-weight="normal">-11</text>
+<line x1="798.0" y1="168.0" x2="798.0" y2="1032.0" stroke="#E6E0D4" stroke-width="1"/>
+<text x="798.0" y="1050.0" font-size="11" fill="#7A7268" text-anchor="middle" font-weight="normal">-10</text>
+<line x1="958.0" y1="168.0" x2="958.0" y2="1032.0" stroke="#E6E0D4" stroke-width="1"/>
+<text x="958.0" y="1050.0" font-size="11" fill="#7A7268" text-anchor="middle" font-weight="normal">-9</text>
+<line x1="1118.0" y1="168.0" x2="1118.0" y2="1032.0" stroke="#E6E0D4" stroke-width="1"/>
+<text x="1118.0" y="1050.0" font-size="11" fill="#7A7268" text-anchor="middle" font-weight="normal">-8</text>
+<line x1="190.0" y1="920.0" x2="1182.0" y2="920.0" stroke="#E6E0D4" stroke-width="1"/>
+<text x="182.0" y="924.0" font-size="11" fill="#7A7268" text-anchor="end" font-weight="normal">-2</text>
+<line x1="190.0" y1="760.0" x2="1182.0" y2="760.0" stroke="#E6E0D4" stroke-width="1"/>
+<text x="182.0" y="764.0" font-size="11" fill="#7A7268" text-anchor="end" font-weight="normal">-1</text>
+<line x1="190.0" y1="600.0" x2="1182.0" y2="600.0" stroke="#E6E0D4" stroke-width="1"/>
+<text x="182.0" y="604.0" font-size="11" fill="#7A7268" text-anchor="end" font-weight="normal">0</text>
+<line x1="190.0" y1="440.0" x2="1182.0" y2="440.0" stroke="#E6E0D4" stroke-width="1"/>
+<text x="182.0" y="444.0" font-size="11" fill="#7A7268" text-anchor="end" font-weight="normal">1</text>
+<line x1="190.0" y1="280.0" x2="1182.0" y2="280.0" stroke="#E6E0D4" stroke-width="1"/>
+<text x="182.0" y="284.0" font-size="11" fill="#7A7268" text-anchor="end" font-weight="normal">2</text>
+<text x="1188.0" y="1050.0" font-size="11" fill="#7A7268" text-anchor="start" font-weight="normal">x</text>
+<text x="182.0" y="160.0" font-size="11" fill="#7A7268" text-anchor="end" font-weight="normal">y</text>
+<rect x="238.0" y="840.0" width="160.0" height="160.0" fill="#DED6C4" stroke="#6E675C" stroke-width="0.6" opacity="0.55"/>
+<rect x="238.0" y="680.0" width="160.0" height="160.0" fill="#DED6C4" stroke="#6E675C" stroke-width="0.6" opacity="0.55"/>
+<rect x="238.0" y="520.0" width="160.0" height="160.0" fill="#DED6C4" stroke="#6E675C" stroke-width="0.6" opacity="0.55"/>
+<rect x="238.0" y="360.0" width="160.0" height="160.0" fill="#DED6C4" stroke="#6E675C" stroke-width="0.6" opacity="0.55"/>
+<rect x="238.0" y="200.0" width="160.0" height="160.0" fill="#DED6C4" stroke="#6E675C" stroke-width="0.6" opacity="0.55"/>
+<rect x="398.0" y="840.0" width="160.0" height="160.0" fill="#DED6C4" stroke="#6E675C" stroke-width="0.6" opacity="0.55"/>
+<rect x="398.0" y="680.0" width="160.0" height="160.0" fill="#DED6C4" stroke="#6E675C" stroke-width="0.6" opacity="0.55"/>
+<rect x="398.0" y="520.0" width="160.0" height="160.0" fill="#DED6C4" stroke="#6E675C" stroke-width="0.6" opacity="0.55"/>
+<rect x="398.0" y="360.0" width="160.0" height="160.0" fill="#DED6C4" stroke="#6E675C" stroke-width="0.6" opacity="0.55"/>
+<rect x="398.0" y="200.0" width="160.0" height="160.0" fill="#DED6C4" stroke="#6E675C" stroke-width="0.6" opacity="0.55"/>
+<rect x="558.0" y="840.0" width="160.0" height="160.0" fill="#DED6C4" stroke="#6E675C" stroke-width="0.6" opacity="0.55"/>
+<rect x="558.0" y="680.0" width="160.0" height="160.0" fill="#DED6C4" stroke="#6E675C" stroke-width="0.6" opacity="0.55"/>
+<rect x="558.0" y="520.0" width="160.0" height="160.0" fill="#DED6C4" stroke="#6E675C" stroke-width="0.6" opacity="0.55"/>
+<rect x="558.0" y="360.0" width="160.0" height="160.0" fill="#DED6C4" stroke="#6E675C" stroke-width="0.6" opacity="0.55"/>
+<rect x="558.0" y="200.0" width="160.0" height="160.0" fill="#DED6C4" stroke="#6E675C" stroke-width="0.6" opacity="0.55"/>
+<rect x="718.0" y="840.0" width="160.0" height="160.0" fill="#CFC6B2" stroke="#6E675C" stroke-width="0.6" opacity="0.55"/>
+<line x1="750.0" y1="1000.0" x2="750.0" y2="840.0" stroke="#6E675C" stroke-width="0.4"/>
+<line x1="782.0" y1="1000.0" x2="782.0" y2="840.0" stroke="#6E675C" stroke-width="0.4"/>
+<line x1="814.0" y1="1000.0" x2="814.0" y2="840.0" stroke="#6E675C" stroke-width="0.4"/>
+<line x1="846.0" y1="1000.0" x2="846.0" y2="840.0" stroke="#6E675C" stroke-width="0.4"/>
+<rect x="718.0" y="680.0" width="160.0" height="160.0" fill="#DED6C4" stroke="#6E675C" stroke-width="0.6" opacity="0.55"/>
+<rect x="718.0" y="520.0" width="160.0" height="160.0" fill="#DED6C4" stroke="#6E675C" stroke-width="0.6" opacity="0.55"/>
+<rect x="718.0" y="360.0" width="160.0" height="160.0" fill="#DED6C4" stroke="#6E675C" stroke-width="0.6" opacity="0.55"/>
+<rect x="718.0" y="200.0" width="160.0" height="160.0" fill="#CFC6B2" stroke="#6E675C" stroke-width="0.6" opacity="0.55"/>
+<line x1="750.0" y1="360.0" x2="750.0" y2="200.0" stroke="#6E675C" stroke-width="0.4"/>
+<line x1="782.0" y1="360.0" x2="782.0" y2="200.0" stroke="#6E675C" stroke-width="0.4"/>
+<line x1="814.0" y1="360.0" x2="814.0" y2="200.0" stroke="#6E675C" stroke-width="0.4"/>
+<line x1="846.0" y1="360.0" x2="846.0" y2="200.0" stroke="#6E675C" stroke-width="0.4"/>
+<rect x="878.0" y="840.0" width="160.0" height="160.0" fill="#CFC6B2" stroke="#6E675C" stroke-width="0.6" opacity="0.55"/>
+<line x1="910.0" y1="1000.0" x2="910.0" y2="840.0" stroke="#6E675C" stroke-width="0.4"/>
+<line x1="942.0" y1="1000.0" x2="942.0" y2="840.0" stroke="#6E675C" stroke-width="0.4"/>
+<line x1="974.0" y1="1000.0" x2="974.0" y2="840.0" stroke="#6E675C" stroke-width="0.4"/>
+<line x1="1006.0" y1="1000.0" x2="1006.0" y2="840.0" stroke="#6E675C" stroke-width="0.4"/>
+<rect x="878.0" y="680.0" width="160.0" height="160.0" fill="#DED6C4" stroke="#6E675C" stroke-width="0.6" opacity="0.55"/>
+<rect x="878.0" y="520.0" width="160.0" height="160.0" fill="#DED6C4" stroke="#6E675C" stroke-width="0.6" opacity="0.55"/>
+<rect x="878.0" y="360.0" width="160.0" height="160.0" fill="#DED6C4" stroke="#6E675C" stroke-width="0.6" opacity="0.55"/>
+<rect x="878.0" y="200.0" width="160.0" height="160.0" fill="#CFC6B2" stroke="#6E675C" stroke-width="0.6" opacity="0.55"/>
+<line x1="910.0" y1="360.0" x2="910.0" y2="200.0" stroke="#6E675C" stroke-width="0.4"/>
+<line x1="942.0" y1="360.0" x2="942.0" y2="200.0" stroke="#6E675C" stroke-width="0.4"/>
+<line x1="974.0" y1="360.0" x2="974.0" y2="200.0" stroke="#6E675C" stroke-width="0.4"/>
+<line x1="1006.0" y1="360.0" x2="1006.0" y2="200.0" stroke="#6E675C" stroke-width="0.4"/>
+<rect x="1038.0" y="840.0" width="160.0" height="160.0" fill="#CFC6B2" stroke="#6E675C" stroke-width="0.6" opacity="0.55"/>
+<line x1="1070.0" y1="1000.0" x2="1070.0" y2="840.0" stroke="#6E675C" stroke-width="0.4"/>
+<line x1="1102.0" y1="1000.0" x2="1102.0" y2="840.0" stroke="#6E675C" stroke-width="0.4"/>
+<line x1="1134.0" y1="1000.0" x2="1134.0" y2="840.0" stroke="#6E675C" stroke-width="0.4"/>
+<line x1="1166.0" y1="1000.0" x2="1166.0" y2="840.0" stroke="#6E675C" stroke-width="0.4"/>
+<rect x="1038.0" y="680.0" width="160.0" height="160.0" fill="#DED6C4" stroke="#6E675C" stroke-width="0.6" opacity="0.55"/>
+<rect x="1038.0" y="520.0" width="160.0" height="160.0" fill="#DED6C4" stroke="#6E675C" stroke-width="0.6" opacity="0.55"/>
+<rect x="1038.0" y="360.0" width="160.0" height="160.0" fill="#DED6C4" stroke="#6E675C" stroke-width="0.6" opacity="0.55"/>
+<rect x="1038.0" y="200.0" width="160.0" height="160.0" fill="#CFC6B2" stroke="#6E675C" stroke-width="0.6" opacity="0.55"/>
+<line x1="1070.0" y1="360.0" x2="1070.0" y2="200.0" stroke="#6E675C" stroke-width="0.4"/>
+<line x1="1102.0" y1="360.0" x2="1102.0" y2="200.0" stroke="#6E675C" stroke-width="0.4"/>
+<line x1="1134.0" y1="360.0" x2="1134.0" y2="200.0" stroke="#6E675C" stroke-width="0.4"/>
+<line x1="1166.0" y1="360.0" x2="1166.0" y2="200.0" stroke="#6E675C" stroke-width="0.4"/>
+<rect x="468.4" y="840.0" width="19.2" height="160.0" fill="#DED6C4" stroke="#6E675C" stroke-width="1" opacity="1"/>
+<rect x="468.4" y="840.0" width="19.2" height="160.0" fill="#DED6C4" stroke="#6E675C" stroke-width="1" opacity="1"/>
+<rect x="468.4" y="840.0" width="19.2" height="160.0" fill="#DED6C4" stroke="#6E675C" stroke-width="1" opacity="1"/>
+<rect x="468.4" y="840.0" width="19.2" height="160.0" fill="#DED6C4" stroke="#6E675C" stroke-width="1" opacity="1"/>
+<rect x="468.4" y="680.0" width="19.2" height="160.0" fill="#DED6C4" stroke="#6E675C" stroke-width="1" opacity="1"/>
+<rect x="468.4" y="520.0" width="19.2" height="160.0" fill="#DED6C4" stroke="#6E675C" stroke-width="1" opacity="1"/>
+<rect x="468.4" y="360.0" width="19.2" height="160.0" fill="#DED6C4" stroke="#6E675C" stroke-width="1" opacity="1"/>
+<rect x="468.4" y="200.0" width="19.2" height="160.0" fill="#DED6C4" stroke="#6E675C" stroke-width="1" opacity="1"/>
+<rect x="468.4" y="200.0" width="19.2" height="160.0" fill="#DED6C4" stroke="#6E675C" stroke-width="1" opacity="1"/>
+<rect x="468.4" y="200.0" width="19.2" height="160.0" fill="#DED6C4" stroke="#6E675C" stroke-width="1" opacity="1"/>
+<rect x="468.4" y="200.0" width="19.2" height="160.0" fill="#DED6C4" stroke="#6E675C" stroke-width="1" opacity="1"/>
+<rect x="438.0" y="369.6" width="40.0" height="460.8" fill="none" stroke="#6E675C" stroke-width="1.4" opacity="1" stroke-dasharray="5 3"/>
+<rect x="238.0" y="401.6" width="240.0" height="8.0" fill="#DED6C4" stroke="#6E675C" stroke-width="1" opacity="1"/>
+<rect x="238.0" y="790.4" width="240.0" height="8.0" fill="#DED6C4" stroke="#6E675C" stroke-width="1" opacity="1"/>
+<rect x="214.0" y="409.6" width="35.2" height="380.8" fill="none" stroke="#6E675C" stroke-width="1.4" opacity="1" stroke-dasharray="5 3"/>
+<rect x="274.8" y="502.4" width="326.4" height="195.2" fill="#E9B872" stroke="#8A5A22" stroke-width="1.1" opacity="0.92"/>
+<rect x="515.6" y="800.0" width="4.8" height="80.0" fill="#E9B872" stroke="#8A5A22" stroke-width="1.1" opacity="0.92"/>
+<rect x="515.6" y="320.0" width="4.8" height="80.0" fill="#E9B872" stroke="#8A5A22" stroke-width="1.1" opacity="0.92"/>
+<rect x="487.6" y="797.6" width="8.5" height="4.8" fill="none" stroke="#8A5A22" stroke-width="1" opacity="1" stroke-dasharray="3 2"/>
+<rect x="487.6" y="397.6" width="8.5" height="4.8" fill="none" stroke="#8A5A22" stroke-width="1" opacity="1" stroke-dasharray="3 2"/>
+<rect x="555.6" y="493.9" width="4.8" height="8.5" fill="#E9B872" stroke="#8A5A22" stroke-width="1.1" opacity="0.92"/>
+<rect x="487.6" y="840.0" width="6.4" height="160.0" fill="none" stroke="#8A5A22" stroke-width="1" opacity="1" stroke-dasharray="3 2"/>
+<rect x="487.6" y="200.0" width="6.4" height="160.0" fill="none" stroke="#8A5A22" stroke-width="1" opacity="1" stroke-dasharray="3 2"/>
+<rect x="487.6" y="840.0" width="4.8" height="160.0" fill="none" stroke="#8A5A22" stroke-width="1" opacity="1" stroke-dasharray="3 2"/>
+<rect x="487.6" y="200.0" width="4.8" height="160.0" fill="none" stroke="#8A5A22" stroke-width="1" opacity="1" stroke-dasharray="3 2"/>
+<rect x="954.0" y="851.2" width="168.0" height="137.6" fill="#E9B872" stroke="#8A5A22" stroke-width="1.1" opacity="0.92"/>
+<rect x="954.0" y="211.2" width="168.0" height="137.6" fill="#E9B872" stroke="#8A5A22" stroke-width="1.1" opacity="0.92"/>
+<rect x="487.6" y="840.0" width="4.8" height="160.0" fill="none" stroke="#8A5A22" stroke-width="1" opacity="1" stroke-dasharray="3 2"/>
+<rect x="487.6" y="200.0" width="4.8" height="160.0" fill="none" stroke="#8A5A22" stroke-width="1" opacity="1" stroke-dasharray="3 2"/>
+<rect x="398.8" y="568.8" width="62.4" height="62.4" fill="#F1D38A" stroke="#8A6A1E" stroke-width="1.1" opacity="0.92"/>
+<rect x="938.0" y="788.8" width="40.0" height="38.4" fill="#F1D38A" stroke="#8A6A1E" stroke-width="1.1" opacity="0.92"/>
+<rect x="801.2" y="284.0" width="153.6" height="120.0" fill="#F1D38A" stroke="#8A6A1E" stroke-width="1.1" opacity="0.92"/>
+<rect x="983.6" y="644.8" width="76.8" height="198.4" fill="#F1D38A" stroke="#8A6A1E" stroke-width="1.1" opacity="0.92"/>
+<rect x="494.0" y="881.6" width="19.2" height="76.8" fill="none" stroke="#8A6A1E" stroke-width="1" opacity="1" stroke-dasharray="3 2"/>
+<rect x="487.6" y="384.0" width="3.2" height="9.6" fill="none" stroke="#8A6A1E" stroke-width="1" opacity="1" stroke-dasharray="3 2"/>
+<rect x="953.2" y="803.2" width="9.6" height="9.6" fill="#F1D38A" stroke="#8A6A1E" stroke-width="1.1" opacity="0.92"/>
+<rect x="494.0" y="916.0" width="2.0" height="8.0" fill="none" stroke="#8A6A1E" stroke-width="1" opacity="1" stroke-dasharray="3 2"/>
+<rect x="494.0" y="276.0" width="2.0" height="8.0" fill="none" stroke="#8A6A1E" stroke-width="1" opacity="1" stroke-dasharray="3 2"/>
+<rect x="494.0" y="913.6" width="9.6" height="12.8" fill="none" stroke="#8A6A1E" stroke-width="1" opacity="1" stroke-dasharray="3 2"/>
+<circle cx="958.0" cy="808.0" r="160.0" fill="#8CCB7A" stroke="#8CCB7A" stroke-width="2" opacity="0.22"/>
+<text x="804.0" y="960.0" font-size="12" fill="#3E7A32" text-anchor="start" font-weight="normal">refuge ~1 m</text>
+<polyline points="718.0,888.0 718.0,312.0" fill="none" stroke="#D74724" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="10 6"/>
+<circle cx="718.0" cy="888.0" r="40.0" fill="none" stroke="#D74724" stroke-width="1.5" opacity="1"/>
+<text x="764.0" y="882.0" font-size="12" fill="#D74724" text-anchor="start" font-weight="normal">robot nettoyeur</text>
+<text x="764.0" y="898.0" font-size="12" fill="#D74724" text-anchor="start" font-weight="normal">magnétique</text>
+<polyline points="430.0,600.0 542.0,600.0 558.0,520.0 558.0,520.0 590.0,760.0 518.0,833.6 670.0,888.0 862.0,872.0 958.0,840.0" fill="none" stroke="#5FC9B8" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="430.0,600.0 558.0,520.0 718.0,600.0 862.0,728.0 958.0,840.0" fill="none" stroke="#2E8C7E" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="8 5"/>
+<polyline points="558.0,520.0 518.0,366.4 718.0,296.0 926.0,408.0 862.0,728.0 958.0,840.0" fill="none" stroke="#9ADDD2" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="3 4"/>
+<polyline points="430.0,600.0 286.0,536.0 430.0,600.0 430.0,600.0" fill="none" stroke="#7FB7AE" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="2 4"/>
+<line x1="542.0" y1="600.0" x2="638.0" y2="552.0" stroke="#3E7CB1" stroke-width="2" stroke-dasharray="6 4"/>
+<line x1="766.0" y1="872.0" x2="942.0" y2="840.0" stroke="#3E7CB1" stroke-width="2" stroke-dasharray="6 4"/>
+<circle cx="542.0" cy="600.0" r="5.0" fill="#FFFFFF" stroke="#2B2722" stroke-width="1.2" opacity="1"/>
+<circle cx="430.0" cy="600.0" r="5.0" fill="#FFFFFF" stroke="#2B2722" stroke-width="1.2" opacity="1"/>
+<circle cx="518.0" cy="840.0" r="5.0" fill="#FFFFFF" stroke="#2B2722" stroke-width="1.2" opacity="1"/>
+<circle cx="518.0" cy="360.0" r="5.0" fill="#FFFFFF" stroke="#2B2722" stroke-width="1.2" opacity="1"/>
+<circle cx="718.0" cy="600.0" r="5.0" fill="#FFFFFF" stroke="#2B2722" stroke-width="1.2" opacity="1"/>
+<circle cx="958.0" cy="760.0" r="5.0" fill="#FFFFFF" stroke="#2B2722" stroke-width="1.2" opacity="1"/>
+<circle cx="1038.0" cy="993.6" r="5.0" fill="#FFFFFF" stroke="#2B2722" stroke-width="1.2" opacity="1"/>
+<circle cx="1118.0" cy="760.0" r="5.0" fill="#FFFFFF" stroke="#2B2722" stroke-width="1.2" opacity="1"/>
+<circle cx="513.2" cy="920.0" r="9.0" fill="#E0A526" stroke="#2B2722" stroke-width="1" opacity="1"/>
+<text x="499.2" y="924.0" font-size="12" fill="#2B2722" text-anchor="end" font-weight="bold">Pip CP-04</text>
+<circle cx="404.0" cy="622.0" r="12.0" fill="#FFFFFF" stroke="#2B2722" stroke-width="1.5" opacity="1"/>
+<text x="404.0" y="627.0" font-size="13" fill="#2B2722" text-anchor="middle" font-weight="bold">1</text>
+<circle cx="542.0" cy="578.0" r="12.0" fill="#FFFFFF" stroke="#2B2722" stroke-width="1.5" opacity="1"/>
+<text x="542.0" y="583.0" font-size="13" fill="#2B2722" text-anchor="middle" font-weight="bold">2</text>
+<circle cx="578.0" cy="514.0" r="12.0" fill="#FFFFFF" stroke="#2B2722" stroke-width="1.5" opacity="1"/>
+<text x="578.0" y="519.0" font-size="13" fill="#2B2722" text-anchor="middle" font-weight="bold">3</text>
+<circle cx="638.0" cy="482.0" r="12.0" fill="#FFFFFF" stroke="#2B2722" stroke-width="1.5" opacity="1"/>
+<text x="638.0" y="487.0" font-size="13" fill="#2B2722" text-anchor="middle" font-weight="bold">4</text>
+<circle cx="568.0" cy="760.0" r="12.0" fill="#FFFFFF" stroke="#2B2722" stroke-width="1.5" opacity="1"/>
+<text x="568.0" y="765.0" font-size="13" fill="#2B2722" text-anchor="middle" font-weight="bold">5</text>
+<circle cx="934.0" cy="826.0" r="12.0" fill="#FFFFFF" stroke="#2B2722" stroke-width="1.5" opacity="1"/>
+<text x="934.0" y="831.0" font-size="13" fill="#2B2722" text-anchor="middle" font-weight="bold">6</text>
+<circle cx="1070.0" cy="816.0" r="12.0" fill="#FFFFFF" stroke="#2B2722" stroke-width="1.5" opacity="1"/>
+<text x="1070.0" y="821.0" font-size="13" fill="#2B2722" text-anchor="middle" font-weight="bold">7</text>
+<text x="358.0" y="556.0" font-size="13" fill="#2B2722" text-anchor="middle" font-weight="bold">sas de collecte</text>
+<text x="430.0" y="636.0" font-size="12" fill="#2B2722" text-anchor="middle" font-weight="normal">berceau</text>
+<text x="548.0" y="622.0" font-size="12" fill="#2B2722" text-anchor="start" font-weight="bold">H21</text>
+<text x="530.0" y="844.0" font-size="11" fill="#2B2722" text-anchor="start" font-weight="normal">poignée IVA</text>
+<text x="530.0" y="364.0" font-size="11" fill="#2B2722" text-anchor="start" font-weight="normal">poignée IVA</text>
+<text x="958.0" y="784.0" font-size="12" fill="#2B2722" text-anchor="middle" font-weight="normal">plante en bocal</text>
+<text x="1022.0" y="748.0" font-size="11" fill="#2B2722" text-anchor="middle" font-weight="normal">caisses</text>
+<text x="878.0" y="348.0" font-size="11" fill="#2B2722" text-anchor="middle" font-weight="normal">console Halden</text>
+<text x="1038.0" y="924.0" font-size="11" fill="#2B2722" text-anchor="middle" font-weight="normal">rack Bromo</text>
+<text x="1038.0" y="284.0" font-size="11" fill="#2B2722" text-anchor="middle" font-weight="normal">rack Bromo</text>
+<text x="1130.0" y="764.0" font-size="13" fill="#2B2722" text-anchor="start" font-weight="bold">→ tableau 2</text>
+<text x="238.0" y="386.0" font-size="11" fill="#2B2722" text-anchor="start" font-weight="normal">trappe extérieure</text>
+<line x1="238.0" y1="152.0" x2="478.0" y2="152.0" stroke="#2B2722" stroke-width="1"/>
+<line x1="238.0" y1="147.0" x2="238.0" y2="157.0" stroke="#2B2722" stroke-width="1"/>
+<line x1="478.0" y1="147.0" x2="478.0" y2="157.0" stroke="#2B2722" stroke-width="1"/>
+<text x="358.0" y="146.0" font-size="12" fill="#2B2722" text-anchor="middle" font-weight="normal">sas 1,50 m</text>
+<line x1="478.0" y1="152.0" x2="1118.0" y2="152.0" stroke="#2B2722" stroke-width="1"/>
+<line x1="478.0" y1="147.0" x2="478.0" y2="157.0" stroke="#2B2722" stroke-width="1"/>
+<line x1="1118.0" y1="147.0" x2="1118.0" y2="157.0" stroke="#2B2722" stroke-width="1"/>
+<text x="798.0" y="146.0" font-size="12" fill="#2B2722" text-anchor="middle" font-weight="normal">seuil 4,00 m (1 travée)</text>
+<line x1="146.0" y1="408.0" x2="146.0" y2="792.0" stroke="#2B2722" stroke-width="1"/>
+<line x1="141.0" y1="408.0" x2="151.0" y2="408.0" stroke="#2B2722" stroke-width="1"/>
+<line x1="141.0" y1="792.0" x2="151.0" y2="792.0" stroke="#2B2722" stroke-width="1"/>
+<text x="140.0" y="600.0" font-size="12" fill="#2B2722" text-anchor="middle" font-weight="normal" transform="rotate(-90 140.0 600.0)">écoutille Ø 2,40 m</text>
+<line x1="274.8" y1="724.8" x2="601.2" y2="724.8" stroke="#2B2722" stroke-width="1"/>
+<line x1="274.8" y1="719.8" x2="274.8" y2="729.8" stroke="#2B2722" stroke-width="1"/>
+<line x1="601.2" y1="719.8" x2="601.2" y2="729.8" stroke="#2B2722" stroke-width="1"/>
+<text x="438.0" y="718.8" font-size="11" fill="#2B2722" text-anchor="middle" font-weight="normal">berceau 2,04 m</text>
+<rect x="40.0" y="1099.0" width="18.0" height="14.0" fill="#DED6C4" stroke="#2B2722" stroke-width="0.6" opacity="1"/>
+<text x="64.0" y="1110.0" font-size="12" fill="#2B2722" text-anchor="start" font-weight="normal">structure (sol, cloison, sas)</text>
+<rect x="440.0" y="1099.0" width="18.0" height="14.0" fill="#E9B872" stroke="#2B2722" stroke-width="0.6" opacity="1"/>
+<text x="464.0" y="1110.0" font-size="12" fill="#2B2722" text-anchor="start" font-weight="normal">architecture (berceau, poignées, racks, panneaux)</text>
+<rect x="840.0" y="1099.0" width="18.0" height="14.0" fill="#F1D38A" stroke="#2B2722" stroke-width="0.6" opacity="1"/>
+<text x="864.0" y="1110.0" font-size="12" fill="#2B2722" text-anchor="start" font-weight="normal">habillage (conteneur, plante, caisses, console)</text>
+<rect x="40.0" y="1125.0" width="18.0" height="14.0" fill="#5FC9B8" stroke="#2B2722" stroke-width="0.6" opacity="1"/>
+<text x="64.0" y="1136.0" font-size="12" fill="#2B2722" text-anchor="start" font-weight="normal">voie sûre côté −Y (s'aplatir sous la poignée)</text>
+<rect x="440.0" y="1125.0" width="18.0" height="14.0" fill="#2E8C7E" stroke="#2B2722" stroke-width="0.6" opacity="1"/>
+<text x="464.0" y="1136.0" font-size="12" fill="#2B2722" text-anchor="start" font-weight="normal">voie rapide (couloir central)</text>
+<rect x="840.0" y="1125.0" width="18.0" height="14.0" fill="#9ADDD2" stroke="#2B2722" stroke-width="0.6" opacity="1"/>
+<text x="864.0" y="1136.0" font-size="12" fill="#2B2722" text-anchor="start" font-weight="normal">voie sûre côté +Y</text>
+<rect x="40.0" y="1151.0" width="18.0" height="14.0" fill="#D74724" stroke="#2B2722" stroke-width="0.6" opacity="1"/>
+<text x="64.0" y="1162.0" font-size="12" fill="#2B2722" text-anchor="start" font-weight="normal">patrouille du robot nettoyeur</text>
+<rect x="440.0" y="1151.0" width="18.0" height="14.0" fill="#8CCB7A" stroke="#2B2722" stroke-width="0.6" opacity="1"/>
+<text x="464.0" y="1162.0" font-size="12" fill="#2B2722" text-anchor="start" font-weight="normal">refuge biologique (plante en bocal)</text>
+<rect x="840.0" y="1151.0" width="18.0" height="14.0" fill="#3E7CB1" stroke="#2B2722" stroke-width="0.6" opacity="1"/>
+<text x="864.0" y="1162.0" font-size="12" fill="#2B2722" text-anchor="start" font-weight="normal">ligne de lancer</text>
+<text x="40.0" y="1194.0" font-size="12" fill="#2B2722" text-anchor="start" font-weight="normal">Cercles numérotés : beats du tableau (panneau 4). Petits cercles blancs : passages annotés. Contours pointillés : pièces en hauteur ou cadres d'écoutille.</text>
+<text x="40.0" y="1216.0" font-size="12" fill="#2B2722" text-anchor="start" font-weight="normal">Repère de la nef : origine au centre du sol, +X vers les travées, +Y vers la baie Vénus, +Z vers le haut.</text>
+<text x="1240.0" y="150.0" font-size="20" fill="#2B2722" text-anchor="start" font-weight="bold">2 · Coupe verticale A-A (y ≈ 0)</text>
+<rect x="1333.0" y="600.0" width="605.0" height="8.8" fill="#DED6C4" stroke="#6E675C" stroke-width="1" opacity="1"/>
+<rect x="1333.0" y="294.2" width="165.0" height="5.5" fill="#DED6C4" stroke="#6E675C" stroke-width="1" opacity="1"/>
+<rect x="1333.0" y="561.5" width="165.0" height="5.5" fill="#DED6C4" stroke="#6E675C" stroke-width="1" opacity="1"/>
+<rect x="1316.5" y="299.7" width="24.2" height="261.8" fill="#DED6C4" stroke="#6E675C" stroke-width="1" opacity="1"/>
+<rect x="1491.4" y="160.0" width="13.2" height="110.0" fill="#DED6C4" stroke="#6E675C" stroke-width="1" opacity="1"/>
+<rect x="1491.4" y="562.6" width="13.2" height="37.4" fill="#DED6C4" stroke="#6E675C" stroke-width="1" opacity="1"/>
+<rect x="1470.5" y="272.2" width="27.5" height="26.4" fill="none" stroke="#6E675C" stroke-width="1.2" opacity="1" stroke-dasharray="5 3"/>
+<rect x="1470.5" y="562.6" width="27.5" height="26.4" fill="none" stroke="#6E675C" stroke-width="1.2" opacity="1" stroke-dasharray="5 3"/>
+<rect x="1358.3" y="468.0" width="224.4" height="24.2" fill="#E9B872" stroke="#8A5A22" stroke-width="1" opacity="1"/>
+<rect x="1443.5" y="418.5" width="42.9" height="49.5" fill="#F1D38A" stroke="#8A6A1E" stroke-width="1" opacity="1"/>
+<ellipse cx="1503.5" cy="464.7" rx="3.3" ry="3.3" fill="#5FC9B8" stroke="#2B2722" stroke-width="1"/>
+<rect x="1635.5" y="582.7" width="55.0" height="17.3" fill="none" stroke="#D74724" stroke-width="1.5" opacity="1" stroke-dasharray="4 3"/>
+<text x="1663.0" y="574.7" font-size="11" fill="#D74724" text-anchor="middle" font-weight="normal">robot nettoyeur (traverse)</text>
+<rect x="1814.2" y="564.8" width="27.5" height="35.2" fill="#8CCB7A" stroke="#3E7A32" stroke-width="1" opacity="0.7"/>
+<text x="1828.0" y="556.8" font-size="11" fill="#2B2722" text-anchor="middle" font-weight="normal">plante (y = −1,3)</text>
+<polyline points="1465.0,464.7 1542.0,464.7 1553.0,464.7 1553.0,596.7 1663.0,596.7 1762.0,596.7 1828.0,596.7" fill="none" stroke="#2E8C7E" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="8 5"/>
+<line x1="1319.0" y1="468.0" x2="1319.0" y2="600.0" stroke="#2B2722" stroke-width="1"/>
+<line x1="1314.0" y1="468.0" x2="1324.0" y2="468.0" stroke="#2B2722" stroke-width="1"/>
+<line x1="1314.0" y1="600.0" x2="1324.0" y2="600.0" stroke="#2B2722" stroke-width="1"/>
+<text x="1313.0" y="534.0" font-size="11" fill="#2B2722" text-anchor="middle" font-weight="normal" transform="rotate(-90 1313.0 534.0)">1,20 m</text>
+<line x1="1954.5" y1="298.6" x2="1954.5" y2="562.6" stroke="#2B2722" stroke-width="1"/>
+<line x1="1949.5" y1="298.6" x2="1959.5" y2="298.6" stroke="#2B2722" stroke-width="1"/>
+<line x1="1949.5" y1="562.6" x2="1959.5" y2="562.6" stroke="#2B2722" stroke-width="1"/>
+<text x="1948.5" y="430.6" font-size="11" fill="#2B2722" text-anchor="middle" font-weight="normal" transform="rotate(-90 1948.5 430.6)">Ø 2,40 m</text>
+<line x1="1300.0" y1="600.0" x2="1971.0" y2="600.0" stroke="#2B2722" stroke-width="1"/>
+<text x="1388.0" y="634.0" font-size="11" fill="#7A7268" text-anchor="middle" font-weight="normal">-13</text>
+<text x="1498.0" y="634.0" font-size="11" fill="#7A7268" text-anchor="middle" font-weight="normal">-12</text>
+<text x="1608.0" y="634.0" font-size="11" fill="#7A7268" text-anchor="middle" font-weight="normal">-11</text>
+<text x="1718.0" y="634.0" font-size="11" fill="#7A7268" text-anchor="middle" font-weight="normal">-10</text>
+<text x="1828.0" y="634.0" font-size="11" fill="#7A7268" text-anchor="middle" font-weight="normal">-9</text>
+<text x="1938.0" y="634.0" font-size="11" fill="#7A7268" text-anchor="middle" font-weight="normal">-8</text>
+<text x="1415.5" y="259.0" font-size="11" fill="#2B2722" text-anchor="middle" font-weight="normal">axe du sas z = 1,54 m</text>
+<text x="1415.5" y="539.5" font-size="11" fill="#2B2722" text-anchor="middle" font-weight="normal">dessous du berceau : 0,98 m</text>
+<text x="1539.8" y="456.0" font-size="11" fill="#2B2722" text-anchor="start" font-weight="bold">H21</text>
+<text x="1465.0" y="412.5" font-size="11" fill="#2B2722" text-anchor="middle" font-weight="normal">conteneur vide</text>
+<text x="1240.0" y="680.0" font-size="12" fill="#2B2722" text-anchor="start" font-weight="normal">Berceau à 1,20 m = 20 hauteurs de glue. Descente par la poignée verticale de son flanc,</text>
+<text x="1240.0" y="698.0" font-size="12" fill="#2B2722" text-anchor="start" font-weight="normal">ou petit lancer à réception molle (sans rebond).</text>
+<text x="1240.0" y="760.0" font-size="20" fill="#2B2722" text-anchor="start" font-weight="bold">3 · Coupe à l'échelle de la glue (×20) — sous la poignée IVA</text>
+<rect x="1302.0" y="1060.0" width="608.0" height="32.0" fill="#DED6C4" stroke="#6E675C" stroke-width="1" opacity="1"/>
+<rect x="1350.0" y="938.4" width="64.0" height="121.6" fill="#E9B872" stroke="#8A5A22" stroke-width="1" opacity="1"/>
+<rect x="1670.0" y="938.4" width="64.0" height="121.6" fill="#E9B872" stroke="#8A5A22" stroke-width="1" opacity="1"/>
+<rect x="1350.0" y="890.4" width="384.0" height="48.0" fill="#E9B872" stroke="#8A5A22" stroke-width="1" opacity="1"/>
+<ellipse cx="1542.0" cy="1012.0" rx="108.8" ry="44.8" fill="#5FC9B8" stroke="#2B2722" stroke-width="1" opacity="0.85"/>
+<circle cx="1516.4" cy="1005.6" r="4.0" fill="#1E3B38" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="1567.6" cy="1005.6" r="4.0" fill="#1E3B38" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="1846.0" cy="964.0" r="96.0" fill="#5FC9B8" stroke="#2B2722" stroke-width="1" opacity="0.55"/>
+<circle cx="1820.4" cy="951.2" r="4.0" fill="#1E3B38" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="1871.6" cy="951.2" r="4.0" fill="#1E3B38" stroke="none" stroke-width="1" opacity="1"/>
+<text x="1846.0" y="858.0" font-size="12" fill="#2B2722" text-anchor="middle" font-weight="normal">glue 6 cm au repos</text>
+<line x1="1324.4" y1="938.4" x2="1324.4" y2="1060.0" stroke="#2B2722" stroke-width="1"/>
+<line x1="1319.4" y1="938.4" x2="1329.4" y2="938.4" stroke="#2B2722" stroke-width="1"/>
+<line x1="1319.4" y1="1060.0" x2="1329.4" y2="1060.0" stroke="#2B2722" stroke-width="1"/>
+<text x="1318.4" y="999.2" font-size="12" fill="#2B2722" text-anchor="middle" font-weight="normal" transform="rotate(-90 1318.4 999.2)">3,8 cm</text>
+<text x="1542.0" y="880.4" font-size="11" fill="#2B2722" text-anchor="middle" font-weight="normal">poignée IVA (coupe en travers)</text>
+<text x="1240.0" y="1100.0" font-size="12" fill="#2B2722" text-anchor="start" font-weight="normal">Dégagement réel sous une poignée IVA : 3,8 cm. La glue de 6 cm passe en s'aplatissant (minimum 2 cm).</text>
+<text x="1240.0" y="1120.0" font-size="12" fill="#2B2722" text-anchor="start" font-weight="normal">Voie sûre : elle longe la cloison, hors du passage du robot nettoyeur magnétique.</text>
+<line x1="40.0" y1="1240.0" x2="1960.0" y2="1240.0" stroke="#E6E0D4" stroke-width="1.5"/>
+<text x="40.0" y="1270.0" font-size="20" fill="#2B2722" text-anchor="start" font-weight="bold">4 · Beats du tableau</text>
+<circle cx="50.0" cy="1301.0" r="11.0" fill="#FFFFFF" stroke="#2B2722" stroke-width="1.2" opacity="1"/>
+<text x="50.0" y="1306.0" font-size="12" fill="#2B2722" text-anchor="middle" font-weight="bold">1</text>
+<text x="70.0" y="1306.0" font-size="13" fill="#2B2722" text-anchor="start" font-weight="bold">Départ</text>
+<text x="70.0" y="1324.0" font-size="12" fill="#2B2722" text-anchor="start" font-weight="normal">La glue se réveille sur le berceau, à côté du conteneur vide. Le petit a été emporté vers le</text>
+<text x="70.0" y="1340.0" font-size="12" fill="#2B2722" text-anchor="start" font-weight="normal">labo.</text>
+<circle cx="50.0" cy="1361.0" r="11.0" fill="#FFFFFF" stroke="#2B2722" stroke-width="1.2" opacity="1"/>
+<text x="50.0" y="1366.0" font-size="12" fill="#2B2722" text-anchor="middle" font-weight="bold">2</text>
+<text x="70.0" y="1366.0" font-size="13" fill="#2B2722" text-anchor="start" font-weight="bold">Appel</text>
+<text x="70.0" y="1384.0" font-size="12" fill="#2B2722" text-anchor="start" font-weight="normal">Au rebord H21, la résonance douce de R-12 vient du fond de la nef ; Pip pulse depuis sa niche et</text>
+<text x="70.0" y="1400.0" font-size="12" fill="#2B2722" text-anchor="start" font-weight="normal">oriente vers la plante.</text>
+<circle cx="50.0" cy="1421.0" r="11.0" fill="#FFFFFF" stroke="#2B2722" stroke-width="1.2" opacity="1"/>
+<text x="50.0" y="1426.0" font-size="12" fill="#2B2722" text-anchor="middle" font-weight="bold">3</text>
+<text x="70.0" y="1426.0" font-size="13" fill="#2B2722" text-anchor="start" font-weight="bold">Descente</text>
+<text x="70.0" y="1444.0" font-size="12" fill="#2B2722" text-anchor="start" font-weight="normal">Descendre le long de la poignée verticale du flanc du berceau jusqu'au sol, ou petit saut</text>
+<text x="70.0" y="1460.0" font-size="12" fill="#2B2722" text-anchor="start" font-weight="normal">amorti.</text>
+<circle cx="50.0" cy="1481.0" r="11.0" fill="#FFFFFF" stroke="#2B2722" stroke-width="1.2" opacity="1"/>
+<text x="50.0" y="1486.0" font-size="12" fill="#2B2722" text-anchor="middle" font-weight="bold">4</text>
+<text x="70.0" y="1486.0" font-size="13" fill="#2B2722" text-anchor="start" font-weight="bold">Danger lisible</text>
+<text x="70.0" y="1504.0" font-size="12" fill="#2B2722" text-anchor="start" font-weight="normal">Le robot nettoyeur magnétique balaie le seuil en travers. On lit son trajet avant de s'engager.</text>
+<circle cx="50.0" cy="1525.0" r="11.0" fill="#FFFFFF" stroke="#2B2722" stroke-width="1.2" opacity="1"/>
+<text x="50.0" y="1530.0" font-size="12" fill="#2B2722" text-anchor="middle" font-weight="bold">5</text>
+<text x="70.0" y="1530.0" font-size="13" fill="#2B2722" text-anchor="start" font-weight="bold">Choix de voie</text>
+<text x="70.0" y="1548.0" font-size="12" fill="#2B2722" text-anchor="start" font-weight="normal">Voie sûre : longer la cloison et s'aplatir sous la poignée IVA (3,8 cm). Voie rapide : traverser</text>
+<text x="70.0" y="1564.0" font-size="12" fill="#2B2722" text-anchor="start" font-weight="normal">le couloir central entre deux passages du robot.</text>
+<circle cx="50.0" cy="1585.0" r="11.0" fill="#FFFFFF" stroke="#2B2722" stroke-width="1.2" opacity="1"/>
+<text x="50.0" y="1590.0" font-size="12" fill="#2B2722" text-anchor="middle" font-weight="bold">6</text>
+<text x="70.0" y="1590.0" font-size="13" fill="#2B2722" text-anchor="start" font-weight="bold">Refuge</text>
+<text x="70.0" y="1608.0" font-size="12" fill="#2B2722" text-anchor="start" font-weight="normal">Atteindre la plante en bocal : la glue récupère, le tableau est réussi.</text>
+<circle cx="50.0" cy="1629.0" r="11.0" fill="#FFFFFF" stroke="#2B2722" stroke-width="1.2" opacity="1"/>
+<text x="50.0" y="1634.0" font-size="12" fill="#2B2722" text-anchor="middle" font-weight="bold">7</text>
+<text x="70.0" y="1634.0" font-size="13" fill="#2B2722" text-anchor="start" font-weight="bold">Sortie</text>
+<text x="70.0" y="1652.0" font-size="12" fill="#2B2722" text-anchor="start" font-weight="normal">Depuis le refuge, le labo Halden s'ouvre vers +X : départ du tableau 2.</text>
+<text x="70.0" y="1684.0" font-size="12" fill="#5A534A" text-anchor="start" font-weight="normal">Suite — tableau-02 : du refuge vers le labo Halden, en suivant la bulle d'un humain</text>
+<text x="1180.0" y="1270.0" font-size="20" fill="#2B2722" text-anchor="start" font-weight="bold">5 · Manifeste des pièces</text>
+<text x="1180.0" y="1306.0" font-size="12" fill="#2B2722" text-anchor="start" font-weight="bold">Prefab</text>
+<text x="1510.0" y="1306.0" font-size="12" fill="#2B2722" text-anchor="end" font-weight="bold">Nb</text>
+<text x="1550.0" y="1306.0" font-size="12" fill="#2B2722" text-anchor="start" font-weight="bold">Couche</text>
+<line x1="1180.0" y1="1314.0" x2="1660.0" y2="1314.0" stroke="#2B2722" stroke-width="1"/>
+<text x="1180.0" y="1334.0" font-size="12" fill="#2B2722" text-anchor="start" font-weight="normal">Struct_Airlock_Shell_240_01</text>
+<text x="1510.0" y="1334.0" font-size="12" fill="#2B2722" text-anchor="end" font-weight="normal">1</text>
+<text x="1550.0" y="1334.0" font-size="12" fill="#2B2722" text-anchor="start" font-weight="normal">structure</text>
+<text x="1180.0" y="1354.0" font-size="12" fill="#2B2722" text-anchor="start" font-weight="normal">Struct_Bulkhead_Panel_1m_01</text>
+<text x="1510.0" y="1354.0" font-size="12" fill="#2B2722" text-anchor="end" font-weight="normal">11</text>
+<text x="1550.0" y="1354.0" font-size="12" fill="#2B2722" text-anchor="start" font-weight="normal">structure</text>
+<text x="1180.0" y="1374.0" font-size="12" fill="#2B2722" text-anchor="start" font-weight="normal">Struct_Floor_Panel_1m_01</text>
+<text x="1510.0" y="1374.0" font-size="12" fill="#2B2722" text-anchor="end" font-weight="normal">24</text>
+<text x="1550.0" y="1374.0" font-size="12" fill="#2B2722" text-anchor="start" font-weight="normal">structure</text>
+<text x="1180.0" y="1394.0" font-size="12" fill="#2B2722" text-anchor="start" font-weight="normal">Struct_Grate_Panel_1m_01</text>
+<text x="1510.0" y="1394.0" font-size="12" fill="#2B2722" text-anchor="end" font-weight="normal">6</text>
+<text x="1550.0" y="1394.0" font-size="12" fill="#2B2722" text-anchor="start" font-weight="normal">structure</text>
+<text x="1180.0" y="1414.0" font-size="12" fill="#2B2722" text-anchor="start" font-weight="normal">Struct_Hatch_Outer_240_01</text>
+<text x="1510.0" y="1414.0" font-size="12" fill="#2B2722" text-anchor="end" font-weight="normal">1</text>
+<text x="1550.0" y="1414.0" font-size="12" fill="#2B2722" text-anchor="start" font-weight="normal">structure</text>
+<text x="1180.0" y="1434.0" font-size="12" fill="#2B2722" text-anchor="start" font-weight="normal">Struct_Hatch_Ring_240_01</text>
+<text x="1510.0" y="1434.0" font-size="12" fill="#2B2722" text-anchor="end" font-weight="normal">1</text>
+<text x="1550.0" y="1434.0" font-size="12" fill="#2B2722" text-anchor="start" font-weight="normal">structure</text>
+<text x="1180.0" y="1454.0" font-size="12" fill="#2B2722" text-anchor="start" font-weight="normal">Archi_Cable_Tray_1m_01</text>
+<text x="1510.0" y="1454.0" font-size="12" fill="#2B2722" text-anchor="end" font-weight="normal">2</text>
+<text x="1550.0" y="1454.0" font-size="12" fill="#2B2722" text-anchor="start" font-weight="normal">architecture</text>
+<text x="1180.0" y="1474.0" font-size="12" fill="#2B2722" text-anchor="start" font-weight="normal">Archi_Cradle_Sample_01</text>
+<text x="1510.0" y="1474.0" font-size="12" fill="#2B2722" text-anchor="end" font-weight="normal">1</text>
+<text x="1550.0" y="1474.0" font-size="12" fill="#2B2722" text-anchor="start" font-weight="normal">architecture</text>
+<text x="1180.0" y="1494.0" font-size="12" fill="#2B2722" text-anchor="start" font-weight="normal">Archi_Handrail_IVA_25cm_01</text>
+<text x="1510.0" y="1494.0" font-size="12" fill="#2B2722" text-anchor="end" font-weight="normal">3</text>
+<text x="1550.0" y="1494.0" font-size="12" fill="#2B2722" text-anchor="start" font-weight="normal">architecture</text>
+<text x="1180.0" y="1514.0" font-size="12" fill="#2B2722" text-anchor="start" font-weight="normal">Archi_Handrail_IVA_50cm_01</text>
+<text x="1510.0" y="1514.0" font-size="12" fill="#2B2722" text-anchor="end" font-weight="normal">2</text>
+<text x="1550.0" y="1514.0" font-size="12" fill="#2B2722" text-anchor="start" font-weight="normal">architecture</text>
+<text x="1180.0" y="1534.0" font-size="12" fill="#2B2722" text-anchor="start" font-weight="normal">Archi_Rack_Bromo_01</text>
+<text x="1510.0" y="1534.0" font-size="12" fill="#2B2722" text-anchor="end" font-weight="normal">2</text>
+<text x="1550.0" y="1534.0" font-size="12" fill="#2B2722" text-anchor="start" font-weight="normal">architecture</text>
+<text x="1180.0" y="1554.0" font-size="12" fill="#2B2722" text-anchor="start" font-weight="normal">Archi_Wall_Panel_Quilted_01</text>
+<text x="1510.0" y="1554.0" font-size="12" fill="#2B2722" text-anchor="end" font-weight="normal">2</text>
+<text x="1550.0" y="1554.0" font-size="12" fill="#2B2722" text-anchor="start" font-weight="normal">architecture</text>
+<text x="1180.0" y="1574.0" font-size="12" fill="#2B2722" text-anchor="start" font-weight="normal">Archi_Wall_Panel_Wood_01</text>
+<text x="1510.0" y="1574.0" font-size="12" fill="#2B2722" text-anchor="end" font-weight="normal">2</text>
+<text x="1550.0" y="1574.0" font-size="12" fill="#2B2722" text-anchor="start" font-weight="normal">architecture</text>
+<text x="1180.0" y="1594.0" font-size="12" fill="#2B2722" text-anchor="start" font-weight="normal">Dress_BioPlant_Jar_01</text>
+<text x="1510.0" y="1594.0" font-size="12" fill="#2B2722" text-anchor="end" font-weight="normal">1</text>
+<text x="1550.0" y="1594.0" font-size="12" fill="#2B2722" text-anchor="start" font-weight="normal">habillage</text>
+<text x="1180.0" y="1614.0" font-size="12" fill="#2B2722" text-anchor="start" font-weight="normal">Dress_Cable_Loop_01</text>
+<text x="1510.0" y="1614.0" font-size="12" fill="#2B2722" text-anchor="end" font-weight="normal">1</text>
+<text x="1550.0" y="1614.0" font-size="12" fill="#2B2722" text-anchor="start" font-weight="normal">habillage</text>
+<text x="1180.0" y="1634.0" font-size="12" fill="#2B2722" text-anchor="start" font-weight="normal">Dress_HaldenCrate_01</text>
+<text x="1510.0" y="1634.0" font-size="12" fill="#2B2722" text-anchor="end" font-weight="normal">1</text>
+<text x="1550.0" y="1634.0" font-size="12" fill="#2B2722" text-anchor="start" font-weight="normal">habillage</text>
+<text x="1180.0" y="1654.0" font-size="12" fill="#2B2722" text-anchor="start" font-weight="normal">Dress_Indicator_Lamp_01</text>
+<text x="1510.0" y="1654.0" font-size="12" fill="#2B2722" text-anchor="end" font-weight="normal">2</text>
+<text x="1550.0" y="1654.0" font-size="12" fill="#2B2722" text-anchor="start" font-weight="normal">habillage</text>
+<text x="1180.0" y="1674.0" font-size="12" fill="#2B2722" text-anchor="start" font-weight="normal">Dress_LabConsole_Halden_01</text>
+<text x="1510.0" y="1674.0" font-size="12" fill="#2B2722" text-anchor="end" font-weight="normal">1</text>
+<text x="1550.0" y="1674.0" font-size="12" fill="#2B2722" text-anchor="start" font-weight="normal">habillage</text>
+<text x="1180.0" y="1694.0" font-size="12" fill="#2B2722" text-anchor="start" font-weight="normal">Dress_Pip_Niche_01</text>
+<text x="1510.0" y="1694.0" font-size="12" fill="#2B2722" text-anchor="end" font-weight="normal">1</text>
+<text x="1550.0" y="1694.0" font-size="12" fill="#2B2722" text-anchor="start" font-weight="normal">habillage</text>
+<text x="1180.0" y="1714.0" font-size="12" fill="#2B2722" text-anchor="start" font-weight="normal">Dress_SamplePod_01</text>
+<text x="1510.0" y="1714.0" font-size="12" fill="#2B2722" text-anchor="end" font-weight="normal">1</text>
+<text x="1550.0" y="1714.0" font-size="12" fill="#2B2722" text-anchor="start" font-weight="normal">habillage</text>
+<text x="1180.0" y="1734.0" font-size="12" fill="#2B2722" text-anchor="start" font-weight="normal">Dress_Strap_01</text>
+<text x="1510.0" y="1734.0" font-size="12" fill="#2B2722" text-anchor="end" font-weight="normal">2</text>
+<text x="1550.0" y="1734.0" font-size="12" fill="#2B2722" text-anchor="start" font-weight="normal">habillage</text>
+<line x1="1180.0" y1="1744.0" x2="1660.0" y2="1744.0" stroke="#2B2722" stroke-width="1"/>
+<text x="1180.0" y="1768.0" font-size="12" fill="#2B2722" text-anchor="start" font-weight="bold">Total : 68 pièces, 21 prefabs</text>
+<text x="1180.0" y="1788.0" font-size="12" fill="#2B2722" text-anchor="start" font-weight="normal">Budget estimé : 35192 triangles / 150000</text>
+</svg>

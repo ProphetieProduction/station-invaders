@@ -31,7 +31,7 @@ Later ideas, kept for after the slice, are listed in the design document.
 The game is **not finished**, and the playable loop is **not demonstrated**.
 
 - The Unity 6 project is in `Unity/`. The main scene is `Unity/Assets/Scenes/VerticalSlice.unity`, and **New game** in the main menu loads it.
-- The nave is still the original model exported in one piece from Blender (`Blender/`). The modular, blueprint-based level design has not been built yet.
+- The nave is still the original model exported in one piece from Blender (`Blender/`). The modular, blueprint-based level design has started in `LevelDesign/`: the dimensioned blueprint of Tableau 1 (leaving the sample airlock) is proposed and checked, and waits for validation before any modelling.
 - The scene brings together the nave, the intro, the crew, Pip, the young in R-12, the cleaner robot and the glue systems.
 - The latest automated Play test (23 December 2026) fails before the electric node: the glue gets stuck on the way and never reaches it. The route from the airlock to freeing the young is therefore not playable end to end yet.
 - The playable glue uses the `Glue_Squishy` visual, which still looks like a rigid cream sphere. The soft, slow-recovering Venusian cloud look is not achieved yet.
@@ -52,6 +52,7 @@ station-invaders/
 │   ├── station-invaders-astra-blender-prompt.md  Blender prompt for the nave
 │   └── refs/                  reference images
 ├── Blender/                   nave source: build scripts, .blend file and FBX/GLB exports
+├── LevelDesign/               modular level design: blueprint schema, checker, board drawing and Tableau 1
 └── Unity/                     Unity 6 project (scenes, scripts, models, audio)
 ```
 
@@ -67,6 +68,7 @@ No public build is available yet. `Unity/README.md` describes the Unity project 
 - [Soft glue research](Docs/blob-squishy-architecture.md) (in French)
 - [Blender prompt for the nave](Docs/station-invaders-astra-blender-prompt.md) (in French)
 - [Vertical slice integration](Unity/Integration.md) (in French)
+- [Modular level design folder](LevelDesign/README.md) (in French), with the [Tableau 1 reference dossier](LevelDesign/tableau-01/dossier-references.md)
 
 ## Branding
 

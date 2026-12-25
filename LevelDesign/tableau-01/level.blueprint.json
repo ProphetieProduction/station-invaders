@@ -1,0 +1,1695 @@
+{
+  "schema": "grok.level.blueprint/1",
+  "level": "station-invaders/tableau-01-sas-de-collecte",
+  "note": "Tableau 1 de Station Invaders. Une action, un lieu : sortir du sas de collecte et rejoindre le premier refuge biologique (plante en bocal) sans se faire aspirer par le robot nettoyeur magnétique. Repère de la nef : origine au centre du sol, +X vers les travées, +Y vers la baie Vénus, +Z haut. Statut : proposition à valider par Steve avant toute modélisation.",
+  "units": "m",
+  "axes": "z-up",
+  "grids": {
+    "macro": 1.0,
+    "travee": 4.0,
+    "sub": 0.25,
+    "micro": 0.01
+  },
+  "player": {
+    "name": "glue",
+    "size": 0.06,
+    "squeeze_min": 0.02,
+    "eye_height": 0.05,
+    "walkable_z": 0
+  },
+  "kits": [
+    "SM_SI"
+  ],
+  "tableau": {
+    "id": "tableau-01",
+    "titre": "Sortir du sas de collecte",
+    "action": "Rejoindre le premier refuge biologique depuis le berceau du sas, en lisant la patrouille du robot nettoyeur magnétique.",
+    "lieu": "Sas de collecte d'échantillons (extrémité −X) et seuil de la nef, x de −13,5 à −8,0 m, y de −2,5 à +2,5 m",
+    "quart": "1 · Travail / labo",
+    "suite": "tableau-02 : du refuge vers le labo Halden, en suivant la bulle d'un humain",
+    "beats": [
+      {
+        "n": 1,
+        "nom": "Départ",
+        "pos": [
+          -12.3,
+          0,
+          1.2
+        ],
+        "texte": "La glue se réveille sur le berceau, à côté du conteneur vide. Le petit a été emporté vers le labo."
+      },
+      {
+        "n": 2,
+        "nom": "Appel",
+        "pos": [
+          -11.6,
+          0,
+          1.2
+        ],
+        "texte": "Au rebord H21, la résonance douce de R-12 vient du fond de la nef ; Pip pulse depuis sa niche et oriente vers la plante."
+      },
+      {
+        "n": 3,
+        "nom": "Descente",
+        "pos": [
+          -11.5,
+          0.5,
+          0.75
+        ],
+        "texte": "Descendre le long de la poignée verticale du flanc du berceau jusqu'au sol, ou petit saut amorti."
+      },
+      {
+        "n": 4,
+        "nom": "Danger lisible",
+        "pos": [
+          -11.0,
+          0.6,
+          0.05
+        ],
+        "texte": "Le robot nettoyeur magnétique balaie le seuil en travers. On lit son trajet avant de s'engager."
+      },
+      {
+        "n": 5,
+        "nom": "Choix de voie",
+        "pos": [
+          -11.3,
+          -1.0,
+          0.05
+        ],
+        "texte": "Voie sûre : longer la cloison et s'aplatir sous la poignée IVA (3,8 cm). Voie rapide : traverser le couloir central entre deux passages du robot."
+      },
+      {
+        "n": 6,
+        "nom": "Refuge",
+        "pos": [
+          -9,
+          -1.3,
+          0.05
+        ],
+        "texte": "Atteindre la plante en bocal : la glue récupère, le tableau est réussi."
+      },
+      {
+        "n": 7,
+        "nom": "Sortie",
+        "pos": [
+          -8.3,
+          -1.2,
+          0.05
+        ],
+        "texte": "Depuis le refuge, le labo Halden s'ouvre vers +X : départ du tableau 2."
+      }
+    ]
+  },
+  "pieces": [
+    {
+      "id": "T1_floor_0_0",
+      "prefab": "SM_SI_Struct_Floor_Panel_1m_01",
+      "layer": "structural",
+      "pos": [
+        -13,
+        -2,
+        0
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "role": "sol du sas de collecte, sous le berceau"
+    },
+    {
+      "id": "T1_floor_0_1",
+      "prefab": "SM_SI_Struct_Floor_Panel_1m_01",
+      "layer": "structural",
+      "pos": [
+        -13,
+        -1,
+        0
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "role": "sol du sas de collecte, sous le berceau"
+    },
+    {
+      "id": "T1_floor_0_2",
+      "prefab": "SM_SI_Struct_Floor_Panel_1m_01",
+      "layer": "structural",
+      "pos": [
+        -13,
+        0,
+        0
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "role": "sol du sas de collecte, sous le berceau"
+    },
+    {
+      "id": "T1_floor_0_3",
+      "prefab": "SM_SI_Struct_Floor_Panel_1m_01",
+      "layer": "structural",
+      "pos": [
+        -13,
+        1,
+        0
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "role": "sol du sas de collecte, sous le berceau"
+    },
+    {
+      "id": "T1_floor_0_4",
+      "prefab": "SM_SI_Struct_Floor_Panel_1m_01",
+      "layer": "structural",
+      "pos": [
+        -13,
+        2,
+        0
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "role": "sol du sas de collecte, sous le berceau"
+    },
+    {
+      "id": "T1_floor_1_0",
+      "prefab": "SM_SI_Struct_Floor_Panel_1m_01",
+      "layer": "structural",
+      "pos": [
+        -12,
+        -2,
+        0
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "role": "sol du sas de collecte, sous le berceau"
+    },
+    {
+      "id": "T1_floor_1_1",
+      "prefab": "SM_SI_Struct_Floor_Panel_1m_01",
+      "layer": "structural",
+      "pos": [
+        -12,
+        -1,
+        0
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "role": "sol du sas de collecte, sous le berceau"
+    },
+    {
+      "id": "T1_floor_1_2",
+      "prefab": "SM_SI_Struct_Floor_Panel_1m_01",
+      "layer": "structural",
+      "pos": [
+        -12,
+        0,
+        0
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "role": "sol du sas de collecte, sous le berceau"
+    },
+    {
+      "id": "T1_floor_1_3",
+      "prefab": "SM_SI_Struct_Floor_Panel_1m_01",
+      "layer": "structural",
+      "pos": [
+        -12,
+        1,
+        0
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "role": "sol du sas de collecte, sous le berceau"
+    },
+    {
+      "id": "T1_floor_1_4",
+      "prefab": "SM_SI_Struct_Floor_Panel_1m_01",
+      "layer": "structural",
+      "pos": [
+        -12,
+        2,
+        0
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "role": "sol du sas de collecte, sous le berceau"
+    },
+    {
+      "id": "T1_floor_2_0",
+      "prefab": "SM_SI_Struct_Floor_Panel_1m_01",
+      "layer": "structural",
+      "pos": [
+        -11,
+        -2,
+        0
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "role": "sol de la nef"
+    },
+    {
+      "id": "T1_floor_2_1",
+      "prefab": "SM_SI_Struct_Floor_Panel_1m_01",
+      "layer": "structural",
+      "pos": [
+        -11,
+        -1,
+        0
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "role": "sol de la nef"
+    },
+    {
+      "id": "T1_floor_2_2",
+      "prefab": "SM_SI_Struct_Floor_Panel_1m_01",
+      "layer": "structural",
+      "pos": [
+        -11,
+        0,
+        0
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "role": "sol de la nef"
+    },
+    {
+      "id": "T1_floor_2_3",
+      "prefab": "SM_SI_Struct_Floor_Panel_1m_01",
+      "layer": "structural",
+      "pos": [
+        -11,
+        1,
+        0
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "role": "sol de la nef"
+    },
+    {
+      "id": "T1_floor_2_4",
+      "prefab": "SM_SI_Struct_Floor_Panel_1m_01",
+      "layer": "structural",
+      "pos": [
+        -11,
+        2,
+        0
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "role": "sol de la nef"
+    },
+    {
+      "id": "T1_floor_3_0",
+      "prefab": "SM_SI_Struct_Grate_Panel_1m_01",
+      "layer": "structural",
+      "pos": [
+        -10,
+        -2,
+        0
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "role": "plancher-grille : bord de zone"
+    },
+    {
+      "id": "T1_floor_3_1",
+      "prefab": "SM_SI_Struct_Floor_Panel_1m_01",
+      "layer": "structural",
+      "pos": [
+        -10,
+        -1,
+        0
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "role": "sol de la nef"
+    },
+    {
+      "id": "T1_floor_3_2",
+      "prefab": "SM_SI_Struct_Floor_Panel_1m_01",
+      "layer": "structural",
+      "pos": [
+        -10,
+        0,
+        0
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "role": "sol de la nef"
+    },
+    {
+      "id": "T1_floor_3_3",
+      "prefab": "SM_SI_Struct_Floor_Panel_1m_01",
+      "layer": "structural",
+      "pos": [
+        -10,
+        1,
+        0
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "role": "sol de la nef"
+    },
+    {
+      "id": "T1_floor_3_4",
+      "prefab": "SM_SI_Struct_Grate_Panel_1m_01",
+      "layer": "structural",
+      "pos": [
+        -10,
+        2,
+        0
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "role": "plancher-grille : bord de zone"
+    },
+    {
+      "id": "T1_floor_4_0",
+      "prefab": "SM_SI_Struct_Grate_Panel_1m_01",
+      "layer": "structural",
+      "pos": [
+        -9,
+        -2,
+        0
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "role": "plancher-grille : bord de zone"
+    },
+    {
+      "id": "T1_floor_4_1",
+      "prefab": "SM_SI_Struct_Floor_Panel_1m_01",
+      "layer": "structural",
+      "pos": [
+        -9,
+        -1,
+        0
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "role": "sol de la nef"
+    },
+    {
+      "id": "T1_floor_4_2",
+      "prefab": "SM_SI_Struct_Floor_Panel_1m_01",
+      "layer": "structural",
+      "pos": [
+        -9,
+        0,
+        0
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "role": "sol de la nef"
+    },
+    {
+      "id": "T1_floor_4_3",
+      "prefab": "SM_SI_Struct_Floor_Panel_1m_01",
+      "layer": "structural",
+      "pos": [
+        -9,
+        1,
+        0
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "role": "sol de la nef"
+    },
+    {
+      "id": "T1_floor_4_4",
+      "prefab": "SM_SI_Struct_Grate_Panel_1m_01",
+      "layer": "structural",
+      "pos": [
+        -9,
+        2,
+        0
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "role": "plancher-grille : bord de zone"
+    },
+    {
+      "id": "T1_floor_5_0",
+      "prefab": "SM_SI_Struct_Grate_Panel_1m_01",
+      "layer": "structural",
+      "pos": [
+        -8,
+        -2,
+        0
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "role": "plancher-grille : bord de zone"
+    },
+    {
+      "id": "T1_floor_5_1",
+      "prefab": "SM_SI_Struct_Floor_Panel_1m_01",
+      "layer": "structural",
+      "pos": [
+        -8,
+        -1,
+        0
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "role": "sol de la nef"
+    },
+    {
+      "id": "T1_floor_5_2",
+      "prefab": "SM_SI_Struct_Floor_Panel_1m_01",
+      "layer": "structural",
+      "pos": [
+        -8,
+        0,
+        0
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "role": "sol de la nef"
+    },
+    {
+      "id": "T1_floor_5_3",
+      "prefab": "SM_SI_Struct_Floor_Panel_1m_01",
+      "layer": "structural",
+      "pos": [
+        -8,
+        1,
+        0
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "role": "sol de la nef"
+    },
+    {
+      "id": "T1_floor_5_4",
+      "prefab": "SM_SI_Struct_Grate_Panel_1m_01",
+      "layer": "structural",
+      "pos": [
+        -8,
+        2,
+        0
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "role": "plancher-grille : bord de zone"
+    },
+    {
+      "id": "T1_bulkhead_0_0",
+      "prefab": "SM_SI_Struct_Bulkhead_Panel_1m_01",
+      "layer": "structural",
+      "pos": [
+        -12,
+        -2,
+        0
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "role": "cloison d'extrémité −X"
+    },
+    {
+      "id": "T1_bulkhead_0_1",
+      "prefab": "SM_SI_Struct_Bulkhead_Panel_1m_01",
+      "layer": "structural",
+      "pos": [
+        -12,
+        -2,
+        1
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "role": "cloison d'extrémité −X"
+    },
+    {
+      "id": "T1_bulkhead_0_2",
+      "prefab": "SM_SI_Struct_Bulkhead_Panel_1m_01",
+      "layer": "structural",
+      "pos": [
+        -12,
+        -2,
+        2
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "role": "cloison d'extrémité −X"
+    },
+    {
+      "id": "T1_bulkhead_0_3",
+      "prefab": "SM_SI_Struct_Bulkhead_Panel_1m_01",
+      "layer": "structural",
+      "pos": [
+        -12,
+        -2,
+        3
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "role": "cloison d'extrémité −X"
+    },
+    {
+      "id": "T1_bulkhead_1_3",
+      "prefab": "SM_SI_Struct_Bulkhead_Panel_1m_01",
+      "layer": "structural",
+      "pos": [
+        -12,
+        -1,
+        3
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "role": "cloison d'extrémité −X"
+    },
+    {
+      "id": "T1_bulkhead_2_3",
+      "prefab": "SM_SI_Struct_Bulkhead_Panel_1m_01",
+      "layer": "structural",
+      "pos": [
+        -12,
+        0,
+        3
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "role": "cloison d'extrémité −X"
+    },
+    {
+      "id": "T1_bulkhead_3_3",
+      "prefab": "SM_SI_Struct_Bulkhead_Panel_1m_01",
+      "layer": "structural",
+      "pos": [
+        -12,
+        1,
+        3
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "role": "cloison d'extrémité −X"
+    },
+    {
+      "id": "T1_bulkhead_4_0",
+      "prefab": "SM_SI_Struct_Bulkhead_Panel_1m_01",
+      "layer": "structural",
+      "pos": [
+        -12,
+        2,
+        0
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "role": "cloison d'extrémité −X"
+    },
+    {
+      "id": "T1_bulkhead_4_1",
+      "prefab": "SM_SI_Struct_Bulkhead_Panel_1m_01",
+      "layer": "structural",
+      "pos": [
+        -12,
+        2,
+        1
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "role": "cloison d'extrémité −X"
+    },
+    {
+      "id": "T1_bulkhead_4_2",
+      "prefab": "SM_SI_Struct_Bulkhead_Panel_1m_01",
+      "layer": "structural",
+      "pos": [
+        -12,
+        2,
+        2
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "role": "cloison d'extrémité −X"
+    },
+    {
+      "id": "T1_bulkhead_4_3",
+      "prefab": "SM_SI_Struct_Bulkhead_Panel_1m_01",
+      "layer": "structural",
+      "pos": [
+        -12,
+        2,
+        3
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "role": "cloison d'extrémité −X"
+    },
+    {
+      "id": "T1_hatch_ring",
+      "prefab": "SM_SI_Struct_Hatch_Ring_240_01",
+      "layer": "structural",
+      "pos": [
+        -12,
+        0,
+        1.54
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "role": "cadre d'écoutille Ø 2,40 m, centre à z = 1,54 m (pivot décalé de +0,46 m en z)",
+      "sockets": {
+        "SK_hatch_frame_throat": "T1_airlock_shell.SK_hatch_frame_nave"
+      },
+      "off_grid": "centre de l'écoutille existante à z = 1,54 m (Blender/lib/airlock.py)"
+    },
+    {
+      "id": "T1_airlock_shell",
+      "prefab": "SM_SI_Struct_Airlock_Shell_240_01",
+      "layer": "structural",
+      "pos": [
+        -12,
+        0,
+        1.54
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "role": "virole du sas de collecte, de x = −13,50 à −12,00, axe à z = 1,54 m",
+      "sockets": {
+        "SK_hatch_frame_outer": "T1_outer_hatch.SK_hatch_frame_outer"
+      },
+      "off_grid": "centre de l'écoutille existante à z = 1,54 m (Blender/lib/airlock.py)"
+    },
+    {
+      "id": "T1_outer_hatch",
+      "prefab": "SM_SI_Struct_Hatch_Outer_240_01",
+      "layer": "structural",
+      "pos": [
+        -13.43,
+        0,
+        1.54
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "role": "trappe extérieure fermée, côté nuages de Vénus",
+      "off_grid": "trappe extérieure existante à x = −13,43 m, z = 1,54 m"
+    },
+    {
+      "id": "T1_cradle",
+      "prefab": "SM_SI_Archi_Cradle_Sample_01",
+      "layer": "architectural",
+      "pos": [
+        -12.25,
+        0,
+        0.98
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "role": "berceau de conteneur : dessus à z = 1,20 m (rebord intérieur H21), dessous libre de 0,98 m au-dessus du sol du sas",
+      "off_grid": "dessus du berceau calé sur le rebord H21 à z = 1,20 m"
+    },
+    {
+      "id": "T1_rail_wall_S",
+      "prefab": "SM_SI_Archi_Handrail_IVA_50cm_01",
+      "layer": "architectural",
+      "pos": [
+        -11.75,
+        -1.5,
+        0
+      ],
+      "rot": [
+        0,
+        0,
+        90
+      ],
+      "role": "poignée IVA au sol, le long de la cloison côté −Y : tunnel de 3,8 cm dessous"
+    },
+    {
+      "id": "T1_rail_wall_N",
+      "prefab": "SM_SI_Archi_Handrail_IVA_50cm_01",
+      "layer": "architectural",
+      "pos": [
+        -11.75,
+        1.5,
+        0
+      ],
+      "rot": [
+        0,
+        0,
+        90
+      ],
+      "role": "poignée IVA au sol, le long de la cloison côté +Y : tunnel de 3,8 cm dessous"
+    },
+    {
+      "id": "T1_rail_hatch_S",
+      "prefab": "SM_SI_Archi_Handrail_IVA_25cm_01",
+      "layer": "architectural",
+      "pos": [
+        -11.94,
+        -1.25,
+        1.5
+      ],
+      "rot": [
+        0,
+        -90,
+        180
+      ],
+      "role": "poignée IVA verticale sur la cloison, à gauche de l'écoutille, hauteur humaine",
+      "off_grid": "applique sur la face intérieure de la cloison, x = −11,94 m"
+    },
+    {
+      "id": "T1_rail_hatch_N",
+      "prefab": "SM_SI_Archi_Handrail_IVA_25cm_01",
+      "layer": "architectural",
+      "pos": [
+        -11.94,
+        1.25,
+        1.5
+      ],
+      "rot": [
+        0,
+        -90,
+        180
+      ],
+      "role": "poignée IVA verticale sur la cloison, à droite de l'écoutille, hauteur humaine",
+      "off_grid": "applique sur la face intérieure de la cloison, x = −11,94 m"
+    },
+    {
+      "id": "T1_rail_descent",
+      "prefab": "SM_SI_Archi_Handrail_IVA_25cm_01",
+      "layer": "architectural",
+      "pos": [
+        -11.5,
+        0.61,
+        0.75
+      ],
+      "rot": [
+        0,
+        -90,
+        -90
+      ],
+      "role": "poignée IVA verticale sur le flanc +Y du berceau : descente du berceau vers le sol, dégagement 3,8 cm côté glue",
+      "off_grid": "applique sur le flanc +Y du berceau, y = 0,61 m"
+    },
+    {
+      "id": "T1_panel_quilt_S",
+      "prefab": "SM_SI_Archi_Wall_Panel_Quilted_01",
+      "layer": "architectural",
+      "pos": [
+        -11.94,
+        -2,
+        2.5
+      ],
+      "rot": [
+        0,
+        90,
+        0
+      ],
+      "role": "panneau matelassé, cloison côté −Y",
+      "off_grid": "applique sur la face intérieure de la cloison, x = −11,94 m"
+    },
+    {
+      "id": "T1_panel_quilt_N",
+      "prefab": "SM_SI_Archi_Wall_Panel_Quilted_01",
+      "layer": "architectural",
+      "pos": [
+        -11.94,
+        2,
+        2.5
+      ],
+      "rot": [
+        0,
+        90,
+        0
+      ],
+      "role": "panneau matelassé, cloison côté +Y",
+      "off_grid": "applique sur la face intérieure de la cloison, x = −11,94 m"
+    },
+    {
+      "id": "T1_panel_wood_S",
+      "prefab": "SM_SI_Archi_Wall_Panel_Wood_01",
+      "layer": "architectural",
+      "pos": [
+        -11.94,
+        -2,
+        1.5
+      ],
+      "rot": [
+        0,
+        90,
+        0
+      ],
+      "role": "panneau plaqué bois, cloison côté −Y",
+      "off_grid": "applique sur la face intérieure de la cloison, x = −11,94 m"
+    },
+    {
+      "id": "T1_panel_wood_N",
+      "prefab": "SM_SI_Archi_Wall_Panel_Wood_01",
+      "layer": "architectural",
+      "pos": [
+        -11.94,
+        2,
+        1.5
+      ],
+      "rot": [
+        0,
+        90,
+        0
+      ],
+      "role": "panneau plaqué bois, cloison côté +Y",
+      "off_grid": "applique sur la face intérieure de la cloison, x = −11,94 m"
+    },
+    {
+      "id": "T1_rack_bromo_S",
+      "prefab": "SM_SI_Archi_Rack_Bromo_01",
+      "layer": "architectural",
+      "pos": [
+        -8.5,
+        -2,
+        0
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "role": "rack Bromo : bord du tableau, passage de service derrière"
+    },
+    {
+      "id": "T1_rack_bromo_N",
+      "prefab": "SM_SI_Archi_Rack_Bromo_01",
+      "layer": "architectural",
+      "pos": [
+        -8.5,
+        2,
+        0
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "role": "rack Bromo : bord du tableau, passage de service derrière"
+    },
+    {
+      "id": "T1_cable_tray_S",
+      "prefab": "SM_SI_Archi_Cable_Tray_1m_01",
+      "layer": "architectural",
+      "pos": [
+        -11.94,
+        -2,
+        3.15
+      ],
+      "rot": [
+        90,
+        0,
+        90
+      ],
+      "role": "chemin de câbles horizontal au-dessus des panneaux",
+      "off_grid": "applique sur la face intérieure de la cloison, x = −11,94 m"
+    },
+    {
+      "id": "T1_cable_tray_N",
+      "prefab": "SM_SI_Archi_Cable_Tray_1m_01",
+      "layer": "architectural",
+      "pos": [
+        -11.94,
+        2,
+        3.15
+      ],
+      "rot": [
+        90,
+        0,
+        90
+      ],
+      "role": "chemin de câbles horizontal au-dessus des panneaux",
+      "off_grid": "applique sur la face intérieure de la cloison, x = −11,94 m"
+    },
+    {
+      "id": "T1_sample_pod",
+      "prefab": "SM_SI_Dress_SamplePod_01",
+      "layer": "dressing",
+      "pos": [
+        -12.3,
+        0,
+        1.2
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "role": "conteneur d'échantillons vide : le petit a été emporté"
+    },
+    {
+      "id": "T1_bioplant",
+      "prefab": "SM_SI_Dress_BioPlant_Jar_01",
+      "layer": "dressing",
+      "pos": [
+        -9,
+        -1.3,
+        0
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "role": "plante en bocal : premier refuge biologique, but du tableau"
+    },
+    {
+      "id": "T1_console_halden",
+      "prefab": "SM_SI_Dress_LabConsole_Halden_01",
+      "layer": "dressing",
+      "pos": [
+        -9.5,
+        1.6,
+        0
+      ],
+      "rot": [
+        0,
+        0,
+        180
+      ],
+      "role": "console Halden au bord +Y du seuil, façade tournée vers le centre"
+    },
+    {
+      "id": "T1_crate_halden",
+      "prefab": "SM_SI_Dress_HaldenCrate_01",
+      "layer": "dressing",
+      "pos": [
+        -8.6,
+        -0.9,
+        0
+      ],
+      "rot": [
+        0,
+        0,
+        90
+      ],
+      "role": "caisses Halden : abri contre le robot nettoyeur"
+    },
+    {
+      "id": "T1_pip_niche",
+      "prefab": "SM_SI_Dress_Pip_Niche_01",
+      "layer": "dressing",
+      "pos": [
+        -11.9,
+        -2,
+        2.25
+      ],
+      "rot": [
+        0,
+        90,
+        0
+      ],
+      "role": "niche de Pip (Guardian CP-04) : signal lumineux vers le refuge, aucune bulle"
+    },
+    {
+      "id": "T1_lamp_hatch",
+      "prefab": "SM_SI_Dress_Indicator_Lamp_01",
+      "layer": "dressing",
+      "pos": [
+        -11.94,
+        1.32,
+        1.54
+      ],
+      "rot": [
+        0,
+        90,
+        0
+      ],
+      "role": "voyant du cadre d'écoutille"
+    },
+    {
+      "id": "T1_lamp_refuge",
+      "prefab": "SM_SI_Dress_Indicator_Lamp_01",
+      "layer": "dressing",
+      "pos": [
+        -9,
+        -1.3,
+        0.32
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "role": "lueur du refuge, lisible de loin sans HUD"
+    },
+    {
+      "id": "T1_strap_S",
+      "prefab": "SM_SI_Dress_Strap_01",
+      "layer": "dressing",
+      "pos": [
+        -11.9,
+        -2,
+        2.75
+      ],
+      "rot": [
+        0,
+        90,
+        0
+      ],
+      "role": "sangle sur panneau matelassé"
+    },
+    {
+      "id": "T1_strap_N",
+      "prefab": "SM_SI_Dress_Strap_01",
+      "layer": "dressing",
+      "pos": [
+        -11.9,
+        2,
+        2.4
+      ],
+      "rot": [
+        0,
+        90,
+        0
+      ],
+      "role": "sangle sur panneau matelassé"
+    },
+    {
+      "id": "T1_cable_loop",
+      "prefab": "SM_SI_Dress_Cable_Loop_01",
+      "layer": "dressing",
+      "pos": [
+        -11.9,
+        -2,
+        3.08
+      ],
+      "rot": [
+        0,
+        90,
+        0
+      ],
+      "role": "boucle de câble sous le chemin de câbles"
+    }
+  ],
+  "annotations": {
+    "passages": [
+      {
+        "id": "rebord_H21",
+        "mode": "walk",
+        "center": [
+          -11.6,
+          0,
+          1.23
+        ],
+        "axis": [
+          1,
+          0,
+          0
+        ],
+        "between": [
+          "T1_cradle",
+          "T1_hatch_ring"
+        ],
+        "clearance": 0.6,
+        "note": "rebord intérieur du sas, appui réel H21 à z = 1,20 m"
+      },
+      {
+        "id": "dessous_berceau",
+        "mode": "walk",
+        "center": [
+          -12.3,
+          0,
+          0.49
+        ],
+        "axis": [
+          0,
+          1,
+          0
+        ],
+        "between": [
+          "T1_cradle",
+          "T1_floor_1_2"
+        ],
+        "clearance": 0.98,
+        "note": "dessous du berceau : cachette et raccourci sous le point de départ"
+      },
+      {
+        "id": "sous_poignee_iva_S",
+        "mode": "squeeze",
+        "center": [
+          -11.75,
+          -1.5,
+          0.019
+        ],
+        "axis": [
+          1,
+          0,
+          0
+        ],
+        "between": [
+          "T1_rail_wall_S",
+          "T1_floor_1_0"
+        ],
+        "clearance": 0.038,
+        "note": "tunnel réel de 3,8 cm sous la poignée IVA : la glue s'aplatit"
+      },
+      {
+        "id": "sous_poignee_iva_N",
+        "mode": "squeeze",
+        "center": [
+          -11.75,
+          1.5,
+          0.019
+        ],
+        "axis": [
+          1,
+          0,
+          0
+        ],
+        "between": [
+          "T1_rail_wall_N",
+          "T1_floor_1_4"
+        ],
+        "clearance": 0.038,
+        "note": "même tunnel côté +Y, voie sûre alternative"
+      },
+      {
+        "id": "couloir_central",
+        "mode": "walk",
+        "center": [
+          -10.5,
+          0,
+          0.03
+        ],
+        "axis": [
+          1,
+          0,
+          0
+        ],
+        "between": [
+          "T1_floor_3_2",
+          "T1_floor_3_3"
+        ],
+        "clearance": 2.0,
+        "note": "voie rapide, traversée par la patrouille du robot"
+      },
+      {
+        "id": "bord_plante",
+        "mode": "walk",
+        "center": [
+          -9,
+          -1.0,
+          0.03
+        ],
+        "axis": [
+          0,
+          1,
+          0
+        ],
+        "between": [
+          "T1_bioplant",
+          "T1_floor_4_1"
+        ],
+        "clearance": 0.3,
+        "note": "arrivée au refuge"
+      },
+      {
+        "id": "service_derriere_rack_S",
+        "mode": "walk",
+        "center": [
+          -8.5,
+          -2.46,
+          0.03
+        ],
+        "axis": [
+          1,
+          0,
+          0
+        ],
+        "between": [
+          "T1_rack_bromo_S",
+          "T1_floor_5_0"
+        ],
+        "clearance": 0.07,
+        "note": "passage de service derrière le rack Bromo, ~7 cm"
+      },
+      {
+        "id": "sortie_tableau_2",
+        "mode": "walk",
+        "center": [
+          -8.0,
+          -1.0,
+          0.03
+        ],
+        "axis": [
+          1,
+          0,
+          0
+        ],
+        "between": [
+          "T1_floor_5_1",
+          "T1_crate_halden"
+        ],
+        "clearance": 0.8,
+        "note": "sortie vers le labo Halden"
+      }
+    ],
+    "glue_paths": [
+      {
+        "id": "voie_sure_S",
+        "from": "T1_cradle",
+        "to": "T1_bioplant",
+        "type": "crawl+squeeze",
+        "via": [
+          "T1_rail_descent",
+          "T1_rail_wall_S"
+        ],
+        "points": [
+          [
+            -12.3,
+            0,
+            1.2
+          ],
+          [
+            -11.6,
+            0,
+            1.2
+          ],
+          [
+            -11.5,
+            0.5,
+            1.2
+          ],
+          [
+            -11.5,
+            0.5,
+            0.0
+          ],
+          [
+            -11.3,
+            -1.0,
+            0
+          ],
+          [
+            -11.75,
+            -1.46,
+            0.0
+          ],
+          [
+            -10.8,
+            -1.8,
+            0
+          ],
+          [
+            -9.6,
+            -1.7,
+            0
+          ],
+          [
+            -9.0,
+            -1.5,
+            0
+          ]
+        ]
+      },
+      {
+        "id": "voie_rapide",
+        "from": "T1_cradle",
+        "to": "T1_bioplant",
+        "type": "crawl+dash",
+        "via": [
+          "T1_rail_descent"
+        ],
+        "points": [
+          [
+            -12.3,
+            0,
+            1.2
+          ],
+          [
+            -11.5,
+            0.5,
+            0
+          ],
+          [
+            -10.5,
+            0,
+            0
+          ],
+          [
+            -9.6,
+            -0.8,
+            0
+          ],
+          [
+            -9.0,
+            -1.5,
+            0
+          ]
+        ]
+      },
+      {
+        "id": "voie_sure_N",
+        "from": "T1_cradle",
+        "to": "T1_bioplant",
+        "type": "crawl+squeeze",
+        "via": [
+          "T1_rail_wall_N"
+        ],
+        "points": [
+          [
+            -11.5,
+            0.5,
+            0
+          ],
+          [
+            -11.75,
+            1.46,
+            0
+          ],
+          [
+            -10.5,
+            1.9,
+            0
+          ],
+          [
+            -9.2,
+            1.2,
+            0
+          ],
+          [
+            -9.6,
+            -0.8,
+            0
+          ],
+          [
+            -9.0,
+            -1.5,
+            0
+          ]
+        ],
+        "note": "plus longue : contourne par le côté +Y puis revient"
+      },
+      {
+        "id": "boucle_cachette",
+        "from": "T1_cradle",
+        "to": "T1_cradle",
+        "type": "crawl",
+        "via": [
+          "T1_floor_1_2"
+        ],
+        "points": [
+          [
+            -12.3,
+            0,
+            1.2
+          ],
+          [
+            -13.2,
+            0.4,
+            0
+          ],
+          [
+            -12.3,
+            0,
+            0.0
+          ],
+          [
+            -12.3,
+            0,
+            1.2
+          ]
+        ],
+        "note": "dessous du berceau : se cacher puis revenir"
+      }
+    ],
+    "launch_lines": [
+      {
+        "id": "rebord_vers_sol",
+        "from": [
+          -11.6,
+          0,
+          1.2
+        ],
+        "to": [
+          -11.0,
+          0.3,
+          0.03
+        ],
+        "speed": 1.5,
+        "note": "petit lancer depuis H21 ; réception molle, sans rebond"
+      },
+      {
+        "id": "sol_vers_plante",
+        "from": [
+          -10.2,
+          -1.7,
+          0.03
+        ],
+        "to": [
+          -9.1,
+          -1.5,
+          0.03
+        ],
+        "speed": 1.5,
+        "note": "dernier élan vers le refuge, le long de la cloison"
+      }
+    ],
+    "bio_refuges": [
+      {
+        "id": "plante_seuil",
+        "piece": "T1_bioplant",
+        "pos": [
+          -9,
+          -1.3,
+          0.16
+        ],
+        "radius": 1.0,
+        "source": "plante en bocal",
+        "note": "premier refuge permanent ; but du tableau"
+      }
+    ],
+    "cleaner_patrols": [
+      {
+        "id": "patrouille_seuil",
+        "actor": "cleaner_bot",
+        "surface": "sol",
+        "quart": "1",
+        "points": [
+          [
+            -10.5,
+            -1.8,
+            0
+          ],
+          [
+            -10.5,
+            1.8,
+            0
+          ]
+        ],
+        "speed": 0.25,
+        "pause_s": 1.5,
+        "sense_radius": 0.8,
+        "note": "balaie le seuil en travers ; attiré par les flaques, jamais mortel : la glue est recrachée ou ramenée au dernier refuge"
+      }
+    ],
+    "pip_cues": [
+      {
+        "id": "pip_niche_S",
+        "piece": "T1_pip_niche",
+        "pos": [
+          -11.78,
+          -2,
+          2.25
+        ],
+        "cue": "pulse doré orienté vers la plante en bocal quand la glue atteint H21",
+        "bio_bubble": false
+      }
+    ],
+    "sight_lines": [
+      {
+        "id": "H21_vers_R12",
+        "from": [
+          -11.6,
+          0,
+          1.25
+        ],
+        "to": [
+          -10.0,
+          -1.0,
+          8.5
+        ],
+        "note": "R-12, perché vers 8,5 m dans le labo Halden, point d'appel visible de loin"
+      },
+      {
+        "id": "H21_vers_pip",
+        "from": [
+          -11.6,
+          0,
+          1.25
+        ],
+        "to": [
+          -11.78,
+          -2,
+          2.25
+        ]
+      },
+      {
+        "id": "sol_vers_refuge",
+        "from": [
+          -11.3,
+          -1.0,
+          0.05
+        ],
+        "to": [
+          -9,
+          -1.3,
+          0.2
+        ]
+      }
+    ]
+  },
+  "budgets": {
+    "tris_total": 150000,
+    "materials": 12,
+    "draw_calls": 150
+  },
+  "sources": [
+    "Docs/methode-level-design-modulaire.md §1.1 et §2.2 : cotes réelles et format grok.level.blueprint/1",
+    "Docs/station-invaders-level-design.md v3 §4, §5, §7, §10, §11 : échelle, sas de collecte, refuges, robot nettoyeur, H21",
+    "Blender/lib/airlock.py : géométrie existante du sas de collecte (écoutille Ø 2,40 m, axe à z = 1,54 m, berceau)",
+    "LevelDesign/tableau-01/dossier-references.md : dossier de références cotées du Tableau 1"
+  ],
+  "gates": {
+    "recherche": {
+      "status": "pending",
+      "note": "dossier de références préparé ; relecture par Steve attendue"
+    },
+    "blueprint": {
+      "status": "pending",
+      "note": "blueprint proposé ; validation par Steve attendue avant toute modélisation"
+    },
+    "fiches_kit": {
+      "status": "pending",
+      "note": "catalogue des pièces proposé ; fiches artistiques à produire"
+    }
+  }
+}

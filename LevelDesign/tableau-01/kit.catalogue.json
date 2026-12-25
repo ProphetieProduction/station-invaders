@@ -1,0 +1,614 @@
+{
+  "format": "station-invaders.kit.catalogue/1",
+  "kit": "SM_SI",
+  "tableau": "tableau-01",
+  "units": "m",
+  "axes": "z-up",
+  "note": "Catalogue des pièces du kit modulaire du Tableau 1. Chaque pièce est un prefab séparé, fabriqué ensuite une par une (greybox puis passe artistique). footprint = emprise locale [x, y, z] en mètres, relative au pivot, avant rotation. Les appuis de la glue sont des éléments réels de la station, jamais des objets « perchoir ».",
+  "socket_compat": {
+    "edge": [
+      "edge"
+    ],
+    "rail": [
+      "rail"
+    ],
+    "hatch_frame": [
+      "hatch_frame"
+    ],
+    "cradle_mount": [
+      "cradle_mount"
+    ],
+    "handle_mount": [
+      "handle_mount"
+    ],
+    "rack_floor": [
+      "rack_floor"
+    ],
+    "panel_mount": [
+      "panel_mount"
+    ],
+    "dress": [
+      "dress"
+    ]
+  },
+  "pieces": [
+    {
+      "prefab": "SM_SI_Struct_Floor_Panel_1m_01",
+      "layer": "structural",
+      "grid": 1,
+      "pivot": "floor-center",
+      "footprint": {
+        "min": [
+          -0.5,
+          -0.5,
+          -0.08
+        ],
+        "max": [
+          0.5,
+          0.5,
+          0
+        ]
+      },
+      "dims": "dalle de sol 1 × 1 m, épaisseur 8 cm",
+      "sockets": [
+        "SK_edge_N",
+        "SK_edge_S",
+        "SK_edge_E",
+        "SK_edge_W",
+        "SK_rail_01",
+        "SK_dress_top"
+      ],
+      "tris_budget": 120,
+      "reference": "plancher de station ; grille de la nef (travée 4 m)",
+      "pivot_note": "floor-center"
+    },
+    {
+      "prefab": "SM_SI_Struct_Grate_Panel_1m_01",
+      "layer": "structural",
+      "grid": 1,
+      "pivot": "floor-center",
+      "footprint": {
+        "min": [
+          -0.5,
+          -0.5,
+          -0.08
+        ],
+        "max": [
+          0.5,
+          0.5,
+          0
+        ]
+      },
+      "dims": "plancher-grille 1 × 1 m, épaisseur 8 cm, ajouré (mailles à coter sur plans techniques ; proposition 12 cm)",
+      "sockets": [
+        "SK_edge_N",
+        "SK_edge_S",
+        "SK_edge_E",
+        "SK_edge_W",
+        "SK_dress_top"
+      ],
+      "tris_budget": 900,
+      "reference": "Skylab Orbital Workshop : planchers-grilles en aluminium ajouré",
+      "pivot_note": "floor-center"
+    },
+    {
+      "prefab": "SM_SI_Struct_Bulkhead_Panel_1m_01",
+      "layer": "structural",
+      "grid": 1,
+      "pivot": "floor-center",
+      "footprint": {
+        "min": [
+          -0.06,
+          -0.5,
+          0.0
+        ],
+        "max": [
+          0.06,
+          0.5,
+          1.0
+        ]
+      },
+      "dims": "panneau de cloison 1 × 1 m, épaisseur 12 cm, normale locale +X",
+      "sockets": [
+        "SK_edge_N",
+        "SK_edge_S",
+        "SK_edge_top",
+        "SK_edge_bottom",
+        "SK_handle_mount_01",
+        "SK_handle_mount_02",
+        "SK_panel_mount_01"
+      ],
+      "tris_budget": 150,
+      "reference": "cloison d'extrémité de la nef (x = −12)",
+      "pivot_note": "floor-center"
+    },
+    {
+      "prefab": "SM_SI_Struct_Hatch_Ring_240_01",
+      "layer": "structural",
+      "grid": 1,
+      "pivot": "opening-center",
+      "footprint": {
+        "min": [
+          -0.25,
+          -1.44,
+          -1.44
+        ],
+        "max": [
+          0,
+          1.44,
+          1.44
+        ]
+      },
+      "dims": "cadre d'écoutille : ouverture Ø 2,40 m, anneau extérieur Ø 2,88 m, profondeur 25 cm, axe local X",
+      "sockets": [
+        "SK_hatch_frame_throat",
+        "SK_hatch_frame_nave",
+        "SK_handle_mount_L",
+        "SK_handle_mount_R"
+      ],
+      "tris_budget": 2400,
+      "reference": "écoutilles d'extrémité Ø 2,40 m de la nef (prompt Blender §4) ; sas cylindrique étroit façon module dérivé de cargo (Ø 3 m)",
+      "pivot_note": "opening-center",
+      "hollow": true
+    },
+    {
+      "prefab": "SM_SI_Struct_Airlock_Shell_240_01",
+      "layer": "structural",
+      "grid": 1,
+      "pivot": "axis-center-nave-end",
+      "footprint": {
+        "min": [
+          -1.5,
+          -1.24,
+          -1.24
+        ],
+        "max": [
+          0,
+          1.24,
+          1.24
+        ]
+      },
+      "dims": "virole du sas de collecte : longueur 1,50 m, intérieur Ø 2,40 m, paroi 5 cm, axe local X",
+      "sockets": [
+        "SK_hatch_frame_nave",
+        "SK_hatch_frame_outer",
+        "SK_cradle_mount_floor",
+        "SK_dress_wall_L",
+        "SK_dress_wall_R"
+      ],
+      "tris_budget": 2600,
+      "reference": "sas de collecte existant (Blender/lib/airlock.py) ; module étroit Ø 3 m",
+      "pivot_note": "axis-center-nave-end",
+      "hollow": true
+    },
+    {
+      "prefab": "SM_SI_Struct_Hatch_Outer_240_01",
+      "layer": "structural",
+      "grid": 1,
+      "pivot": "opening-center",
+      "footprint": {
+        "min": [
+          -0.22,
+          -1.19,
+          -1.19
+        ],
+        "max": [
+          0,
+          1.19,
+          1.19
+        ]
+      },
+      "dims": "trappe extérieure Ø 2,38 m, épaisseur 22 cm, hublot central de collecte",
+      "sockets": [
+        "SK_hatch_frame_outer"
+      ],
+      "tris_budget": 1800,
+      "reference": "trappe extérieure du sas de collecte existant",
+      "pivot_note": "opening-center"
+    },
+    {
+      "prefab": "SM_SI_Archi_Cradle_Sample_01",
+      "layer": "architectural",
+      "grid": 0.25,
+      "pivot": "bottom-center",
+      "footprint": {
+        "min": [
+          -1.02,
+          -0.61,
+          0
+        ],
+        "max": [
+          1.02,
+          0.61,
+          0.22
+        ]
+      },
+      "dims": "berceau de conteneur 2,04 × 1,22 m, dessus à 0,22 m au-dessus de sa base ; deux rails de guidage",
+      "sockets": [
+        "SK_cradle_mount_base",
+        "SK_dress_top_pod",
+        "SK_dress_lip"
+      ],
+      "tris_budget": 1400,
+      "reference": "berceau existant du sas de collecte (2,04 × 1,18 × 0,18 m)",
+      "pivot_note": "bottom-center"
+    },
+    {
+      "prefab": "SM_SI_Archi_Handrail_IVA_50cm_01",
+      "layer": "architectural",
+      "grid": 0.25,
+      "pivot": "mount-center",
+      "footprint": {
+        "min": [
+          -0.25,
+          -0.015,
+          0.0
+        ],
+        "max": [
+          0.25,
+          0.015,
+          0.053
+        ]
+      },
+      "dims": "poignée IVA de 50 cm le long de X local : prise ≥ 14 cm, dégagement 3,8 cm sous la barre (dessous de la barre à z = 3,8 cm), section oblongue 3 × 1,5 cm, pieds aux deux bouts ; normale de montage locale +Z",
+      "sockets": [
+        "SK_handle_mount_base"
+      ],
+      "tris_budget": 600,
+      "reference": "poignées IVA : prise ≥ 14,0 cm, dégagement ≥ 3,8 cm (ISS Crew Integration Standard, cité dans la méthode §1.1)",
+      "pivot_note": "mount-center"
+    },
+    {
+      "prefab": "SM_SI_Archi_Handrail_IVA_25cm_01",
+      "layer": "architectural",
+      "grid": 0.25,
+      "pivot": "mount-center",
+      "footprint": {
+        "min": [
+          -0.125,
+          -0.015,
+          0.0
+        ],
+        "max": [
+          0.125,
+          0.015,
+          0.053
+        ]
+      },
+      "dims": "poignée IVA de 25 cm le long de X local, mêmes section et dégagement de 3,8 cm ; normale de montage locale +Z",
+      "sockets": [
+        "SK_handle_mount_base"
+      ],
+      "tris_budget": 500,
+      "reference": "poignées IVA (même source)",
+      "pivot_note": "mount-center"
+    },
+    {
+      "prefab": "SM_SI_Archi_Wall_Panel_Quilted_01",
+      "layer": "architectural",
+      "grid": 0.25,
+      "pivot": "mount-center",
+      "footprint": {
+        "min": [
+          -0.5,
+          -0.5,
+          0
+        ],
+        "max": [
+          0.5,
+          0.5,
+          0.04
+        ]
+      },
+      "dims": "panneau mural matelassé 1 × 1 m, épaisseur 4 cm",
+      "sockets": [
+        "SK_panel_mount_base"
+      ],
+      "tris_budget": 400,
+      "reference": "intérieur chaleureux à parois matelassées (station privée récente) : « familier, mais inconfortable »",
+      "pivot_note": "mount-center : origine sur la surface de montage, la pièce sort vers +Z local"
+    },
+    {
+      "prefab": "SM_SI_Archi_Wall_Panel_Wood_01",
+      "layer": "architectural",
+      "grid": 0.25,
+      "pivot": "mount-center",
+      "footprint": {
+        "min": [
+          -0.5,
+          -0.5,
+          0
+        ],
+        "max": [
+          0.5,
+          0.5,
+          0.03
+        ]
+      },
+      "dims": "panneau mural plaqué bois 1 × 1 m, épaisseur 3 cm",
+      "sockets": [
+        "SK_panel_mount_base"
+      ],
+      "tris_budget": 200,
+      "reference": "panneaux plaqués bois d'une station privée récente",
+      "pivot_note": "mount-center : origine sur la surface de montage, la pièce sort vers +Z local"
+    },
+    {
+      "prefab": "SM_SI_Archi_Rack_Bromo_01",
+      "layer": "architectural",
+      "grid": 0.25,
+      "pivot": "floor-center",
+      "footprint": {
+        "min": [
+          -0.525,
+          -0.43,
+          0
+        ],
+        "max": [
+          0.525,
+          0.43,
+          2
+        ]
+      },
+      "dims": "rack Bromo 1,05 × 0,86 × 2,00 m, passages de câbles latéraux, pivots bas",
+      "sockets": [
+        "SK_rack_floor_base",
+        "SK_dress_top",
+        "SK_dress_side_L",
+        "SK_dress_side_R"
+      ],
+      "tris_budget": 2200,
+      "reference": "rack standard de charge utile ≈ 2 m × 1,05 m × 85,9 cm",
+      "pivot_note": "floor-center"
+    },
+    {
+      "prefab": "SM_SI_Archi_Cable_Tray_1m_01",
+      "layer": "architectural",
+      "grid": 0.25,
+      "pivot": "mount-center",
+      "footprint": {
+        "min": [
+          -0.5,
+          -0.06,
+          0.0
+        ],
+        "max": [
+          0.5,
+          0.06,
+          0.03
+        ]
+      },
+      "dims": "chemin de câbles 1 m × 12 cm, fixé en applique",
+      "sockets": [
+        "SK_panel_mount_base",
+        "SK_dress_run"
+      ],
+      "tris_budget": 300,
+      "reference": "chemins de câbles et passages latéraux des racks",
+      "pivot_note": "mount-center : origine sur la surface de montage, la pièce sort vers +Z local"
+    },
+    {
+      "prefab": "SM_SI_Dress_SamplePod_01",
+      "layer": "dressing",
+      "grid": 0.01,
+      "pivot": "bottom-center",
+      "footprint": {
+        "min": [
+          -0.195,
+          -0.195,
+          0
+        ],
+        "max": [
+          0.195,
+          0.195,
+          0.45
+        ]
+      },
+      "dims": "conteneur d'échantillons Ø 0,39 m, hauteur 0,45 m, vide et ouvert après le prélèvement",
+      "sockets": [
+        "SK_dress_base"
+      ],
+      "tris_budget": 1200,
+      "reference": "Prop_SamplePod existant",
+      "pivot_note": "bottom-center"
+    },
+    {
+      "prefab": "SM_SI_Dress_BioPlant_Jar_01",
+      "layer": "dressing",
+      "grid": 0.01,
+      "pivot": "bottom-center",
+      "footprint": {
+        "min": [
+          -0.125,
+          -0.12,
+          0
+        ],
+        "max": [
+          0.125,
+          0.12,
+          0.32
+        ]
+      },
+      "dims": "plante en bocal 0,25 × 0,24 × 0,32 m, anneau lumineux chaud-menthe ; refuge biologique ~1 m",
+      "sockets": [
+        "SK_dress_base"
+      ],
+      "tris_budget": 1136,
+      "reference": "Prop_BioPlant du StationKit (mesuré)",
+      "pivot_note": "bottom-center"
+    },
+    {
+      "prefab": "SM_SI_Dress_LabConsole_Halden_01",
+      "layer": "dressing",
+      "grid": 0.01,
+      "pivot": "bottom-center",
+      "footprint": {
+        "min": [
+          -0.48,
+          -0.375,
+          0
+        ],
+        "max": [
+          0.48,
+          0.375,
+          1.01
+        ]
+      },
+      "dims": "console de labo Halden 0,96 × 0,75 × 1,01 m",
+      "sockets": [
+        "SK_dress_base",
+        "SK_dress_top"
+      ],
+      "tris_budget": 2292,
+      "reference": "Prop_LabConsole du StationKit (mesuré)",
+      "pivot_note": "bottom-center"
+    },
+    {
+      "prefab": "SM_SI_Dress_HaldenCrate_01",
+      "layer": "dressing",
+      "grid": 0.01,
+      "pivot": "bottom-center",
+      "footprint": {
+        "min": [
+          -0.62,
+          -0.24,
+          0
+        ],
+        "max": [
+          0.62,
+          0.24,
+          0.68
+        ]
+      },
+      "dims": "ensemble de trois caisses Halden Instruments 1,24 × 0,48 × 0,68 m",
+      "sockets": [
+        "SK_dress_base"
+      ],
+      "tris_budget": 2034,
+      "reference": "Prop_HaldenCrate du StationKit (mesuré)",
+      "pivot_note": "bottom-center"
+    },
+    {
+      "prefab": "SM_SI_Dress_Pip_Niche_01",
+      "layer": "dressing",
+      "grid": 0.01,
+      "pivot": "mount-center",
+      "footprint": {
+        "min": [
+          -0.24,
+          -0.24,
+          0.0
+        ],
+        "max": [
+          0.24,
+          0.24,
+          0.12
+        ]
+      },
+      "dims": "niche murale de Pip, Guardian CP-04 (orbe de 30 cm), solidaire de la cloison",
+      "sockets": [
+        "SK_panel_mount_base"
+      ],
+      "tris_budget": 900,
+      "reference": "niche de Pip existante (Blender/REPORT.md : coque de 30 cm)",
+      "pivot_note": "mount-center : origine sur la surface de montage, la pièce sort vers +Z local"
+    },
+    {
+      "prefab": "SM_SI_Dress_Indicator_Lamp_01",
+      "layer": "dressing",
+      "grid": 0.01,
+      "pivot": "mount-center",
+      "footprint": {
+        "min": [
+          -0.03,
+          -0.03,
+          0
+        ],
+        "max": [
+          0.03,
+          0.03,
+          0.02
+        ]
+      },
+      "dims": "voyant d'état 6 × 6 cm",
+      "sockets": [
+        "SK_dress_base"
+      ],
+      "tris_budget": 80,
+      "reference": "voyants du sas de collecte",
+      "pivot_note": "mount-center : origine sur la surface de montage, la pièce sort vers +Z local"
+    },
+    {
+      "prefab": "SM_SI_Dress_Strap_01",
+      "layer": "dressing",
+      "grid": 0.01,
+      "pivot": "mount-center",
+      "footprint": {
+        "min": [
+          -0.15,
+          -0.025,
+          0
+        ],
+        "max": [
+          0.15,
+          0.025,
+          0.01
+        ]
+      },
+      "dims": "sangle de rangement 30 cm",
+      "sockets": [
+        "SK_dress_base"
+      ],
+      "tris_budget": 120,
+      "reference": "couche 3 : rangements improvisés",
+      "pivot_note": "mount-center : origine sur la surface de montage, la pièce sort vers +Z local"
+    },
+    {
+      "prefab": "SM_SI_Dress_Cable_Loop_01",
+      "layer": "dressing",
+      "grid": 0.01,
+      "pivot": "mount-center",
+      "footprint": {
+        "min": [
+          -0.12,
+          -0.04,
+          0
+        ],
+        "max": [
+          0.12,
+          0.04,
+          0.06
+        ]
+      },
+      "dims": "boucle de câble 24 cm, écart au mur ≥ 2 cm",
+      "sockets": [
+        "SK_dress_base"
+      ],
+      "tris_budget": 200,
+      "reference": "câbles ≥ 1 cm (prompt Blender §7)",
+      "pivot_note": "mount-center : origine sur la surface de montage, la pièce sort vers +Z local"
+    }
+  ],
+  "actors": [
+    {
+      "id": "glue",
+      "dims": "glue vénusienne ~6 cm au repos, aplatie jusqu'à 2 cm",
+      "reference": "level design v3 §4 et §9"
+    },
+    {
+      "id": "cleaner_bot",
+      "dims": "robot nettoyeur magnétique 0,537 × 0,463 × 0,157 m (mesuré)",
+      "reference": "Unity/Assets/Models/Props/CleanerBot/cleanerbot_mesures.json"
+    },
+    {
+      "id": "pip",
+      "dims": "Pip, Guardian CP-04, orbe de 30 cm ; aucune bulle biologique",
+      "reference": "Blender/REPORT.md"
+    },
+    {
+      "id": "crew",
+      "dims": "humain 1,75 m ; bulle biologique mobile ~3 m",
+      "reference": "level design v3 §4 et §7"
+    }
+  ]
+}

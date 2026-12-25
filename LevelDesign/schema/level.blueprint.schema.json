@@ -1,0 +1,330 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "grok.level.blueprint/1",
+  "title": "level.blueprint.json — blueprint de niveau modulaire",
+  "description": "Source unique de vérité d'un niveau assemblé pièce par pièce. Repère : mètres, Z vers le haut (repère Blender, main droite) ; la conversion vers Unity (x, y, z) = (x, z, -y) est faite par les outils d'assemblage. Contrôle : python3 LevelDesign/blueprint_check.py. Format proposé dans Docs/methode-level-design-modulaire.md §2.2.",
+  "type": "object",
+  "required": [
+    "schema",
+    "level",
+    "units",
+    "axes",
+    "grids",
+    "player",
+    "kits",
+    "pieces",
+    "budgets"
+  ],
+  "properties": {
+    "schema": {
+      "const": "grok.level.blueprint/1"
+    },
+    "level": {
+      "type": "string",
+      "description": "Identifiant <univers ou jeu>/<niveau>, sans marque tierce."
+    },
+    "note": {
+      "type": "string"
+    },
+    "units": {
+      "const": "m"
+    },
+    "axes": {
+      "const": "z-up"
+    },
+    "grids": {
+      "type": "object",
+      "required": [
+        "macro",
+        "sub",
+        "micro"
+      ],
+      "properties": {
+        "macro": {
+          "type": "number",
+          "exclusiveMinimum": 0,
+          "description": "Grille de la couche structural (ex. 1 m)."
+        },
+        "travee": {
+          "type": "number",
+          "exclusiveMinimum": 0,
+          "description": "Module de travée, multiple de macro (ex. 4 m)."
+        },
+        "sub": {
+          "type": "number",
+          "exclusiveMinimum": 0,
+          "description": "Sous-grille de la couche architectural (ex. 0,25 m)."
+        },
+        "micro": {
+          "type": "number",
+          "exclusiveMinimum": 0,
+          "description": "Grille de la couche dressing (ex. 0,01 m)."
+        }
+      }
+    },
+    "player": {
+      "type": "object",
+      "required": [
+        "size",
+        "squeeze_min",
+        "eye_height"
+      ],
+      "properties": {
+        "name": {
+          "type": "string"
+        },
+        "size": {
+          "type": "number",
+          "description": "Gabarit entier du joueur (Station Invaders : glue 0,06 m)."
+        },
+        "squeeze_min": {
+          "type": "number",
+          "description": "Gabarit aplati minimal (glue : 0,02 m)."
+        },
+        "eye_height": {
+          "type": "number",
+          "description": "Hauteur des yeux pour les captures (glue : 0,05 m), mesurée au-dessus de la surface praticable."
+        },
+        "walkable_z": {
+          "type": "number",
+          "description": "Altitude z (repère blueprint, Z haut) de la surface praticable principale. Défaut 0. Les caméras de revue (hauteur joueur, passages) sont placées à partir de cette surface, jamais à partir des bounds (dont le bas est le dessous du plancher)."
+        }
+      }
+    },
+    "kits": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "minItems": 1
+    },
+    "pieces": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "prefab",
+          "layer"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[A-Za-z0-9_\\-]+$"
+          },
+          "prefab": {
+            "type": "string",
+            "pattern": "^SM_[A-Za-z0-9]+_(Struct|Archi|Dress)_[A-Za-z0-9_]+_[0-9]{2}$"
+          },
+          "layer": {
+            "enum": [
+              "structural",
+              "architectural",
+              "dressing"
+            ]
+          },
+          "pos": {
+            "$ref": "#/$defs/vec3",
+            "description": "Position de l'ancrage (pièce sans attach), sur la grille de sa couche."
+          },
+          "rot": {
+            "$ref": "#/$defs/vec3",
+            "description": "Rotation Euler XYZ en degrés, repère Z haut (R = Rz·Ry·Rx)."
+          },
+          "attach": {
+            "type": "object",
+            "required": [
+              "socket",
+              "to"
+            ],
+            "properties": {
+              "socket": {
+                "type": "string",
+                "description": "Socket de cette pièce."
+              },
+              "to": {
+                "type": "string",
+                "pattern": "^[A-Za-z0-9_\\-]+\\.SK_[A-Za-z0-9_]+$",
+                "description": "<id pièce cible>.<socket cible>."
+              },
+              "roll": {
+                "type": "number",
+                "description": "Roulis en degrés autour de la normale du socket (multiple du cran prévu par la pièce)."
+              }
+            }
+          },
+          "sockets": {
+            "type": "object",
+            "description": "Liaisons déclaratives facultatives ; seul attach place les pièces.",
+            "additionalProperties": {
+              "type": "string"
+            }
+          },
+          "role": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "annotations": {
+      "type": "object",
+      "properties": {
+        "passages": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "id",
+              "mode",
+              "center",
+              "axis"
+            ],
+            "properties": {
+              "id": {
+                "type": "string"
+              },
+              "mode": {
+                "enum": [
+                  "walk",
+                  "squeeze"
+                ],
+                "description": "walk : gabarit entier ; squeeze : joueur aplati (≥ squeeze_min)."
+              },
+              "center": {
+                "$ref": "#/$defs/vec3"
+              },
+              "axis": {
+                "$ref": "#/$defs/vec3",
+                "description": "Direction de traversée ; la largeur libre est mesurée dans le plan perpendiculaire."
+              },
+              "between": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                },
+                "minItems": 2,
+                "maxItems": 2
+              },
+              "note": {
+                "type": "string"
+              }
+            }
+          }
+        },
+        "glue_paths": {
+          "type": "array",
+          "items": {
+            "type": "object"
+          }
+        },
+        "launch_lines": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "from",
+              "to",
+              "speed"
+            ],
+            "properties": {
+              "from": {
+                "$ref": "#/$defs/vec3"
+              },
+              "to": {
+                "$ref": "#/$defs/vec3"
+              },
+              "speed": {
+                "type": "number",
+                "exclusiveMinimum": 0
+              }
+            }
+          }
+        },
+        "bio_refuges": {
+          "type": "array",
+          "items": {
+            "type": "object"
+          }
+        },
+        "cleaner_patrols": {
+          "type": "array",
+          "items": {
+            "type": "object"
+          }
+        }
+      }
+    },
+    "budgets": {
+      "type": "object",
+      "required": [
+        "tris_total",
+        "materials",
+        "draw_calls"
+      ],
+      "properties": {
+        "tris_total": {
+          "type": "number"
+        },
+        "materials": {
+          "type": "number"
+        },
+        "draw_calls": {
+          "type": "number"
+        }
+      }
+    },
+    "sources": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "gates": {
+      "type": "object",
+      "description": "Portes frontier. Une étape de recette ne part que si la porte dont elle dépend est validated.",
+      "properties": {
+        "recherche": {
+          "$ref": "#/$defs/gate"
+        },
+        "blueprint": {
+          "$ref": "#/$defs/gate"
+        },
+        "fiches_kit": {
+          "$ref": "#/$defs/gate"
+        }
+      }
+    }
+  },
+  "$defs": {
+    "vec3": {
+      "type": "array",
+      "items": {
+        "type": "number"
+      },
+      "minItems": 3,
+      "maxItems": 3
+    },
+    "gate": {
+      "type": "object",
+      "required": [
+        "status"
+      ],
+      "properties": {
+        "status": {
+          "enum": [
+            "validated",
+            "pending",
+            "refused"
+          ]
+        },
+        "by": {
+          "type": "string"
+        },
+        "note": {
+          "type": "string"
+        }
+      }
+    }
+  }
+}
