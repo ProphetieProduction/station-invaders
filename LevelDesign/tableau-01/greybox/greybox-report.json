@@ -1,0 +1,640 @@
+{
+  "tool": "build_greybox",
+  "project": "Station Invaders",
+  "tableau": "tableau-01 — Sortir du sas de collecte",
+  "status": "PASS",
+  "units": "m",
+  "axes": "z-up",
+  "pieces": {
+    "count": 21,
+    "gauge": "pieces/SM_SI_Gauge_Glue_6cm.obj",
+    "items": [
+      {
+        "prefab": "SM_SI_Archi_Cable_Tray_1m_01",
+        "file": "pieces/SM_SI_Archi_Cable_Tray_1m_01.obj",
+        "triangles": 36,
+        "tris_budget": 300,
+        "bbox_min": [
+          -0.5,
+          -0.06,
+          0.0
+        ],
+        "bbox_max": [
+          0.5,
+          0.06,
+          0.03
+        ],
+        "catalogue_min": [
+          -0.5,
+          -0.06,
+          0.0
+        ],
+        "catalogue_max": [
+          0.5,
+          0.06,
+          0.03
+        ],
+        "bbox_matches_catalogue": true
+      },
+      {
+        "prefab": "SM_SI_Archi_Cradle_Sample_01",
+        "file": "pieces/SM_SI_Archi_Cradle_Sample_01.obj",
+        "triangles": 84,
+        "tris_budget": 1400,
+        "bbox_min": [
+          -1.02,
+          -0.61,
+          0.0
+        ],
+        "bbox_max": [
+          1.02,
+          0.61,
+          0.22
+        ],
+        "catalogue_min": [
+          -1.02,
+          -0.61,
+          0
+        ],
+        "catalogue_max": [
+          1.02,
+          0.61,
+          0.22
+        ],
+        "bbox_matches_catalogue": true
+      },
+      {
+        "prefab": "SM_SI_Archi_Handrail_IVA_25cm_01",
+        "file": "pieces/SM_SI_Archi_Handrail_IVA_25cm_01.obj",
+        "triangles": 36,
+        "tris_budget": 500,
+        "bbox_min": [
+          -0.125,
+          -0.015,
+          0.0
+        ],
+        "bbox_max": [
+          0.125,
+          0.015,
+          0.053
+        ],
+        "catalogue_min": [
+          -0.125,
+          -0.015,
+          0.0
+        ],
+        "catalogue_max": [
+          0.125,
+          0.015,
+          0.053
+        ],
+        "bbox_matches_catalogue": true
+      },
+      {
+        "prefab": "SM_SI_Archi_Handrail_IVA_50cm_01",
+        "file": "pieces/SM_SI_Archi_Handrail_IVA_50cm_01.obj",
+        "triangles": 36,
+        "tris_budget": 600,
+        "bbox_min": [
+          -0.25,
+          -0.015,
+          0.0
+        ],
+        "bbox_max": [
+          0.25,
+          0.015,
+          0.053
+        ],
+        "catalogue_min": [
+          -0.25,
+          -0.015,
+          0.0
+        ],
+        "catalogue_max": [
+          0.25,
+          0.015,
+          0.053
+        ],
+        "bbox_matches_catalogue": true
+      },
+      {
+        "prefab": "SM_SI_Archi_Rack_Bromo_01",
+        "file": "pieces/SM_SI_Archi_Rack_Bromo_01.obj",
+        "triangles": 120,
+        "tris_budget": 2200,
+        "bbox_min": [
+          -0.525,
+          -0.43,
+          0.0
+        ],
+        "bbox_max": [
+          0.525,
+          0.43,
+          2.0
+        ],
+        "catalogue_min": [
+          -0.525,
+          -0.43,
+          0
+        ],
+        "catalogue_max": [
+          0.525,
+          0.43,
+          2
+        ],
+        "bbox_matches_catalogue": true
+      },
+      {
+        "prefab": "SM_SI_Archi_Wall_Panel_Quilted_01",
+        "file": "pieces/SM_SI_Archi_Wall_Panel_Quilted_01.obj",
+        "triangles": 204,
+        "tris_budget": 400,
+        "bbox_min": [
+          -0.5,
+          -0.5,
+          0.0
+        ],
+        "bbox_max": [
+          0.5,
+          0.5,
+          0.04
+        ],
+        "catalogue_min": [
+          -0.5,
+          -0.5,
+          0
+        ],
+        "catalogue_max": [
+          0.5,
+          0.5,
+          0.04
+        ],
+        "bbox_matches_catalogue": true
+      },
+      {
+        "prefab": "SM_SI_Archi_Wall_Panel_Wood_01",
+        "file": "pieces/SM_SI_Archi_Wall_Panel_Wood_01.obj",
+        "triangles": 12,
+        "tris_budget": 200,
+        "bbox_min": [
+          -0.5,
+          -0.5,
+          0.0
+        ],
+        "bbox_max": [
+          0.5,
+          0.5,
+          0.03
+        ],
+        "catalogue_min": [
+          -0.5,
+          -0.5,
+          0
+        ],
+        "catalogue_max": [
+          0.5,
+          0.5,
+          0.03
+        ],
+        "bbox_matches_catalogue": true
+      },
+      {
+        "prefab": "SM_SI_Dress_BioPlant_Jar_01",
+        "file": "pieces/SM_SI_Dress_BioPlant_Jar_01.obj",
+        "triangles": 432,
+        "tris_budget": 1136,
+        "bbox_min": [
+          -0.125,
+          -0.12,
+          0.0
+        ],
+        "bbox_max": [
+          0.125,
+          0.12,
+          0.32
+        ],
+        "catalogue_min": [
+          -0.125,
+          -0.12,
+          0
+        ],
+        "catalogue_max": [
+          0.125,
+          0.12,
+          0.32
+        ],
+        "bbox_matches_catalogue": true
+      },
+      {
+        "prefab": "SM_SI_Dress_Cable_Loop_01",
+        "file": "pieces/SM_SI_Dress_Cable_Loop_01.obj",
+        "triangles": 72,
+        "tris_budget": 200,
+        "bbox_min": [
+          -0.12,
+          -0.04,
+          0.0
+        ],
+        "bbox_max": [
+          0.12,
+          0.04,
+          0.06
+        ],
+        "catalogue_min": [
+          -0.12,
+          -0.04,
+          0
+        ],
+        "catalogue_max": [
+          0.12,
+          0.04,
+          0.06
+        ],
+        "bbox_matches_catalogue": true
+      },
+      {
+        "prefab": "SM_SI_Dress_HaldenCrate_01",
+        "file": "pieces/SM_SI_Dress_HaldenCrate_01.obj",
+        "triangles": 36,
+        "tris_budget": 2034,
+        "bbox_min": [
+          -0.62,
+          -0.24,
+          0.0
+        ],
+        "bbox_max": [
+          0.62,
+          0.24,
+          0.68
+        ],
+        "catalogue_min": [
+          -0.62,
+          -0.24,
+          0
+        ],
+        "catalogue_max": [
+          0.62,
+          0.24,
+          0.68
+        ],
+        "bbox_matches_catalogue": true
+      },
+      {
+        "prefab": "SM_SI_Dress_Indicator_Lamp_01",
+        "file": "pieces/SM_SI_Dress_Indicator_Lamp_01.obj",
+        "triangles": 60,
+        "tris_budget": 80,
+        "bbox_min": [
+          -0.03,
+          -0.03,
+          0.0
+        ],
+        "bbox_max": [
+          0.03,
+          0.03,
+          0.02
+        ],
+        "catalogue_min": [
+          -0.03,
+          -0.03,
+          0
+        ],
+        "catalogue_max": [
+          0.03,
+          0.03,
+          0.02
+        ],
+        "bbox_matches_catalogue": true
+      },
+      {
+        "prefab": "SM_SI_Dress_LabConsole_Halden_01",
+        "file": "pieces/SM_SI_Dress_LabConsole_Halden_01.obj",
+        "triangles": 24,
+        "tris_budget": 2292,
+        "bbox_min": [
+          -0.48,
+          -0.375,
+          0.0
+        ],
+        "bbox_max": [
+          0.48,
+          0.375,
+          1.01
+        ],
+        "catalogue_min": [
+          -0.48,
+          -0.375,
+          0
+        ],
+        "catalogue_max": [
+          0.48,
+          0.375,
+          1.01
+        ],
+        "bbox_matches_catalogue": true
+      },
+      {
+        "prefab": "SM_SI_Dress_Pip_Niche_01",
+        "file": "pieces/SM_SI_Dress_Pip_Niche_01.obj",
+        "triangles": 60,
+        "tris_budget": 900,
+        "bbox_min": [
+          -0.24,
+          -0.24,
+          0.0
+        ],
+        "bbox_max": [
+          0.24,
+          0.24,
+          0.12
+        ],
+        "catalogue_min": [
+          -0.24,
+          -0.24,
+          0.0
+        ],
+        "catalogue_max": [
+          0.24,
+          0.24,
+          0.12
+        ],
+        "bbox_matches_catalogue": true
+      },
+      {
+        "prefab": "SM_SI_Dress_SamplePod_01",
+        "file": "pieces/SM_SI_Dress_SamplePod_01.obj",
+        "triangles": 380,
+        "tris_budget": 1200,
+        "bbox_min": [
+          -0.195,
+          -0.195,
+          0.0
+        ],
+        "bbox_max": [
+          0.195,
+          0.195,
+          0.45
+        ],
+        "catalogue_min": [
+          -0.195,
+          -0.195,
+          0
+        ],
+        "catalogue_max": [
+          0.195,
+          0.195,
+          0.45
+        ],
+        "bbox_matches_catalogue": true
+      },
+      {
+        "prefab": "SM_SI_Dress_Strap_01",
+        "file": "pieces/SM_SI_Dress_Strap_01.obj",
+        "triangles": 12,
+        "tris_budget": 120,
+        "bbox_min": [
+          -0.15,
+          -0.025,
+          0.0
+        ],
+        "bbox_max": [
+          0.15,
+          0.025,
+          0.01
+        ],
+        "catalogue_min": [
+          -0.15,
+          -0.025,
+          0
+        ],
+        "catalogue_max": [
+          0.15,
+          0.025,
+          0.01
+        ],
+        "bbox_matches_catalogue": true
+      },
+      {
+        "prefab": "SM_SI_Struct_Airlock_Shell_240_01",
+        "file": "pieces/SM_SI_Struct_Airlock_Shell_240_01.obj",
+        "triangles": 384,
+        "tris_budget": 2600,
+        "bbox_min": [
+          -1.5,
+          -1.24,
+          -1.24
+        ],
+        "bbox_max": [
+          0.0,
+          1.24,
+          1.24
+        ],
+        "catalogue_min": [
+          -1.5,
+          -1.24,
+          -1.24
+        ],
+        "catalogue_max": [
+          0,
+          1.24,
+          1.24
+        ],
+        "bbox_matches_catalogue": true
+      },
+      {
+        "prefab": "SM_SI_Struct_Bulkhead_Panel_1m_01",
+        "file": "pieces/SM_SI_Struct_Bulkhead_Panel_1m_01.obj",
+        "triangles": 12,
+        "tris_budget": 150,
+        "bbox_min": [
+          -0.06,
+          -0.5,
+          0.0
+        ],
+        "bbox_max": [
+          0.06,
+          0.5,
+          1.0
+        ],
+        "catalogue_min": [
+          -0.06,
+          -0.5,
+          0.0
+        ],
+        "catalogue_max": [
+          0.06,
+          0.5,
+          1.0
+        ],
+        "bbox_matches_catalogue": true
+      },
+      {
+        "prefab": "SM_SI_Struct_Floor_Panel_1m_01",
+        "file": "pieces/SM_SI_Struct_Floor_Panel_1m_01.obj",
+        "triangles": 12,
+        "tris_budget": 120,
+        "bbox_min": [
+          -0.5,
+          -0.5,
+          -0.08
+        ],
+        "bbox_max": [
+          0.5,
+          0.5,
+          0.0
+        ],
+        "catalogue_min": [
+          -0.5,
+          -0.5,
+          -0.08
+        ],
+        "catalogue_max": [
+          0.5,
+          0.5,
+          0
+        ],
+        "bbox_matches_catalogue": true
+      },
+      {
+        "prefab": "SM_SI_Struct_Grate_Panel_1m_01",
+        "file": "pieces/SM_SI_Struct_Grate_Panel_1m_01.obj",
+        "triangles": 216,
+        "tris_budget": 900,
+        "bbox_min": [
+          -0.5,
+          -0.5,
+          -0.08
+        ],
+        "bbox_max": [
+          0.5,
+          0.5,
+          0.0
+        ],
+        "catalogue_min": [
+          -0.5,
+          -0.5,
+          -0.08
+        ],
+        "catalogue_max": [
+          0.5,
+          0.5,
+          0
+        ],
+        "bbox_matches_catalogue": true
+      },
+      {
+        "prefab": "SM_SI_Struct_Hatch_Outer_240_01",
+        "file": "pieces/SM_SI_Struct_Hatch_Outer_240_01.obj",
+        "triangles": 384,
+        "tris_budget": 1800,
+        "bbox_min": [
+          -0.22,
+          -1.19,
+          -1.19
+        ],
+        "bbox_max": [
+          0.0,
+          1.19,
+          1.19
+        ],
+        "catalogue_min": [
+          -0.22,
+          -1.19,
+          -1.19
+        ],
+        "catalogue_max": [
+          0,
+          1.19,
+          1.19
+        ],
+        "bbox_matches_catalogue": true
+      },
+      {
+        "prefab": "SM_SI_Struct_Hatch_Ring_240_01",
+        "file": "pieces/SM_SI_Struct_Hatch_Ring_240_01.obj",
+        "triangles": 384,
+        "tris_budget": 2400,
+        "bbox_min": [
+          -0.25,
+          -1.44,
+          -1.44
+        ],
+        "bbox_max": [
+          0.0,
+          1.44,
+          1.44
+        ],
+        "catalogue_min": [
+          -0.25,
+          -1.44,
+          -1.44
+        ],
+        "catalogue_max": [
+          0,
+          1.44,
+          1.44
+        ],
+        "bbox_matches_catalogue": true
+      }
+    ],
+    "all_bboxes_match_catalogue": true
+  },
+  "instances": {
+    "count": 68,
+    "expected": 68,
+    "groups": 68,
+    "all_bboxes_match_catalogue": true
+  },
+  "triangles": {
+    "assembled": 5024,
+    "zone_budget": 150000,
+    "within_budget": true,
+    "pieces_within_prefab_budget": true
+  },
+  "overlaps": {
+    "count": 0,
+    "rule": "boîtes englobantes monde, contact <= 5 mm toléré, pièces creuses ignorées (même règle que blueprint_check.py)",
+    "items": []
+  },
+  "glue_gauge": {
+    "file": "pieces/SM_SI_Gauge_Glue_6cm.obj",
+    "diameter_m": 0.06,
+    "flattened_height_m": 0.02,
+    "matches_player": true
+  },
+  "iva_handrail_clearance": [
+    {
+      "instance": "T1_rail_wall_S",
+      "passage": "sous_poignee_iva_S",
+      "support": "T1_floor_1_0",
+      "underside_z_m": 0.038,
+      "support_top_z_m": 0.0,
+      "clearance_m": 0.038,
+      "declared_clearance_m": 0.038,
+      "free_span_between_feet_m": 0.44,
+      "flattened_gauge_height_m": 0.02,
+      "flattened_gauge_fits": true,
+      "full_glue_height_m": 0.06,
+      "full_glue_fits_without_flattening": false,
+      "gauge_diameter_fits_between_feet": true,
+      "ok": true
+    },
+    {
+      "instance": "T1_rail_wall_N",
+      "passage": "sous_poignee_iva_N",
+      "support": "T1_floor_1_3",
+      "underside_z_m": 0.038,
+      "support_top_z_m": 0.0,
+      "clearance_m": 0.038,
+      "declared_clearance_m": 0.038,
+      "free_span_between_feet_m": 0.44,
+      "flattened_gauge_height_m": 0.02,
+      "flattened_gauge_fits": true,
+      "full_glue_height_m": 0.06,
+      "full_glue_fits_without_flattening": false,
+      "gauge_diameter_fits_between_feet": true,
+      "ok": true
+    }
+  ],
+  "errors": []
+}

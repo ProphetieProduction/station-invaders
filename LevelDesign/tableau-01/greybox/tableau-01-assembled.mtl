@@ -1,0 +1,25 @@
+# Station Invaders — matériaux greybox du Tableau 1
+
+newmtl greybox_structural
+Ka 0.100 0.100 0.100
+Kd 0.62 0.64 0.66
+Ks 0.050 0.050 0.050
+Ns 16
+d 1.0
+illum 2
+
+newmtl greybox_architectural
+Ka 0.100 0.100 0.100
+Kd 0.78 0.7 0.52
+Ks 0.050 0.050 0.050
+Ns 16
+d 1.0
+illum 2
+
+newmtl greybox_dressing
+Ka 0.100 0.100 0.100
+Kd 0.55 0.66 0.62
+Ks 0.050 0.050 0.050
+Ns 16
+d 1.0
+illum 2
