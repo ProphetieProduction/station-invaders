@@ -2,34 +2,35 @@
 
 *Prophétie Production*
 
-**Station Invaders** is a standalone VR game set in 2049, in the Prophétie universe. You are a 6 cm translucent Venusian creature from the golden clouds of Venus. You slip into **Meridian**, a Venus orbital station, to find **your young**, collected by mistake and locked inside **R-12**, in the Halden Instruments lab.
+**Station Invaders** is a standalone VR game set in 2049, in the Prophétie universe. During an EVA, the crew of the Venus orbital station **Meridian** collects what looks like an inert deposit from the hull. You are inside that sample, watching the other specimens carried away in different directions. You have **three days** to find and free the scattered specimens — including **your young**, held in **Lab R-12** (Halden Instruments) — before the crew realizes they have captured extraterrestrial life.
 
-Away from the living world, the creature can only survive near life. It follows the crew inside their **mobile biological bubbles**, takes refuge near plants and greenhouses, and learns to read the humans' gestures and gibberish to draw them where it needs them. Everything is told through gaze, sound and movement, with no dialogue.
+At six centimeters wide, crossing a galley is an expedition. Away from living matter, the creature cannot survive long. It follows crew members inside their **mobile biological bubbles**, shelters near plants and greenhouses, and reads humans purely through voice tone, laughter, posture, routines, and gestures — with zero written human dialogue.
 
-## Track
+## Core pillars
 
-- **Platform:** standalone VR headset running **PICO OS 6**, developed on the PICO OS 6 emulator, with final validation on a real headset.
-- **Engine:** **Unity 6**.
-- **Milestone:** a playable slice, a complete 20 to 40 minute experience playable end to end, due **1 February 2027**.
+- **Two-handed VR slingshot & soft body:** Plant both grips, pull, aim, release, cling to walls, flatten under doors, or drop into a cup. You can also wrap and carry rigid objects with your own mass.
+- **Involuntary mimicry (stealth-object rule):** Just before a human gaze locks on, the creature reflexively takes the shape of a plausible object or liquid in the room. Humans do not immediately realize they are handling alien life: **a single human can be danger, refuge, and transport at once**.
+- **Matter & chemistry interactions:** Combine water, coffee, chewing gum, gases, electricity, and a buoyancy bladder — absorb water to conduct current, lighten your body with gas, ignite another gas for thrust, or jam a mechanism with gum.
+- **One continuous station over three days:** **Meridian** is a single closed, continuous orbital station overlooking the golden clouds of Venus through pressurized bays. Over three days, crew shifts, sample transfers, and suspicion evolve as the crew pieces together what they brought aboard.
+- **Non-verbal life & machines:**
+  - **Crew & personal Comps (`CP-01`):** Distinct voices, accents, habits, and exchanges with their Comps make intentions readable without intelligible words or subtitles.
+  - **Pip (`CP-04`):** The station's floating Guardian orb (orange and black sphere with a smiling screen, halo, and pulse arcs) can cooperate with the creature through sound, light, and alerts. Pip provides no biological bubble (`hasBioBubble: false`).
+  - **Magnetic cleaner robot (`CleanerBot`):** Treats the creature as dust or a spill to vacuum or scrub — a comic hazard you can dodge, jam, or redirect.
 
-## The slice
+## Track & standalone VR target
 
-- One closed, continuous station, **Meridian**, above the golden clouds of Venus, seen through pressurized bays.
-- The creature: soft movement, slingshot throws with real ballistics, shape change and a buoyancy bladder.
-- The mobile biological bubble around humans, plants and greenhouses, with discomfort outside it.
-- Crew routines, coffee absorption, electric charge and other substances that change what the creature can do.
-- A magnetic station cleaner robot, a comic predator for a 6 cm creature.
-- **Pip (`CP-04`)**, the station's floating Guardian orb.
-- Diversions to reach R-12 and free the young.
+- **Platform:** Standalone VR headset running **PICO OS 6** (iterated on the PICO OS 6 emulator, final validation on a real headset).
+- **Engine & build:** **Unity 6** (`6000.3.31f1`), PICO OpenXR (`6.3.2`), Android ARM64 IL2CPP, Vulkan Multiview, Linear (`com.prophetieproduction.stationinvaders`).
+- **Standalone VR polish:** Opening sequence, main and pause menus with freeze and audio mute on headset removal/focus loss, separate VR comfort and save storage, separate audio mixer, remappable PICO controllers, and **100% English in-game UI**.
+- **Milestone:** Playable standalone VR slice due **1 February 2027 (3:00 PM EST)**.
 
 ## Current state (work in progress)
 
-The game is **not finished**, and the full route is **not demonstrated** end to end.
+The game is **not finished**, and the full three-day route is **not demonstrated** end to end yet.
 
-- The Unity 6 project is in `Unity/`. The active scene in the build settings is `Unity/Assets/Scenes/GlueLab.unity`, the creature workshop: the 6 cm translucent Venusian creature and its floor mirror.
-- **Pip (`CP-04`)** is the floating Guardian orb, with a smiling face, a halo and pulse arcs. Pip is not the player creature.
-- The station built in the project is the Venus orbital station **Meridian**.
-- Modular, blueprint-based level design continues in `LevelDesign/`, with kits for Tableau 1, Tableau 2 and Tableau 3.
+- The Unity 6 project lives in `Unity/`. The active scene in the build settings is `Unity/Assets/Scenes/GlueLab.unity`, the creature workshop featuring the 6 cm translucent Venusian creature (`LabGel.shader`, `GelSurface.cs`, `GlueViscoelasticSolver`) and its floor mirror.
+- **Pip (`CP-04`)** is the floating Guardian orb with a smiling face, halo, and pulse arcs (distinct from the player creature).
+- Modular, blueprint-based level design continues in `LevelDesign/`, with kits for Tableau 1, Tableau 2, and Tableau 3.
 
 ## Folder structure
 
@@ -46,14 +47,14 @@ station-invaders/
 │   ├── blob-squishy-architecture.md       research on the soft Venusian creature
 │   ├── station-invaders-astra-blender-prompt.md  Blender prompt for the station
 │   └── refs/                  reference images
-├── Blender/                   station source: build scripts, .blend file and FBX/GLB exports
+├── Blender/                   station source: build scripts, .blend file and GLB exports
 ├── LevelDesign/               modular level design: blueprint schema, checker, boards and tableau kits
 └── Unity/                     Unity 6 project (scenes, scripts, models, audio)
 ```
 
 ## Testing
 
-No public build is available yet. `Unity/README.md` describes the Unity project setup and the emulator commands.
+No public APK build is published yet. `Unity/README.md` describes the Unity project setup and emulator commands.
 
 ## Design documents
 
@@ -67,7 +68,7 @@ No public build is available yet. `Unity/README.md` describes the Unity project 
 
 ## Branding
 
-The game and this repository use no real-world brand, logo or third-party trademark in their content. Names such as Meridian, Bromo, Halden Instruments and Talla belong to the Prophétie universe.
+The game and this repository use no real-world brand, logo, or third-party trademark in their content. Names such as Meridian, Bromo, Halden Instruments, and Talla belong to the Prophétie universe.
 
 ## License
 
