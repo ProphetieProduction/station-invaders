@@ -1,0 +1,25 @@
+[Meridian] 48.1 fps, max frame 158 ms. XR True stereo=True eye=1536x1536 at (-0.62, 0.00, 16.70) garden=True time=14.7.
+[Meridian] 60.0 fps, max frame 27 ms. XR True stereo=True eye=1536x1536 at (-3.87, 0.00, 16.70) garden=True time=41.0.
+[Meridian] 59.5 fps, max frame 50 ms. XR True stereo=True eye=1536x1536 at (-3.87, 0.00, 21.84) garden=True time=86.3.
+[Meridian] 60.0 fps, max frame 23 ms. XR True stereo=True eye=1536x1536 at (-2.32, 0.00, 21.99) garden=True time=106.3.
+[Meridian] 57.1 fps, max frame 68 ms. XR True stereo=True eye=1536x1536 at (3.40, 0.00, 21.99) garden=True time=125.4.
+[Meridian] 59.8 fps, max frame 29 ms. XR True stereo=True eye=1536x1536 at (5.25, 4.61, 29.74) garden=True time=145.3.
+[Meridian] 58.4 fps, max frame 55 ms. XR True stereo=True eye=1536x1536 at (1.63, 0.00, 30.60) garden=True time=164.8.
+[Meridian] 59.8 fps, max frame 24 ms. XR True stereo=True eye=1536x1536 at (0.00, 0.00, 33.82) garden=True time=184.8.
+[Meridian] 58.5 fps, max frame 61 ms. XR True stereo=True eye=1536x1536 at (0.00, 0.00, 39.68) garden=True time=204.3.
+[Meridian] 59.8 fps, max frame 33 ms. XR True stereo=True eye=1536x1536 at (0.00, 0.00, 42.55) garden=True time=224.3.
+[Meridian] 60.0 fps, max frame 27 ms. XR True stereo=True eye=1536x1536 at (0.00, 1.24, 18.19) garden=True time=244.3.
+[Meridian] 59.1 fps, max frame 42 ms. XR True stereo=True eye=1536x1536 at (4.80, 0.56, -3.98) garden=False time=285.0.
+[Meridian] 58.4 fps, max frame 54 ms. XR True stereo=True eye=1536x1536 at (4.10, 0.00, -3.04) garden=False time=304.5.
+[Meridian] 59.5 fps, max frame 51 ms. XR True stereo=True eye=1536x1536 at (4.10, 0.00, 2.91) garden=False time=324.3.
+[Meridian] 59.6 fps, max frame 44 ms. XR True stereo=True eye=1536x1536 at (5.00, 0.00, 6.76) garden=False time=344.2.
+[Meridian] 59.7 fps, max frame 37 ms. XR True stereo=True eye=1536x1536 at (5.00, 0.36, 7.47) garden=False time=620.8.
+[Meridian] 34.4 fps, max frame 230 ms. XR True stereo=True eye=1536x1536 at (5.00, 0.36, 7.47) garden=False time=827.8.
+[Meridian] 56.1 fps, max frame 88 ms. XR True stereo=True eye=1536x1536 at (5.00, 0.00, 5.07) garden=False time=979.2.
+[Meridian] 59.3 fps, max frame 44 ms. XR True stereo=True eye=1536x1536 at (-1.32, 1.43, -4.32) garden=False time=999.0.
+[Meridian] 59.4 fps, max frame 35 ms. XR True stereo=True eye=1536x1536 at (-4.21, 8.50, -8.05) garden=False time=1018.8.
+[Meridian] 60.0 fps, max frame 26 ms. XR True stereo=True eye=1536x1536 at (-4.19, 0.09, -8.55) garden=False time=1038.8.
+[Meridian] 57.2 fps, max frame 69 ms. XR True stereo=True eye=1536x1536 at (-3.86, 0.02, -6.96) garden=False time=1057.9.
+[Meridian] 59.9 fps, max frame 39 ms. XR True stereo=True eye=1536x1536 at (-3.86, 0.02, -6.96) garden=False time=1077.9.
+[Meridian] 59.7 fps, max frame 39 ms. XR True stereo=True eye=1536x1536 at (-3.86, 0.02, -6.96) garden=False time=1097.8.
+[Orbit QA] PASS witnessed and answered n=14362 t=1114.86 max=0.1182m

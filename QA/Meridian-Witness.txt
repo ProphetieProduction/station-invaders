@@ -1,0 +1,8 @@
+CHECK Nursery to Halden   6814 frames
+CARD 9121 Carry age=2,4 t=463,64
+CARD 9173 Show age=2,4 t=494,84
+CARD 9186 Listen age=2,4 t=502,64
+CARD 9193 Display age=2,4 t=506,84
+CARD 9754 Compare age=2,4 t=843,43
+CARD 9761 Compare age=6,6 t=847,63
+PASS witnessed and answered, card=True 14362 at 1114,86 s

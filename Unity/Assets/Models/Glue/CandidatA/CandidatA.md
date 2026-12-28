@@ -1,6 +1,6 @@
 # Glue vénusienne — Candidat A (organique bioluminescent)
 
-*Station Invaders · proposition de modèle, à juger par Steve. Rien ici n'est approuvé tant que Steve ne l'a pas choisi.*
+*Station Invaders · PICO Space Program · T-000807 · proposition de Sony, à juger par Arthur puis Steve. Rien ici n'est approuvé tant que Steve ne l'a pas choisi.*
 
 Direction A : membrane translucide aqua-menthe pâle, lueur interne douce (noyau lumineux visible à travers la membrane), matière vivante et lisse, grands yeux sombres brillants et petit sourire (ref-04, ref-06). La glue ne parle pas ; elle s'exprime par sa forme.
 
@@ -57,7 +57,7 @@ Le sourire sombre reste visible et suit la déformation dans les trois formes, c
 
 `M_Glue_Inner_Dark` : noir bleuté brillant, vernis 1,0, pour les yeux et la bouche.
 
-Note Unity : la transmission glTF demande un shader compatible (par exemple le mode Transparent avec réfraction du matériau, selon le pipeline choisi). Sinon, repli simple : surface transparente alpha ~0,55 avec la même couleur et une légère émission. À régler dans le projet Unity.
+Note Unity : la transmission glTF demande un shader compatible (par exemple le mode Transparent avec réfraction du matériau, selon le pipeline choisi). Sinon, repli simple : surface transparente alpha ~0,55 avec la même couleur et une légère émission. À régler quand le projet Unity existera (T-000806).
 
 ## Nomenclature et revue
 

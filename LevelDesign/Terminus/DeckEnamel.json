@@ -1,0 +1,11 @@
+{
+  "id": "DeckEnamel",
+  "source": "DeckEnamel.glb",
+  "pitchMetres": 1,
+  "finish": "satin enamel, brushed aluminium, recessed grip",
+  "maps": [
+    "baseColor",
+    "normal",
+    "occlusionRoughnessMetallic"
+  ]
+}

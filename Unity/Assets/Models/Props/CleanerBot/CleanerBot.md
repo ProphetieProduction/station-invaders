@@ -1,6 +1,6 @@
 # Robot nettoyeur magnétique — Prop_CleanerBot
 
-*Station Invaders · modèle à vérifier. Fichiers dans `Unity/Assets/Models/Props/CleanerBot/` du projet Unity.*
+*Station Invaders · PICO Space Program · T-000811 · livré par Colette, à vérifier par Arthur. Dossier de staging : sera copié tel quel dans `Unity/Assets/` quand le projet Unity existera (T-000806).*
 
 Le robot nettoyeur magnétique de la station est le pire ennemi de la glue : il aspire les flaques et la glue, et ses aimants le collent aux surfaces (sols, murs, passerelles, parois de la voûte). Machine ordinaire de station, un peu menaçante mais comique : deux gros yeux ronds sous des sourcils rouges froncés, une bouche-grille à « dents » claires qui avale la glue, deux brosses latérales rotatives à trois bras, un anneau LED d'état sur le dessus. Aucun logo, aucun texte, aucune marque.
 

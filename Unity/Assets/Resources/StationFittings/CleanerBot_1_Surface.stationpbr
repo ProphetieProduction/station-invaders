@@ -1,0 +1,20 @@
+{
+  "emission": [
+    0.47368420392192295,
+    1,
+    0.7578947764684624
+  ],
+  "albedo": "Uniform_Albedo.png",
+  "color": [
+    0.019999999552965164,
+    0.019999999552965164,
+    0.019999999552965164,
+    1
+  ],
+  "normal": true,
+  "normalScale": 1,
+  "occlusion": 1,
+  "doubleSided": true,
+  "cut": false,
+  "cutoff": 0.5
+}

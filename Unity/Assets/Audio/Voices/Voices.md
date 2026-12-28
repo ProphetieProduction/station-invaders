@@ -1,8 +1,8 @@
 # Voices — Station Invaders
 
-Pack vocal : charabia humain expressif et bips de Pip.
+Pack vocal de T-000815 : charabia humain expressif et bips de Pip.
 
-Les humains de la station-relais de Terminus ne disent aucun mot. Leurs voix sont un charabia : des syllabes inventées, sans parole intelligible, dont l'intention se lit dans l'intonation, le débit et le souffle. Pip, le Comp Guardian (CP-04), s'exprime par des bips.
+Les humains de la station-relais Meridian ne disent aucun mot. Leurs voix sont un charabia : des syllabes inventées, sans parole intelligible, dont l'intention se lit dans l'intonation, le débit et le souffle. Pip, le Comp Guardian (CP-04), s'exprime par des bips.
 
 Trois voix distinctes, une par astronaute :
 
@@ -63,4 +63,4 @@ Normalisation : retrait de la moyenne, fondus, puis gain pour amener la crête �
 
 `voices_checks.json` contient la durée, la crête, le niveau RMS, le nombre d'échantillons saturés et la composante continue de chaque fichier, mesurés par le script.
 
-Contrôle fait ici : fichiers relus comme WAV 48 kHz mono 16 bits, crête −1,0 dBFS, 0 échantillon saturé. Les trois fondamentales se séparent (Idris le plus grave, Mara au milieu, Soo-jin le plus aigu). Les contours mesurés descendent pour la fatigue, sautent puis redescendent pour la surprise, et restent stables pour la conversation de travail. L'écoute des intentions reste à faire.
+Contrôle fait ici : fichiers relus comme WAV 48 kHz mono 16 bits, crête −1,0 dBFS, 0 échantillon saturé. Les trois fondamentales se séparent (Idris le plus grave, Mara au milieu, Soo-jin le plus aigu). Les contours mesurés descendent pour la fatigue, sautent puis redescendent pour la surprise, et restent stables pour la conversation de travail. L'écoute des intentions reste à faire par Arthur.

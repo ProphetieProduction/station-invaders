@@ -1,4 +1,4 @@
-﻿from .kit import *
+from .kit import *
 
 def build():
     b = Batch(PROP,"T1_Metrology")
@@ -127,7 +127,7 @@ def silhouette(p):
                          for k in cap],True)
 
 def robot():
-    b = Batch(ACT,"Prop_CleanerBot_PoseNef",(-7.322,1.99,8.5))
+    b = Batch(ACT,"Prop_CleanerBot",(-7.322,1.99,8.5))
     p = b.pivot
     for m,z,r,h in ((R,.035,.216,.042),(G,.071,.225,.063),(S,.102,.215,.028),
                     (I,.119,.189,.023),(G,.137,.117,.026)):

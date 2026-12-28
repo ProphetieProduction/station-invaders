@@ -14,7 +14,7 @@ Material:
   m_ValidKeywords: []
   m_InvalidKeywords: []
   m_LightmapFlags: 4
-  m_EnableInstancingVariants: 0
+  m_EnableInstancingVariants: 1
   m_DoubleSidedGI: 0
   m_CustomRenderQueue: -1
   stringTagMap: {}
@@ -25,11 +25,26 @@ Material:
     m_TexEnvs: []
     m_Ints: []
     m_Floats:
-    - _Wobble: 0.0016
-    - _WobbleSpeed: 3.4
+    - _BreathAmplitude: 0.0008
+    - _BreathSpeed: 1.6
+    - _FlattenAmount: 0
+    - _FresnelPower: 2.4
+    - _FresnelStrength: 0.58
+    - _HorizontalSpread: 1
+    - _ImpactHeightRatio: 1
+    - _InnerGlow: 0.26
+    - _RefugeCalm01: 0
+    - _SaturationBoost: 1.1
+    - _SquashAmount: 0
+    - _SquashPivotY: 0
+    - _SubsurfaceStrength: 0.48
+    - _Wobble: 0.0012
+    - _WobbleSpeed: 2.6
     m_Colors:
-    - _BaseColor: {r: 0.97999996, g: 0.88, b: 0.74, a: 0.58}
-    - _CoreColor: {r: 1, g: 0.8399999, b: 0.5, a: 1}
-    - _RimColor: {r: 0.8399999, g: 0.72, b: 0.9, a: 1}
+    - _BaseColor: {r: 0.99, g: 0.87, b: 0.72, a: 0.62}
+    - _CoreColor: {r: 1, g: 0.79, b: 0.4, a: 1}
+    - _RefugeGlowColor: {r: 1, g: 0.86, b: 0.58, a: 1}
+    - _RimColor: {r: 0.88, g: 0.74, b: 0.94, a: 1}
+    - _SubsurfaceColor: {r: 1, g: 0.68, b: 0.46, a: 1}
   m_BuildTextureStacks: []
   m_AllowLocking: 1

@@ -1,8 +1,8 @@
 # Pip — Comp Guardian (CP-04) de la station
 
-*Station Invaders · proposition de modèle, à juger par Steve. Rien ici n'est approuvé tant que Steve ne l'a pas choisi.*
+*Station Invaders · PICO Space Program · T-000810 · proposition de Sony, à juger par Arthur puis Steve. Rien ici n'est approuvé tant que Steve ne l'a pas choisi.*
 
-Pip est l'orbe Comp/Guardian (CP-04) de la station-relais de Terminus : une sphère de lumière qui sert de hub local, avec caméra et microphone (lore : « A glowing home sphere combines a Wi-Fi hub, camera and microphone. A household can give it its own face and personality. »). Il flotte, s'oriente, pulse par un halo et une LED d'état, et affiche un visage choisi. Lecture voulue : compagnon familier, mais un peu inconfortable — un sourire doux sur une vitre sombre, sous une caméra qui regarde.
+Pip est l'orbe Comp/Guardian (CP-04) de la station-relais Meridian : une sphère de lumière qui sert de hub local, avec caméra et microphone (lore : « A glowing home sphere combines a Wi-Fi hub, camera and microphone. A household can give it its own face and personality. »). Il flotte, s'oriente, pulse par un halo et une LED d'état, et affiche un visage choisi. Lecture voulue : compagnon familier, mais un peu inconfortable — un sourire doux sur une vitre sombre, sous une caméra qui regarde.
 
 ## Fichiers
 
@@ -20,7 +20,7 @@ Rejouer : `"C:\Program Files\Blender Foundation\Blender 5.2\blender.exe" -b --fa
 
 ## Échelle et repère
 
-- 1 unité = 1 m, Z en haut dans Blender. Avant (visage) = +Y, comme le `Char_Pip_Guardian` de la nef, qui n'a pas été touché.
+- 1 unité = 1 m, Z en haut dans Blender. Avant (visage) = +Y, comme le `Char_Pip_Guardian` de la nef (T-000804), qui n'a pas été touché.
 - Coque : diamètre **0,300 m**, dans la fourchette du prompt Blender (Ø 0,25–0,35 m) et cohérente avec la sphère de rayon 0,148 m de la nef.
 - Origine de `Char_Pip_Guardian` au sol, sous l'orbe. Centre de l'orbe à z = 0,240 m (survol au repos). Encombrement total, halo compris : 0,307 × 0,322 × 0,361 m, de z = 0,082 m à z = 0,443 m.
 - Le rendu 03 montre la règle au sol (graduations tous les 10 cm, repère rouge à 30 cm) et une sphère de 6 cm couleur glue pour l'échelle.
@@ -85,4 +85,4 @@ Dans le `.blend`, les actions sont rangées en pistes NLA muettes ; les sélecti
 - Le lore ne fixe ni couleur ni taille du Guardian ; le doré vient du prompt Blender (ref-07, « orbe Pip doré ») et la taille de la fourchette Ø 0,25–0,35 m.
 - Le visage est une proposition : le lore dit seulement que le foyer peut lui donner un visage et une personnalité.
 - Pip se déplace-t-il ou reste-t-il dans ses niches ? Question ouverte du level design ; le rig permet les deux.
-- Changement de visage : dans Unity, décaler les UV ou l'offset de texture de `M_Pip_Face` d'une demi-tuile. Non fait ici : logique de jeu, à faire dans le projet Unity.
+- Changement de visage : dans Unity, décaler les UV ou l'offset de texture de `M_Pip_Face` d'une demi-tuile. Non fait ici : logique de jeu, projet Unity pas encore créé (T-000806).

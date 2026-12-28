@@ -1,0 +1,64 @@
+{
+  "repos": {
+    "largeur_x_m": 0.04755,
+    "profondeur_y_m": 0.04831,
+    "hauteur_z_m": 0.06,
+    "z_min_m": 0.0,
+    "variation_hauteur_pct": 0.0
+  },
+  "gonfle": {
+    "largeur_x_m": 0.08099,
+    "profondeur_y_m": 0.08168,
+    "hauteur_z_m": 0.084,
+    "z_min_m": 0.0,
+    "variation_hauteur_pct": 40.0
+  },
+  "ecrase": {
+    "largeur_x_m": 0.06276,
+    "profondeur_y_m": 0.05894,
+    "hauteur_z_m": 0.042,
+    "z_min_m": 0.0,
+    "variation_hauteur_pct": -30.0
+  },
+  "expr_sursaut": {
+    "largeur_x_m": 0.04555,
+    "profondeur_y_m": 0.04716,
+    "hauteur_z_m": 0.0648,
+    "z_min_m": 0.0,
+    "variation_hauteur_pct": 8.0
+  },
+  "expr_joie": {
+    "largeur_x_m": 0.04965,
+    "profondeur_y_m": 0.05074,
+    "hauteur_z_m": 0.0564,
+    "z_min_m": 0.0,
+    "variation_hauteur_pct": -6.0
+  },
+  "expr_inquiet": {
+    "largeur_x_m": 0.04897,
+    "profondeur_y_m": 0.04979,
+    "hauteur_z_m": 0.0576,
+    "z_min_m": 0.0,
+    "variation_hauteur_pct": -4.0
+  },
+  "triangles": 6406,
+  "sommets": 3223,
+  "materiaux": [
+    "M_Glue_Gel_AquaMenthe",
+    "M_Glue_Visage"
+  ],
+  "shape_keys": [
+    "Basis",
+    "repos",
+    "gonfle",
+    "ecrase",
+    "expr_sursaut",
+    "expr_joie",
+    "expr_inquiet",
+    "expr_clin_oeil",
+    "regard_gauche",
+    "regard_droite",
+    "regard_haut",
+    "regard_bas"
+  ]
+}

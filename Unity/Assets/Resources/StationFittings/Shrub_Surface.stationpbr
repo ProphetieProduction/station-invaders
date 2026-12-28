@@ -1,0 +1,15 @@
+{
+  "albedo": "Shrub_Albedo.png",
+  "color": [
+    1,
+    1,
+    1,
+    1
+  ],
+  "normal": true,
+  "normalScale": 1,
+  "occlusion": 1,
+  "doubleSided": true,
+  "cut": true,
+  "cutoff": 0.5
+}

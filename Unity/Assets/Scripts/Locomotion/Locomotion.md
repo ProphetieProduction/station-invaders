@@ -1,6 +1,6 @@
 # Locomotion VR de la glue — déplacement doux en surface et lancers
 
-*Station Invaders*
+*Station Invaders · PICO Space Program · tâche T-000817 (morceau pico:sys-locomotion-vr)*
 *Source de conception : `Docs/station-invaders-level-design.md` v3, §9.4 et §11 (fait foi), `Docs/BRIEF.md` (caméra, confort), `Docs/station-invaders-astra-blender-prompt.md` (palette), ref-04 (forme et matière de la glue), ref-06 (glue taille œuf), ref-03 (vue depuis le plafond).*
 
 ## Principe

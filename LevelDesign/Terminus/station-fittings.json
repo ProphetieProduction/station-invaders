@@ -1,0 +1,965 @@
+{
+  "reader": "StationInvaders/glb-static-v2",
+  "assets": [
+    {
+      "name": "Props/Furniture/MRI Machine/MRI_Machine.glb",
+      "sha256": "7b4457f57020526f9f4af0e68662a8e1b048c0f98e195e60660f9bc9fd38f569",
+      "id": "MRI_Machine",
+      "companion": "Props/Furniture/MRI Machine/MRI_Machine.json",
+      "catalogId": "A56",
+      "status": "kept",
+      "companionHash": "8e93d48e7fcd98277827d51dcbdd4867ba154bfe719bc83e4283110f25c032dd",
+      "size": [
+        1.7745569944381714,
+        1.7107389569282532,
+        1.8861411213874817
+      ],
+      "pivot": [
+        0.00004851818084716797,
+        -0.8537570238113403,
+        0.007961481809616089
+      ],
+      "submeshes": [
+        {
+          "key": "MRI_Machine",
+          "triangles": 92412,
+          "source": "model"
+        }
+      ],
+      "triangles": 92412
+    },
+    {
+      "name": "Props/Furniture/Low Cabinet with Screen/Low_Cabinet_with_Screen.glb",
+      "sha256": "06921138c7a00c131a562a68d9c7651d7dffeee71ed2e9c148367b00fd93e4d3",
+      "id": "Low_Cabinet_with_Screen",
+      "companion": "Props/Furniture/Low Cabinet with Screen/Low_Cabinet_with_Screen.json",
+      "catalogId": "M24",
+      "status": "kept",
+      "companionHash": "39a1c28c1d6c243472d93bbd74da44ed04d77015682bcc2f5da04972d2972b31",
+      "size": [
+        1.8972060084342957,
+        1.5238569974899292,
+        0.6543489694595337
+      ],
+      "pivot": [
+        -0.0003180205821990967,
+        -0.7612760066986084,
+        -0.00011047720909118652
+      ],
+      "submeshes": [
+        {
+          "key": "Low_Cabinet_with_Screen",
+          "triangles": 54104,
+          "source": "model"
+        }
+      ],
+      "triangles": 54104
+    },
+    {
+      "name": "Props/Furniture/Desk Lamp/Desk_Lamp.glb",
+      "sha256": "3f897eb0fa5bac0cfe350c8eaedc50c9ca6e5ebd9d96672c2b0e0f21f6e3e36c",
+      "id": "Desk_Lamp",
+      "companion": "Props/Furniture/Desk Lamp/Desk_Lamp.json",
+      "catalogId": "D10",
+      "status": "kept",
+      "companionHash": "a41493d3e8b8d1b7afe2db0e2aaaa2fbf910f62ea4360ead0df3e7fef74217fe",
+      "size": [
+        1.4558250308036804,
+        1.8935409784317017,
+        1.440427005290985
+      ],
+      "pivot": [
+        -0.00010749697685241699,
+        -0.9506419897079468,
+        0.0003814399242401123
+      ],
+      "submeshes": [
+        {
+          "key": "Desk_Lamp",
+          "triangles": 33122,
+          "source": "model"
+        }
+      ],
+      "triangles": 33122
+    },
+    {
+      "name": "Props/Furniture/IV Stand/IV_Stand.glb",
+      "sha256": "59a90d7a8bf98a7b8634fa5b2140f64e201b6adb0cec7d1bdaa429429c2cf034",
+      "id": "IV_Stand",
+      "companion": "Props/Furniture/IV Stand/IV_Stand.json",
+      "catalogId": "A55",
+      "status": "kept",
+      "companionHash": "7465e4049111a95de3034b1fc8d14726751fce45076e407c3e392900cb537e34",
+      "size": [
+        0.8024420142173767,
+        1.897117018699646,
+        0.7915010154247284
+      ],
+      "pivot": [
+        -0.0003910064697265625,
+        -0.9484710097312927,
+        0.0005685538053512573
+      ],
+      "submeshes": [
+        {
+          "key": "IV_Stand",
+          "triangles": 48500,
+          "source": "model"
+        }
+      ],
+      "triangles": 48500
+    },
+    {
+      "name": "Props/Furniture/Lockers/Lockers.glb",
+      "sha256": "f7973784e5741d148a3153b260ef87efac8f12a0581fa9bad8a8919fa9ecc628",
+      "id": "Lockers",
+      "companion": "Props/Furniture/Lockers/Lockers.json",
+      "catalogId": "A62",
+      "status": "to-fix",
+      "companionHash": "c708bdc7200b7ed57ebdacdf25d2564b9029f2c0cc1dd2d12332ee4827e21650",
+      "size": [
+        1.8980109691619873,
+        1.4653970003128052,
+        0.3739699721336365
+      ],
+      "pivot": [
+        -0.00012248754501342773,
+        -0.7327370047569275,
+        0.0005770176649093628
+      ],
+      "submeshes": [
+        {
+          "key": "Lockers",
+          "triangles": 49385,
+          "source": "model"
+        }
+      ],
+      "triangles": 49385
+    },
+    {
+      "name": "Props/Furniture/Tripod Work Lamp/Tripod_Work_Lamp.glb",
+      "sha256": "ce9fc6501f92ca1781caddb88c3ba01bb985cdc44a2950c55bd67b2de0ec598d",
+      "id": "Tripod_Work_Lamp",
+      "companion": "Props/Furniture/Tripod Work Lamp/Tripod_Work_Lamp.json",
+      "catalogId": "A12p",
+      "status": "kept",
+      "companionHash": "a8144bb4fd768edaefb40fd15bde2bc18d4c70d619e33de0f711a2bfdb081d70",
+      "size": [
+        0.9534970223903656,
+        1.8984110951423645,
+        0.8814390003681183
+      ],
+      "pivot": [
+        -0.0006674975156784058,
+        -0.94874107837677,
+        0.00048755109310150146
+      ],
+      "submeshes": [
+        {
+          "key": "Tripod_Work_Lamp",
+          "triangles": 47988,
+          "source": "model"
+        }
+      ],
+      "triangles": 47988
+    },
+    {
+      "name": "Props/Furniture/Waiting Room Chair/Waiting_Room_Chair.glb",
+      "sha256": "aed912c809dfcc264113c56e9d4094dfc41aa0bd8a5d14f3ac7f97c918564f2d",
+      "id": "Waiting_Room_Chair",
+      "companion": "Props/Furniture/Waiting Room Chair/Waiting_Room_Chair.json",
+      "catalogId": "A59",
+      "status": "to-fix",
+      "companionHash": "f3b1a1776f6e3a1af89ffa6e1964c56691ba004c8b134e1f053048e9bbdf34ac",
+      "size": [
+        1.904238998889923,
+        0.8739910125732422,
+        0.7999739646911621
+      ],
+      "pivot": [
+        0.002119511365890503,
+        -0.43722003698349,
+        0.0000890195369720459
+      ],
+      "submeshes": [
+        {
+          "key": "Waiting_Room_Chair",
+          "triangles": 50408,
+          "source": "model"
+        }
+      ],
+      "triangles": 50408
+    },
+    {
+      "name": "Props/Furniture/Counter Module/Counter_Module.glb",
+      "sha256": "d05414c62c033bf7d06cfabbaa5de27977c6a9800e014acade054019da1f5874",
+      "id": "Counter_Module",
+      "companion": "Props/Furniture/Counter Module/Counter_Module.json",
+      "catalogId": "B03",
+      "status": "kept",
+      "companionHash": "02da1448ee68a5f47ac40504ee5048a5836d8b5b3d0bdc6527d90d507574639e",
+      "size": [
+        1.8920949697494507,
+        0.9483989775180817,
+        0.9736500084400177
+      ],
+      "pivot": [
+        -0.0010434985160827637,
+        -0.47501298785209656,
+        -0.0003520399332046509
+      ],
+      "submeshes": [
+        {
+          "key": "Counter_Module",
+          "triangles": 101336,
+          "source": "model"
+        }
+      ],
+      "triangles": 101336
+    },
+    {
+      "name": "Props/Furniture/Workbench/Workbench.glb",
+      "sha256": "fae3978ff1174c450e18f8dda896ed8dbe5215c692dce1ec3e9dbfc9f18a7ea5",
+      "id": "Workbench",
+      "companion": "Props/Furniture/Workbench/Workbench.json",
+      "catalogId": "AT1",
+      "status": "kept",
+      "companionHash": "8c1ae7138177a8c109f1b4d9d90d4e0ffb7b5458237c00eb53ec20ed42a93559",
+      "size": [
+        1.8994929790496826,
+        1.092587947845459,
+        1.016268014907837
+      ],
+      "pivot": [
+        0.0017834901809692383,
+        -0.546087920665741,
+        -0.0031740665435791016
+      ],
+      "submeshes": [
+        {
+          "key": "Workbench",
+          "triangles": 100218,
+          "source": "model"
+        }
+      ],
+      "triangles": 100218
+    },
+    {
+      "name": "Props/Furniture/Fluorescent Light Fixture/Fluorescent_Light_Fixture.glb",
+      "sha256": "3975cabdaa030a8ba0aeebf081421ba41e19b136f488abe9687ec624d6c7c59b",
+      "id": "Fluorescent_Light_Fixture",
+      "companion": "Props/Furniture/Fluorescent Light Fixture/Fluorescent_Light_Fixture.json",
+      "catalogId": "B06",
+      "status": "kept",
+      "companionHash": "eea2f61941d564aa30a3e7a2aef61f7068bd00e76da27d4e66b7ac5575d39227",
+      "size": [
+        1.1490089893341064,
+        1.8931789994239807,
+        0.3942500054836273
+      ],
+      "pivot": [
+        0.0020415186882019043,
+        -0.9489690065383911,
+        -0.0006639212369918823
+      ],
+      "submeshes": [
+        {
+          "key": "Fluorescent_Light_Fixture",
+          "triangles": 52134,
+          "source": "model"
+        }
+      ],
+      "triangles": 52134
+    },
+    {
+      "name": "Props/Furniture/Glass Door Fridge/Glass_Door_Fridge.glb",
+      "sha256": "6975de32c10a2e41eefb2e76f674bb85abc012b96ec5ea92aec904cfcb570f77",
+      "id": "Glass_Door_Fridge",
+      "companion": "Props/Furniture/Glass Door Fridge/Glass_Door_Fridge.json",
+      "catalogId": "S07",
+      "status": "to-validate",
+      "companionHash": "05a9117ceea58d22b02b4266e47850abe524690ff5aa220d3a1b3acca99030f4",
+      "size": [
+        1.2774430513381958,
+        1.8848869800567627,
+        0.7758699357509613
+      ],
+      "pivot": [
+        -0.0008054971694946289,
+        -0.9430019855499268,
+        -0.000810965895652771
+      ],
+      "submeshes": [
+        {
+          "key": "Glass_Door_Fridge",
+          "triangles": 115721,
+          "source": "model"
+        }
+      ],
+      "triangles": 115721
+    },
+    {
+      "name": "Props/Furniture/Metal Shelving/Metal_Shelving.glb",
+      "sha256": "c010d98c55333435b4a79ce1820d1ab25635ca6092d3bf512a03b77407064eee",
+      "id": "Metal_Shelving",
+      "companion": "Props/Furniture/Metal Shelving/Metal_Shelving.json",
+      "catalogId": "AT2",
+      "status": "kept",
+      "companionHash": "ebb1981191031a5911200f2b7289760157888af7a3e617d0b21f4b41349b1dfc",
+      "size": [
+        0.8079459965229034,
+        1.8906221389770508,
+        1.8323400020599365
+      ],
+      "pivot": [
+        0.0004579871892929077,
+        -0.9457100629806519,
+        -0.004139959812164307
+      ],
+      "submeshes": [
+        {
+          "key": "Metal_Shelving",
+          "triangles": 54586,
+          "source": "model"
+        }
+      ],
+      "triangles": 54586
+    },
+    {
+      "name": "Props/Industrial/Hydraulic Hatch/Hydraulic_Hatch.glb",
+      "sha256": "517321c8ddbc4e3c8c794476c4e310ad96d352c739aeb842ae9eb25dc638c226",
+      "id": "Hydraulic_Hatch",
+      "companion": "Props/Industrial/Hydraulic Hatch/Hydraulic_Hatch.json",
+      "catalogId": "A10p",
+      "status": "kept",
+      "companionHash": "6fe5b4189984e6e036746cfc70262416bdda076f9190a002e8826f330281cfbf",
+      "size": [
+        1.8747870326042175,
+        1.7587569952011108,
+        1.8936510682106018
+      ],
+      "pivot": [
+        -0.0004265010356903076,
+        -0.8757219314575195,
+        0.0017514526844024658
+      ],
+      "submeshes": [
+        {
+          "key": "Hydraulic_Hatch",
+          "triangles": 53110,
+          "source": "model"
+        }
+      ],
+      "triangles": 53110
+    },
+    {
+      "name": "Props/Industrial/Pipe Section/Pipe_Section.glb",
+      "sha256": "bd32e8a92cf7966d19d9408330492bbfebfa273411dc1b285f24beea309f724d",
+      "id": "Pipe_Section",
+      "companion": "Props/Industrial/Pipe Section/Pipe_Section.json",
+      "companionHash": "6a8554bc340351084359ddc12ec384950a42fa0d24e3c102936687d1ed03fff0",
+      "size": [
+        4,
+        1.0202183723449707,
+        1.0080375671386719
+      ],
+      "pivot": [
+        0,
+        -0.5101091861724854,
+        0
+      ],
+      "submeshes": [
+        {
+          "key": "Pipe_Section",
+          "triangles": 3068,
+          "source": "Material_0"
+        }
+      ],
+      "triangles": 3068
+    },
+    {
+      "name": "Props/Industrial/Liquid Oxygen Tank/Liquid_Oxygen_Tank.glb",
+      "sha256": "36fb0accc605c93c2bb36f34b04405a451c9b2ebe995a4a715627ab758281cfe",
+      "id": "Liquid_Oxygen_Tank",
+      "companion": "Props/Industrial/Liquid Oxygen Tank/Liquid_Oxygen_Tank.json",
+      "catalogId": "MV42",
+      "status": "to-fix",
+      "companionHash": "b6df680976c3dfe9e6559e16908cac35fb8dbc2e8fe2dbc6ad033863cb48f67a",
+      "size": [
+        0.9002575874328613,
+        1.4001989364624023,
+        1.895902156829834
+      ],
+      "pivot": [
+        -0.0003921091556549072,
+        -0.6987153887748718,
+        -0.0006458759307861328
+      ],
+      "submeshes": [
+        {
+          "key": "Liquid_Oxygen_Tank",
+          "triangles": 150000,
+          "source": "model"
+        }
+      ],
+      "triangles": 150000
+    },
+    {
+      "name": "Props/Industrial/Cargo Crate/Cargo_Crate.glb",
+      "sha256": "6122ddd400627520e781003481e39f3e76546fc7908c7e76b7663bcc1877ae60",
+      "id": "Cargo_Crate",
+      "companion": "Props/Industrial/Cargo Crate/Cargo_Crate.json",
+      "catalogId": "A31",
+      "status": "kept",
+      "companionHash": "67a19aac4443a8282a925d45c3796154364ce90ebe6370b50b851f7dc8080a55",
+      "size": [
+        1.5847200155258179,
+        1.3734999895095825,
+        1.89860600233078
+      ],
+      "pivot": [
+        0.0014960169792175293,
+        -0.6867079138755798,
+        -0.0000819861888885498
+      ],
+      "submeshes": [
+        {
+          "key": "Cargo_Crate",
+          "triangles": 54296,
+          "source": "model"
+        }
+      ],
+      "triangles": 54296
+    },
+    {
+      "name": "Props/Industrial/Bac-isotherme-empilable/Bac-isotherme-empilable.glb",
+      "sha256": "4721a69a9d7a1cec5b7b0f26a39e8a91f3dd3d47aa75d7980d05d2ff9bea1712",
+      "id": "Bac-isotherme-empilable",
+      "companion": "Props/Industrial/Bac-isotherme-empilable/Bac-isotherme-empilable.json",
+      "catalogId": "FAB-1f19e72112fe5b10e48b23cd",
+      "status": "to-validate",
+      "companionHash": "86d48f96c06d4bbc6533c4ffa28008fdd7b19512e935691d2601af47ccb4c2bf",
+      "size": [
+        0.6000000238418579,
+        0.3799999952316284,
+        0.4000000059604645
+      ],
+      "pivot": [
+        0,
+        0,
+        0
+      ],
+      "submeshes": [
+        {
+          "key": "Bac-isotherme-empilable",
+          "triangles": 3648,
+          "source": "M_Prop"
+        },
+        {
+          "key": "Bac-isotherme-empilable_1",
+          "triangles": 664,
+          "source": "M_Prop"
+        }
+      ],
+      "triangles": 4312
+    },
+    {
+      "name": "Props/Kitchen/Drip Coffee Machine/Drip_Coffee_Machine.glb",
+      "sha256": "e52e6ed3d91bacaa2f0afbaeb121e70f2809a197a15d410e182afd285ca3f9c3",
+      "id": "Drip_Coffee_Machine",
+      "companion": "Props/Kitchen/Drip Coffee Machine/Drip_Coffee_Machine.json",
+      "catalogId": "B09",
+      "status": "kept",
+      "companionHash": "c45c2b85b5a0453fec3e870d9bb7f5c5814cd610ca2db4e34e1676446dbb49eb",
+      "size": [
+        1.48477703332901,
+        1.506152093410492,
+        1.8930259943008423
+      ],
+      "pivot": [
+        0.0003184974193572998,
+        -0.7520920634269714,
+        -0.0005710124969482422
+      ],
+      "submeshes": [
+        {
+          "key": "Drip_Coffee_Machine",
+          "triangles": 48699,
+          "source": "model"
+        }
+      ],
+      "triangles": 48699
+    },
+    {
+      "name": "Props/Kitchen/Coffee Mug/Coffee_Mug.glb",
+      "sha256": "1aa793be5103df2ff8b4aaa1199532b6823838ddb7bf7db10d64bb45cf2e24de",
+      "id": "Coffee_Mug",
+      "companion": "Props/Kitchen/Coffee Mug/Coffee_Mug.json",
+      "catalogId": "V05",
+      "status": "to-validate",
+      "companionHash": "7e95a5d28031a9eadfb7ef6dc10322d1d8ed6469517dd24773c38ab8352137a8",
+      "size": [
+        1.897536039352417,
+        1.3315209746360779,
+        1.0201290249824524
+      ],
+      "pivot": [
+        -0.0004709959030151367,
+        -0.6674060225486755,
+        -0.0004855692386627197
+      ],
+      "submeshes": [
+        {
+          "key": "Coffee_Mug",
+          "triangles": 35962,
+          "source": "model"
+        }
+      ],
+      "triangles": 35962
+    },
+    {
+      "name": "Props/Kitchen/Coffee Pot/Coffee_Pot.glb",
+      "sha256": "bd802810f6e7acd9f1b2c09fe005573323eafebed1ef634dcb9c6da4f18e905f",
+      "id": "Coffee_Pot",
+      "companion": "Props/Kitchen/Coffee Pot/Coffee_Pot.json",
+      "catalogId": "V33",
+      "status": "to-validate",
+      "companionHash": "fcba6038c93ce93622761e785059bd6e02b0312702b2ec576334fbda80119559",
+      "size": [
+        1.1794859766960144,
+        1.8809009194374084,
+        1.6620079278945923
+      ],
+      "pivot": [
+        -0.00035199522972106934,
+        -0.9482549428939819,
+        0.00148695707321167
+      ],
+      "submeshes": [
+        {
+          "key": "Coffee_Pot",
+          "triangles": 39652,
+          "source": "model"
+        }
+      ],
+      "triangles": 39652
+    },
+    {
+      "name": "Props/Nature/Fern Cluster/Fern_Cluster.glb",
+      "sha256": "12e54616b480b1c6d76e37be3b08505a3725bc6610457343ef2bdd8596ae8ef1",
+      "id": "Fern_Cluster",
+      "companion": "Props/Nature/Fern Cluster/Fern_Cluster.json",
+      "catalogId": "F11",
+      "status": "to-validate",
+      "companionHash": "50c9895c74213db8aff4c6326544d37f103493ec87afc6f6fecf91640ca0e040",
+      "size": [
+        1.8900299072265625,
+        1.2604448795318604,
+        1.8915667533874512
+      ],
+      "pivot": [
+        0.00032389163970947266,
+        -0.708299994468689,
+        0.0035157203674316406
+      ],
+      "submeshes": [
+        {
+          "key": "Fern_Cluster",
+          "triangles": 78716,
+          "source": "model"
+        },
+        {
+          "key": "Fern_Cluster_1",
+          "triangles": 3840,
+          "source": "RootBall"
+        }
+      ],
+      "triangles": 82556
+    },
+    {
+      "name": "Props/Nature/Flower Bed/Flower_Bed.glb",
+      "sha256": "a2055f2aca155a1aab75e0378ad140948c8e93b5e09f5b2bc15bb342192d85cf",
+      "id": "Flower_Bed",
+      "companion": "Props/Nature/Flower Bed/Flower_Bed.json",
+      "catalogId": "A45",
+      "status": "to-fix",
+      "companionHash": "b464a2a5e38c122c4e2ea60917c77baadba833b927fc808fbfd4f277251e20f7",
+      "size": [
+        1.8968650102615356,
+        0.9527179896831512,
+        1.1390369534492493
+      ],
+      "pivot": [
+        0.00027447938919067383,
+        -0.4808099865913391,
+        0.0008344948291778564
+      ],
+      "submeshes": [
+        {
+          "key": "Flower_Bed",
+          "triangles": 59300,
+          "source": "model"
+        }
+      ],
+      "triangles": 59300
+    },
+    {
+      "name": "Props/Nature/Palm Tree/Palm_Tree.glb",
+      "sha256": "b82a38bfbb968c6dbee8948531e9131d24051084d08444470377ae5c83cfba88",
+      "id": "Palm_Tree",
+      "companion": "Props/Nature/Palm Tree/Palm_Tree.json",
+      "catalogId": "A43",
+      "status": "to-fix",
+      "companionHash": "ff270ff3242684e48a23d48c220dba2578ed96a03ac7640975b2c6b9068cd6f1",
+      "size": [
+        1.0423880219459534,
+        1.8760690093040466,
+        1.1150010228157043
+      ],
+      "pivot": [
+        -0.008554011583328247,
+        -0.950855016708374,
+        -0.004182547330856323
+      ],
+      "submeshes": [
+        {
+          "key": "Palm_Tree",
+          "triangles": 57517,
+          "source": "model"
+        }
+      ],
+      "triangles": 57517
+    },
+    {
+      "name": "Props/Nature/Shrub/Shrub.glb",
+      "sha256": "19d376ce7d2d13768b567766eab83379acad93c0fbb59562946c9d9093829509",
+      "id": "Shrub",
+      "companion": "Props/Nature/Shrub/Shrub.json",
+      "catalogId": "A44",
+      "status": "kept",
+      "companionHash": "db73056e8e19cfea63a57060234c753b624ea49b64ea48dc92875f6adf6e6b73",
+      "size": [
+        1.7117300033569336,
+        1.6633309721946716,
+        1.73402601480484
+      ],
+      "pivot": [
+        0.001632988452911377,
+        -0.8594110012054443,
+        0.0016389787197113037
+      ],
+      "submeshes": [
+        {
+          "key": "Shrub",
+          "triangles": 43425,
+          "source": "model"
+        }
+      ],
+      "triangles": 43425
+    },
+    {
+      "name": "Props/Farming/Vertical Grow Rack/Vertical_Grow_Rack.glb",
+      "sha256": "4c65325a015e6473d324d62ac95358ccf757d502c0e37f97876a58aec603ab70",
+      "id": "Vertical_Grow_Rack",
+      "companion": "Props/Farming/Vertical Grow Rack/Vertical_Grow_Rack.json",
+      "catalogId": "A50",
+      "status": "to-fix",
+      "companionHash": "2f94feb5932f75e6a9ece6923c185c206953570f026a8c1b4b32e2ca34d7d724",
+      "size": [
+        0.950963020324707,
+        1.8976020216941833,
+        0.5574050545692444
+      ],
+      "pivot": [
+        0.007350504398345947,
+        -0.9483140110969543,
+        0.004876464605331421
+      ],
+      "submeshes": [
+        {
+          "key": "Vertical_Grow_Rack",
+          "triangles": 69565,
+          "source": "model"
+        }
+      ],
+      "triangles": 69565
+    },
+    {
+      "name": "Props/Farming/Hose Reel/Hose_Reel.glb",
+      "sha256": "42712f819887efac581206290f8200e2581925e17deeceae17b20107d2f11398",
+      "id": "Hose_Reel",
+      "companion": "Props/Farming/Hose Reel/Hose_Reel.json",
+      "catalogId": "A48",
+      "status": "to-fix",
+      "companionHash": "bb5cc58cf5dcc010fbc0ea5761732bdf6f1e18474c862e62c89eadd3c39bb4fb",
+      "size": [
+        1.4355779886245728,
+        1.8918429017066956,
+        1.5719879865646362
+      ],
+      "pivot": [
+        -0.0029230117797851562,
+        -0.9437239170074463,
+        0.000541985034942627
+      ],
+      "submeshes": [
+        {
+          "key": "Hose_Reel",
+          "triangles": 52969,
+          "source": "model"
+        }
+      ],
+      "triangles": 52969
+    },
+    {
+      "name": "Props/Tech/Battery Bank/Battery_Bank.glb",
+      "sha256": "56d09ebc0038b18a9c13f39ed69d187fb36839283663f181fd275a8fc446164b",
+      "id": "Battery_Bank",
+      "companion": "Props/Tech/Battery Bank/Battery_Bank.json",
+      "catalogId": "X05",
+      "status": "to-fix",
+      "companionHash": "42df032a0413622512d38d738e39a1a29681be84470714cb1f6557287aaa1af3",
+      "size": [
+        1.8979139924049377,
+        1.055571973323822,
+        0.6112290024757385
+      ],
+      "pivot": [
+        0.0009550154209136963,
+        -0.5302209854125977,
+        0.0025995373725891113
+      ],
+      "submeshes": [
+        {
+          "key": "Battery_Bank",
+          "triangles": 116481,
+          "source": "model"
+        }
+      ],
+      "triangles": 116481
+    },
+    {
+      "name": "Props/Tech/Energy Cell/Energy_Cell.glb",
+      "sha256": "e20a63f88e5d723437b755997f4f7bfbdbc0ce7e71df3f46dbf634e95f3ade0a",
+      "id": "Energy_Cell",
+      "companion": "Props/Tech/Energy Cell/Energy_Cell.json",
+      "catalogId": "X09",
+      "status": "kept",
+      "companionHash": "1f28a54311bf0dae4e41e9036bc07ca4d89a8cf872242eb437b936da138bbab8",
+      "size": [
+        1.8943440318107605,
+        1.8176040649414062,
+        1.129247009754181
+      ],
+      "pivot": [
+        -0.0008719861507415771,
+        -0.9066120386123657,
+        -0.0013334453105926514
+      ],
+      "submeshes": [
+        {
+          "key": "Energy_Cell",
+          "triangles": 60456,
+          "source": "model"
+        }
+      ],
+      "triangles": 60456
+    },
+    {
+      "name": "Props/Tech/Robot Charging Station/Robot_Charging_Station.glb",
+      "sha256": "ecdb9fc99f42929612dbde061b02bc4d2d39924ded807a5bbbcb58f6439eec15",
+      "id": "Robot_Charging_Station",
+      "companion": "Props/Tech/Robot Charging Station/Robot_Charging_Station.json",
+      "catalogId": "A18",
+      "status": "to-fix",
+      "companionHash": "da4e0a1eae3e41ac9049f2d50593ed9ec3d4c89da7b6e8898f257727b97f9843",
+      "size": [
+        1.0268290042877197,
+        1.8939179182052612,
+        1.2212989926338196
+      ],
+      "pivot": [
+        -0.0010805130004882812,
+        -0.9464449286460876,
+        0.00048658251762390137
+      ],
+      "submeshes": [
+        {
+          "key": "Robot_Charging_Station",
+          "triangles": 51470,
+          "source": "model"
+        }
+      ],
+      "triangles": 51470
+    },
+    {
+      "name": "Props/Tech/Fuel Cell/Fuel_Cell.glb",
+      "sha256": "af9e5bcc66ccf5bc24e3e9180170820acf08bf16482546024cc5a197b86240f9",
+      "id": "Fuel_Cell",
+      "companion": "Props/Tech/Fuel Cell/Fuel_Cell.json",
+      "companionHash": "593dc56f6d322e961d484639b34c18a613e769862ce89dfffdf5cb88b853122b",
+      "size": [
+        0.21793408691883087,
+        0.6000000238418579,
+        0.22415636479854584
+      ],
+      "pivot": [
+        0,
+        0,
+        0
+      ],
+      "submeshes": [
+        {
+          "key": "Fuel_Cell",
+          "triangles": 5889,
+          "source": "Material_0"
+        }
+      ],
+      "triangles": 5889
+    },
+    {
+      "name": "Props/Tech/Lecteur-de-retrait-orientable/Lecteur-de-retrait-orientable.glb",
+      "sha256": "aec7ddee76d50e374ba9232b61b3992360ff15724e58dd52625d7b5b84b0de4e",
+      "id": "Lecteur-de-retrait-orientable",
+      "companion": "Props/Tech/Lecteur-de-retrait-orientable/Lecteur-de-retrait-orientable.json",
+      "catalogId": "FAB-35aff1ee63598d088ad741a0",
+      "status": "to-validate",
+      "companionHash": "fb423e190d7d2e120d9dfa219104106fb5d5f5158908635e33aefdef7e9fe791",
+      "size": [
+        0.23000000417232513,
+        0.3199999928474426,
+        0.20000000298023224
+      ],
+      "pivot": [
+        0,
+        0,
+        0
+      ],
+      "submeshes": [
+        {
+          "key": "Lecteur-de-retrait-orientable",
+          "triangles": 4240,
+          "source": "M_Prop"
+        },
+        {
+          "key": "Lecteur-de-retrait-orientable_1",
+          "triangles": 1388,
+          "source": "M_Prop"
+        }
+      ],
+      "triangles": 5628
+    },
+    {
+      "name": "Props/Urban/Induction Pad/Induction_Pad.glb",
+      "sha256": "43c912a358dd36d6c46b3a97dd674de9069f07f8879218b8beca3840b9ff4ef1",
+      "id": "Induction_Pad",
+      "companion": "Props/Urban/Induction Pad/Induction_Pad.json",
+      "catalogId": "V07",
+      "status": "kept",
+      "companionHash": "0f7c14be2e4e8fb1f2f56e0eb0e8dd9c72c6bb2bffb027096655e18c4b2d30f1",
+      "size": [
+        1.8983950018882751,
+        1.4680799841880798,
+        1.892814040184021
+      ],
+      "pivot": [
+        0.00006350874900817871,
+        -0.7364330291748047,
+        0.000749051570892334
+      ],
+      "submeshes": [
+        {
+          "key": "Induction_Pad",
+          "triangles": 49140,
+          "source": "model"
+        }
+      ],
+      "triangles": 49140
+    },
+    {
+      "name": "Props/Tools/Tool Chest Cart/Tool_Chest_Cart.glb",
+      "sha256": "fd4773ad606d3085a60a4ad57ad1bc9b9083f0e3a11ad0ef7f8c99d4090ccf59",
+      "id": "Tool_Chest_Cart",
+      "companion": "Props/Tools/Tool Chest Cart/Tool_Chest_Cart.json",
+      "catalogId": "AT3",
+      "status": "to-fix",
+      "companionHash": "6666777cbae801272c3c07e3d3845b9ad58b33ec068a695544bf9f59a10a0b80",
+      "size": [
+        1.0842880010604858,
+        1.900501012802124,
+        0.8270750641822815
+      ],
+      "pivot": [
+        -0.0012840032577514648,
+        -0.948635995388031,
+        -0.0009025335311889648
+      ],
+      "submeshes": [
+        {
+          "key": "Tool_Chest_Cart",
+          "triangles": 54248,
+          "source": "model"
+        }
+      ],
+      "triangles": 54248
+    },
+    {
+      "name": "Props/Tools/Adjustable Wrench/Adjustable_Wrench.glb",
+      "sha256": "d7d7ac06f8dca005f6940ea78774aed50b66b7e570c59732e0d1336ecd371782",
+      "id": "Adjustable_Wrench",
+      "companion": "Props/Tools/Adjustable Wrench/Adjustable_Wrench.json",
+      "catalogId": "Q25",
+      "status": "kept",
+      "companionHash": "6d8b2bb1606cec33d7ec4e7bbc5270b53fa1ed5c2f802323a4f0fd5c302ca26d",
+      "size": [
+        0.5911509990692139,
+        1.8980709910392761,
+        0.20109499990940094
+      ],
+      "pivot": [
+        0.00019749999046325684,
+        -0.9492390155792236,
+        -0.0000475272536277771
+      ],
+      "submeshes": [
+        {
+          "key": "Adjustable_Wrench",
+          "triangles": 39774,
+          "source": "model"
+        }
+      ],
+      "triangles": 39774
+    },
+    {
+      "name": "Props/Architecture/siding.png",
+      "sha256": "e842247412d68ee488e51ba280d009952036a97880f8416a541fdc6769f486bb"
+    },
+    {
+      "name": "Props/Architecture/subway.png",
+      "sha256": "619084b57e9f801dff9e7b70873dff10d3047cb6531a73480271214fa13e85e5"
+    },
+    {
+      "name": "Effects/dust.png",
+      "sha256": "6a05de2bca494d9c2e7dec69730dd79654d8ba639782d6562854470d4b230932"
+    },
+    {
+      "name": "Sounds/Kenney/Pack/kenney_sci-fi-sounds/Audio/doorClose_001.ogg",
+      "sha256": "2153e83ff9880c78f9539aa5dcce80fc9e3b39c6fa0f8dec9325ec6d7ea2c9d5"
+    },
+    {
+      "name": "Sounds/Kenney/Pack/kenney_sci-fi-sounds/Audio/forceField_003.ogg",
+      "sha256": "15e3fe971ffd3415e5ab641d3a4d043fb31f6712b0956315b524ba29c3889cda"
+    },
+    {
+      "name": "Sounds/Kenney/Pack/kenney_sci-fi-sounds/Audio/engineCircular_002.ogg",
+      "sha256": "5f364bd42269e111df1d421fa2b45f0b2f0cc99a873ceae2d55b34898ad0d779"
+    }
+  ],
+  "species": {
+    "source": "Assets/Models/Glue/CandidatA/Glue_CandidatA.glb",
+    "record": "Assets/Models/Glue/CandidatA/renders/mesures.json",
+    "sourceHash": "9e196f359d673a1c1db7207f60ea93e4b42b30584efa0727cbe21d4906d87b24",
+    "recordHash": "5ec5c87e42f399484625fb2c5401121cd80d4032e0eafd5eb31031475e475d04",
+    "outputHash": "f267c62e0e1ea7d3eb4b09b2f9690fa49a2d7b409087c152be64e9a1edd002e3"
+  }
+}

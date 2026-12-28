@@ -1,0 +1,42 @@
+{
+  "shapes": {
+    "repos": {
+      "z_min": 0.0,
+      "z_max": 0.05999999865889549,
+      "height": 0.05999999865889549,
+      "width_x": 0.04599999822676182,
+      "depth_y": 0.047130120918154716,
+      "triangles": 2328
+    },
+    "gonfle": {
+      "z_min": 0.0,
+      "z_max": 0.08399999886751175,
+      "height": 0.08399999886751175,
+      "width_x": 0.0752759613096714,
+      "depth_y": 0.07586142048239708,
+      "triangles": 2328
+    },
+    "ecrase": {
+      "z_min": 0.0,
+      "z_max": 0.041999999433755875,
+      "height": 0.041999999433755875,
+      "width_x": 0.05498051270842552,
+      "depth_y": 0.056331269443035126,
+      "triangles": 2328
+    }
+  },
+  "triangles_total": 2328,
+  "vertices_total": 1186,
+  "materials": [
+    "M_Glue_Crystal_AquaMint",
+    "M_Glue_Eyes_Dark"
+  ],
+  "material_slots": 2,
+  "shape_keys": [
+    "Basis",
+    "repos",
+    "gonfle",
+    "ecrase"
+  ],
+  "device": "GPU"
+}

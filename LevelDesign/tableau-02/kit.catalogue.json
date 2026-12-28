@@ -1,0 +1,569 @@
+{
+  "schema": "grok.kit.catalogue/1",
+  "project": "Station Invaders",
+  "tableau": "tableau-02",
+  "units": "m",
+  "axes": "z-up",
+  "note": "Catalogue modulaire du Tableau 2 (coin vie / station à café) : 15 prefabs réutilisés du Tableau 1 et 7 nouveaux prefabs propres au coin vie.",
+  "pieces": [
+    {
+      "prefab": "SM_SI_Struct_Floor_Panel_1m_01",
+      "layer": "structural",
+      "grid": 1,
+      "pivot": "floor-center",
+      "footprint": {
+        "min": [
+          -0.5,
+          -0.5,
+          -0.08
+        ],
+        "max": [
+          0.5,
+          0.5,
+          0
+        ]
+      },
+      "dims": "dalle de sol 1 × 1 m, épaisseur 8 cm",
+      "sockets": [
+        "SK_edge_N",
+        "SK_edge_S",
+        "SK_edge_E",
+        "SK_edge_W",
+        "SK_rail_01",
+        "SK_dress_top"
+      ],
+      "tris_budget": 120,
+      "reference": "plancher de station ; grille de la nef (travée 4 m)",
+      "pivot_note": "floor-center"
+    },
+    {
+      "prefab": "SM_SI_Struct_Grate_Panel_1m_01",
+      "layer": "structural",
+      "grid": 1,
+      "pivot": "floor-center",
+      "footprint": {
+        "min": [
+          -0.5,
+          -0.5,
+          -0.08
+        ],
+        "max": [
+          0.5,
+          0.5,
+          0
+        ]
+      },
+      "dims": "plancher-grille 1 × 1 m, épaisseur 8 cm, ajouré (mailles à coter sur plans techniques ; proposition 12 cm)",
+      "sockets": [
+        "SK_edge_N",
+        "SK_edge_S",
+        "SK_edge_E",
+        "SK_edge_W",
+        "SK_dress_top"
+      ],
+      "tris_budget": 900,
+      "reference": "Skylab Orbital Workshop : planchers-grilles en aluminium ajouré",
+      "pivot_note": "floor-center"
+    },
+    {
+      "prefab": "SM_SI_Struct_Bulkhead_Panel_1m_01",
+      "layer": "structural",
+      "grid": 1,
+      "pivot": "floor-center",
+      "footprint": {
+        "min": [
+          -0.06,
+          -0.5,
+          0
+        ],
+        "max": [
+          0.06,
+          0.5,
+          1
+        ]
+      },
+      "dims": "panneau de cloison 1 × 1 m, épaisseur 12 cm, normale locale +X",
+      "sockets": [
+        "SK_edge_N",
+        "SK_edge_S",
+        "SK_edge_top",
+        "SK_edge_bottom",
+        "SK_handle_mount_01",
+        "SK_handle_mount_02",
+        "SK_panel_mount_01"
+      ],
+      "tris_budget": 150,
+      "reference": "cloison d'extrémité de la nef (x = −12)",
+      "pivot_note": "floor-center"
+    },
+    {
+      "prefab": "SM_SI_Archi_Handrail_IVA_50cm_01",
+      "layer": "architectural",
+      "grid": 0.25,
+      "pivot": "mount-center",
+      "footprint": {
+        "min": [
+          -0.25,
+          -0.015,
+          0
+        ],
+        "max": [
+          0.25,
+          0.015,
+          0.053
+        ]
+      },
+      "dims": "poignée IVA de 50 cm le long de X local : prise ≥ 14 cm, dégagement 3,8 cm sous la barre (dessous de la barre à z = 3,8 cm), section oblongue 3 × 1,5 cm, pieds aux deux bouts ; normale de montage locale +Z",
+      "sockets": [
+        "SK_handle_mount_base"
+      ],
+      "tris_budget": 600,
+      "reference": "poignées IVA : prise ≥ 14,0 cm, dégagement ≥ 3,8 cm (ISS Crew Integration Standard, cité dans la méthode §1.1)",
+      "pivot_note": "mount-center"
+    },
+    {
+      "prefab": "SM_SI_Archi_Handrail_IVA_25cm_01",
+      "layer": "architectural",
+      "grid": 0.25,
+      "pivot": "mount-center",
+      "footprint": {
+        "min": [
+          -0.125,
+          -0.015,
+          0
+        ],
+        "max": [
+          0.125,
+          0.015,
+          0.053
+        ]
+      },
+      "dims": "poignée IVA de 25 cm le long de X local, mêmes section et dégagement de 3,8 cm ; normale de montage locale +Z",
+      "sockets": [
+        "SK_handle_mount_base"
+      ],
+      "tris_budget": 500,
+      "reference": "poignées IVA (même source)",
+      "pivot_note": "mount-center"
+    },
+    {
+      "prefab": "SM_SI_Archi_Wall_Panel_Quilted_01",
+      "layer": "architectural",
+      "grid": 0.25,
+      "pivot": "mount-center",
+      "footprint": {
+        "min": [
+          -0.5,
+          -0.5,
+          0
+        ],
+        "max": [
+          0.5,
+          0.5,
+          0.04
+        ]
+      },
+      "dims": "panneau mural matelassé 1 × 1 m, épaisseur 4 cm",
+      "sockets": [
+        "SK_panel_mount_base"
+      ],
+      "tris_budget": 400,
+      "reference": "intérieur chaleureux à parois matelassées (station privée récente) : « familier, mais inconfortable »",
+      "pivot_note": "mount-center : origine sur la surface de montage, la pièce sort vers +Z local"
+    },
+    {
+      "prefab": "SM_SI_Archi_Wall_Panel_Wood_01",
+      "layer": "architectural",
+      "grid": 0.25,
+      "pivot": "mount-center",
+      "footprint": {
+        "min": [
+          -0.5,
+          -0.5,
+          0
+        ],
+        "max": [
+          0.5,
+          0.5,
+          0.03
+        ]
+      },
+      "dims": "panneau mural plaqué bois 1 × 1 m, épaisseur 3 cm",
+      "sockets": [
+        "SK_panel_mount_base"
+      ],
+      "tris_budget": 200,
+      "reference": "panneaux plaqués bois d'une station privée récente",
+      "pivot_note": "mount-center : origine sur la surface de montage, la pièce sort vers +Z local"
+    },
+    {
+      "prefab": "SM_SI_Archi_Rack_Bromo_01",
+      "layer": "architectural",
+      "grid": 0.25,
+      "pivot": "floor-center",
+      "footprint": {
+        "min": [
+          -0.525,
+          -0.43,
+          0
+        ],
+        "max": [
+          0.525,
+          0.43,
+          2
+        ]
+      },
+      "dims": "rack Bromo 1,05 × 0,86 × 2,00 m, passages de câbles latéraux, pivots bas",
+      "sockets": [
+        "SK_rack_floor_base",
+        "SK_dress_top",
+        "SK_dress_side_L",
+        "SK_dress_side_R"
+      ],
+      "tris_budget": 2200,
+      "reference": "rack standard de charge utile ≈ 2 m × 1,05 m × 85,9 cm",
+      "pivot_note": "floor-center"
+    },
+    {
+      "prefab": "SM_SI_Archi_Cable_Tray_1m_01",
+      "layer": "architectural",
+      "grid": 0.25,
+      "pivot": "mount-center",
+      "footprint": {
+        "min": [
+          -0.5,
+          -0.06,
+          0
+        ],
+        "max": [
+          0.5,
+          0.06,
+          0.03
+        ]
+      },
+      "dims": "chemin de câbles 1 m × 12 cm, fixé en applique",
+      "sockets": [
+        "SK_panel_mount_base",
+        "SK_dress_run"
+      ],
+      "tris_budget": 300,
+      "reference": "chemins de câbles et passages latéraux des racks",
+      "pivot_note": "mount-center : origine sur la surface de montage, la pièce sort vers +Z local"
+    },
+    {
+      "prefab": "SM_SI_Dress_BioPlant_Jar_01",
+      "layer": "dressing",
+      "grid": 0.01,
+      "pivot": "bottom-center",
+      "footprint": {
+        "min": [
+          -0.125,
+          -0.12,
+          0
+        ],
+        "max": [
+          0.125,
+          0.12,
+          0.32
+        ]
+      },
+      "dims": "plante en bocal 0,25 × 0,24 × 0,32 m, anneau lumineux chaud-menthe ; refuge biologique ~1 m",
+      "sockets": [
+        "SK_dress_base"
+      ],
+      "tris_budget": 1136,
+      "reference": "Prop_BioPlant du StationKit (mesuré)",
+      "pivot_note": "bottom-center"
+    },
+    {
+      "prefab": "SM_SI_Dress_HaldenCrate_01",
+      "layer": "dressing",
+      "grid": 0.01,
+      "pivot": "bottom-center",
+      "footprint": {
+        "min": [
+          -0.62,
+          -0.24,
+          0
+        ],
+        "max": [
+          0.62,
+          0.24,
+          0.68
+        ]
+      },
+      "dims": "ensemble de trois caisses Halden Instruments 1,24 × 0,48 × 0,68 m",
+      "sockets": [
+        "SK_dress_base"
+      ],
+      "tris_budget": 2034,
+      "reference": "Prop_HaldenCrate du StationKit (mesuré)",
+      "pivot_note": "bottom-center"
+    },
+    {
+      "prefab": "SM_SI_Dress_Pip_Niche_01",
+      "layer": "dressing",
+      "grid": 0.01,
+      "pivot": "mount-center",
+      "footprint": {
+        "min": [
+          -0.24,
+          -0.24,
+          0
+        ],
+        "max": [
+          0.24,
+          0.24,
+          0.12
+        ]
+      },
+      "dims": "niche murale de Pip, Guardian CP-04 (orbe de 30 cm), solidaire de la cloison",
+      "sockets": [
+        "SK_panel_mount_base"
+      ],
+      "tris_budget": 900,
+      "reference": "niche de Pip existante (Blender/REPORT.md : coque de 30 cm)",
+      "pivot_note": "mount-center : origine sur la surface de montage, la pièce sort vers +Z local"
+    },
+    {
+      "prefab": "SM_SI_Dress_Indicator_Lamp_01",
+      "layer": "dressing",
+      "grid": 0.01,
+      "pivot": "mount-center",
+      "footprint": {
+        "min": [
+          -0.03,
+          -0.03,
+          0
+        ],
+        "max": [
+          0.03,
+          0.03,
+          0.02
+        ]
+      },
+      "dims": "voyant d'état 6 × 6 cm",
+      "sockets": [
+        "SK_dress_base"
+      ],
+      "tris_budget": 80,
+      "reference": "voyants du sas de collecte",
+      "pivot_note": "mount-center : origine sur la surface de montage, la pièce sort vers +Z local"
+    },
+    {
+      "prefab": "SM_SI_Dress_Strap_01",
+      "layer": "dressing",
+      "grid": 0.01,
+      "pivot": "mount-center",
+      "footprint": {
+        "min": [
+          -0.15,
+          -0.025,
+          0
+        ],
+        "max": [
+          0.15,
+          0.025,
+          0.01
+        ]
+      },
+      "dims": "sangle de rangement 30 cm",
+      "sockets": [
+        "SK_dress_base"
+      ],
+      "tris_budget": 120,
+      "reference": "couche 3 : rangements improvisés",
+      "pivot_note": "mount-center : origine sur la surface de montage, la pièce sort vers +Z local"
+    },
+    {
+      "prefab": "SM_SI_Dress_Cable_Loop_01",
+      "layer": "dressing",
+      "grid": 0.01,
+      "pivot": "mount-center",
+      "footprint": {
+        "min": [
+          -0.12,
+          -0.04,
+          0
+        ],
+        "max": [
+          0.12,
+          0.04,
+          0.06
+        ]
+      },
+      "dims": "boucle de câble 24 cm, écart au mur ≥ 2 cm",
+      "sockets": [
+        "SK_dress_base"
+      ],
+      "tris_budget": 200,
+      "reference": "câbles ≥ 1 cm (prompt Blender §7)",
+      "pivot_note": "mount-center : origine sur la surface de montage, la pièce sort vers +Z local"
+    },
+    {
+      "prefab": "SM_SI_Archi_Galley_Counter_01",
+      "layer": "architectural",
+      "grid": "sub",
+      "role": "Comptoir du coin vie / station à café (plateau à 0,90 m, inspiré du galley ISS Node 1 Unity)",
+      "footprint": {
+        "min": [
+          -0.75,
+          -0.35,
+          0
+        ],
+        "max": [
+          0.75,
+          0.35,
+          0.9
+        ]
+      },
+      "sockets": [
+        "SK_counter_floor_base",
+        "SK_dress_top",
+        "SK_handle_mount_front"
+      ],
+      "tris_budget": 1400,
+      "source": "ISS Node 1 Unity Galley / plan de travail orbital standard (0,90 m)"
+    },
+    {
+      "prefab": "SM_SI_Archi_Crew_Table_01",
+      "layer": "architectural",
+      "grid": "sub",
+      "role": "Table de carré de station pour pause café et cartes (plateau à 0,75 m, pied central)",
+      "footprint": {
+        "min": [
+          -0.65,
+          -0.35,
+          0
+        ],
+        "max": [
+          0.65,
+          0.35,
+          0.75
+        ]
+      },
+      "sockets": [
+        "SK_table_floor_base",
+        "SK_dress_top"
+      ],
+      "tris_budget": 1100,
+      "source": "Table de carré ISS Zvezda / Node 1 Unity (1,30 x 0,70 x 0,75 m)"
+    },
+    {
+      "prefab": "SM_SI_Archi_MiniGreenhouse_01",
+      "layer": "architectural",
+      "grid": "sub",
+      "role": "Mini-serre lumineuse sur piètement : grand îlot-refuge biologique permanent (rayon 2,5 m, bord haut H23 à 1,40 m)",
+      "footprint": {
+        "min": [
+          -0.45,
+          -0.3,
+          0
+        ],
+        "max": [
+          0.45,
+          0.3,
+          1.4
+        ]
+      },
+      "sockets": [
+        "SK_greenhouse_floor_base",
+        "SK_dress_top"
+      ],
+      "tris_budget": 2400,
+      "source": "NASA ISS Advanced Plant Habitat (APH, demi-rack EXPRESS + tiroir ISIS)"
+    },
+    {
+      "prefab": "SM_SI_Dress_Coffee_Dispenser_01",
+      "layer": "dressing",
+      "grid": "micro",
+      "role": "Distributeur de café capillaire posé sur le comptoir (bec d'absorption H22 à z = 1,10 m)",
+      "footprint": {
+        "min": [
+          -0.22,
+          -0.18,
+          0
+        ],
+        "max": [
+          0.22,
+          0.18,
+          0.32
+        ]
+      },
+      "sockets": [
+        "SK_dress_base"
+      ],
+      "tris_budget": 1300,
+      "source": "Distributeur de boisson chaude en microgravité (ISS Potable Water Dispenser / unité café)"
+    },
+    {
+      "prefab": "SM_SI_Dress_Coffee_Cup_RF2_01",
+      "layer": "dressing",
+      "grid": "micro",
+      "role": "Gobelet inox capillaire à couvercle (~12 cm) : surface réfléchissante RF2 pour le gag du reflet",
+      "footprint": {
+        "min": [
+          -0.04,
+          -0.04,
+          0
+        ],
+        "max": [
+          0.04,
+          0.04,
+          0.12
+        ]
+      },
+      "sockets": [
+        "SK_dress_base"
+      ],
+      "tris_budget": 450,
+      "source": "NASA Capillary Beverage Cup (~12 cm) et level design v3 §4, §9.3"
+    },
+    {
+      "prefab": "SM_SI_Dress_Coffee_Puddle_01",
+      "layer": "dressing",
+      "grid": "micro",
+      "role": "Flaque de café : trace du boost ou leurre qui attire le robot nettoyeur magnétique",
+      "footprint": {
+        "min": [
+          -0.11,
+          -0.11,
+          0
+        ],
+        "max": [
+          0.11,
+          0.11,
+          0.01
+        ]
+      },
+      "sockets": [
+        "SK_dress_base"
+      ],
+      "tris_budget": 160,
+      "source": "Station Invaders level design v3 §9.5 et §10"
+    },
+    {
+      "prefab": "SM_SI_Dress_Crew_Bench_01",
+      "layer": "dressing",
+      "grid": "micro",
+      "role": "Banquette d'appui et maintien du coin vie, de part et d'autre de la table de carré",
+      "footprint": {
+        "min": [
+          -0.55,
+          -0.18,
+          0
+        ],
+        "max": [
+          0.55,
+          0.18,
+          0.45
+        ]
+      },
+      "sockets": [
+        "SK_dress_base"
+      ],
+      "tris_budget": 520,
+      "source": "Assises et barres d'appui de carré orbital (hauteur 0,45 m)"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "albedo": "Uniform_Albedo.png",
+  "color": [
+    0.004000000189989805,
+    0.004000000189989805,
+    0.006000000052154064,
+    1
+  ],
+  "normal": false,
+  "normalScale": 1,
+  "occlusion": 1,
+  "doubleSided": true,
+  "cut": false,
+  "cutoff": 0.5
+}

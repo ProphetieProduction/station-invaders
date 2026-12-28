@@ -1,8 +1,8 @@
 # Crew routines and casual greeting of the glue
 
-*Station Invaders*
+*Station Invaders · PICO Space Program · task T-000822*
 
-Design source: `Docs/station-invaders-level-design.md` (v3, prevails), `Docs/BRIEF.md`, `Docs/station-invaders-astra-blender-prompt.md` (naming, palette). Built on the Unity 6 + PICO SDK base.
+Design source: `Docs/station-invaders-level-design.md` (v3, prevails), `Docs/BRIEF.md`, `Docs/station-invaders-astra-blender-prompt.md` (naming, palette). Built on the Unity 6 + PICO SDK base of T-000806.
 
 ## What this is
 

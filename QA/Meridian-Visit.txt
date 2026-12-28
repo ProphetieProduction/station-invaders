@@ -1,0 +1,18 @@
+PICO OS 6 emulator, 26 December 2026. Synthetic right controller, fixed 30 Hz steps.
+SHA-256 0A8B5D04317992F96805F2A532865E4C0BDFAB6883F7D35AF7803F7CF3EFA0F1
+Route-261226-065338 on the Android QA app, separate from the playable preview.
+
+[Orbit QA] 5631 t=218.12 (0.178, 0.000, 43.232) fwd=(0.00, 0.00, 1.00) cold=0.0 draw=0.00 True/True/True/True/True/False/0/False/0/Rest/False
+[Orbit QA] 6042 t=231.82 (0.178, 0.000, 39.979) fwd=(0.00, 0.00, 1.00) cold=0.0 draw=0.00 True/True/True/True/True/False/0/False/0/Rest/False
+[Orbit QA] 6794 t=256.89 (0.178, 0.000, 33.473) fwd=(-0.17, 0.00, -0.98) cold=0.0 draw=0.00 True/True/True/True/True/False/0/False/0/Rest/False
+[Orbit QA] 7020 t=264.42 (0.178, 0.000, 33.473) fwd=(-0.17, 0.00, -0.98) cold=0.0 draw=0.00 True/True/True/True/True/False/0/False/0/Rest/False
+[Orbit QA] GUEST Meeting n=7372 t=276.15 player=(0.178, 0.000, 33.473) stop=7 noor=(0.000, 0.000, 31.479) playerTo7=2.001 noorTo7=0.001 edge=-0.762 inside=True clear=True cold=0.0 hatch=10.00 shared=0.000 peek=0.00 visible=False eye=(0.459, 0.760, 47.008) guestDistance=1.889 near=0.00 hide=0.00 played=False
+[Orbit QA] GUEST Together n=7683 t=286.52 player=(0.111, 0.000, 33.093) stop=8 noor=(-0.136, 0.000, 31.167) playerTo7=1.617 noorTo7=0.341 edge=-0.816 inside=True clear=True cold=0.0 hatch=10.00 shared=0.151 peek=0.05 visible=True eye=(0.534, 0.701, 66.947) guestDistance=2.518 near=0.00 hide=0.00 played=False
+[Orbit QA] GUEST Peak n=7704 t=287.22 player=(0.006, 0.000, 32.496) stop=8 noor=(-0.396, 0.000, 30.570) playerTo7=1.016 noorTo7=0.992 edge=-0.794 inside=True clear=True cold=0.0 hatch=10.00 shared=0.731 peek=1.00 visible=True eye=(0.578, 0.723, 65.833) guestDistance=2.563 near=0.00 hide=0.00 played=False
+[Orbit QA] GUEST OtherEye n=7714 t=287.55 player=(-0.048, 0.000, 32.190) stop=8 noor=(-0.520, 0.000, 30.286) playerTo7=0.712 noorTo7=1.302 edge=-0.798 inside=True clear=True cold=0.0 hatch=10.00 shared=1.032 peek=1.00 visible=True eye=(0.594, 0.719, 65.720) guestDistance=2.566 near=0.00 hide=0.00 played=False
+[Orbit QA] GUEST Near n=7769 t=289.38 player=(-0.172, 0.000, 31.485) stop=8 noor=(-0.740, 0.000, 29.780) playerTo7=0.173 noorTo7=1.854 edge=-0.943 inside=True clear=True cold=0.0 hatch=10.00 shared=1.570 peek=1.00 visible=True eye=(0.544, 0.521, 16.317) guestDistance=0.548 near=0.96 hide=0.00 played=False
+[Orbit QA] GUEST Hide n=7862 t=292.48 player=(-0.172, 0.000, 31.485) stop=8 noor=(-0.740, 0.000, 29.780) playerTo7=0.173 noorTo7=1.854 edge=-0.943 inside=True clear=True cold=0.0 hatch=10.00 shared=1.570 peek=1.00 visible=True eye=(0.540, 0.506, 16.119) guestDistance=0.540 near=1.00 hide=0.96 played=False
+[Orbit QA] GUEST Reply n=7909 t=294.05 player=(-0.172, 0.000, 31.485) stop=8 noor=(-0.740, 0.000, 29.780) playerTo7=0.173 noorTo7=1.854 edge=-0.943 inside=True clear=True cold=0.0 hatch=10.00 shared=1.570 peek=1.00 visible=True eye=(0.540, 0.496, 16.119) guestDistance=0.540 near=1.00 hide=1.00 played=True
+[Orbit QA] GUEST Hop n=7920 t=294.42 player=(-0.172, 0.000, 31.485) stop=8 noor=(-0.740, 0.000, 29.780) playerTo7=0.173 noorTo7=1.854 edge=-0.943 inside=True clear=True cold=0.0 hatch=10.00 shared=1.570 peek=1.00 visible=True eye=(0.540, 0.612, 16.119) guestDistance=0.562 near=1.00 hide=0.00 played=True
+[Orbit QA] GUEST End n=7997 t=296.98 player=(-0.172, 0.000, 31.485) stop=8 noor=(-0.740, 0.000, 29.780) playerTo7=0.173 noorTo7=1.854 edge=-0.943 inside=True clear=True cold=0.0 hatch=10.00 shared=1.570 peek=1.00 visible=True eye=(0.540, 0.515, 16.119) guestDistance=0.540 near=1.00 hide=0.00 played=True
+[Orbit QA] PASS Hitchhiker met=True together=True peak=True late=True minEdge7=-0.948m near=True hidden=True played=True n=8027 t=297.98 max=0.1118m

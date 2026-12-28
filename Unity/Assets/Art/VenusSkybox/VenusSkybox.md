@@ -1,8 +1,8 @@
-# VenusSkybox — ciel de Vénus 2049 et éclairage chaud
+# VenusSkybox — ciel de Vénus 2049 et éclairage chaud (T-000824)
 
 Skybox des nuages de Vénus vus depuis la station, et éclairage URP chaud pensé pour 72–90 FPS sur PICO OS 6.
 Référence qui fait foi : \`Docs/refs/ref-07-venus-baie-2049.png\` (nuages dorés, ambrés et cuivrés, lumière chaude qui entre par la baie).
-La scène de test utilise une nef **provisoire** en boîtes : elle ne dépend pas du mesh final de la nef et ne touche pas \`Blender/\`.
+La scène de test utilise une nef **provisoire** en boîtes : elle ne dépend pas du mesh final de T-000804 et ne touche pas \`Blender/\`.
 
 ## Contenu
 
@@ -13,7 +13,7 @@ La scène de test utilise une nef **provisoire** en boîtes : elle ne dépend pa
 | \`VenusSkybox.shader\` | Shader \`StationInvaders/VenusSkybox\` : une seule texture, teinte, exposition, rotation, dérive et respiration de luminosité. Un seul échantillon par pixel. |
 | \`M_Venus_Clouds.mat\` | Matériau de skybox (exposition 1, teinte légèrement chaude). |
 | \`VenusSkyEnvironment.cs\` | Composant \`StationInvaders.VenusSkybox.VenusSkyEnvironment\` : assigne la skybox, dérive lente des nuages (0,1°/s), respiration ±4 % sur 90 s, orages lumineux lointains doux, lumière de baie qui suit la respiration, trois quarts (Travail, Pause, Veille) qui ne changent que l'ambiance intérieure. Pas de faux lever ni coucher de soleil. |
-| \`VenusSkybox_URP_MobileVR.asset\` + \`_Renderer.asset\` | Profil URP mobile VR, copie du profil mobile du socle Unity avec les réglages ci-dessous. Le profil mobile du projet n'est pas modifié. |
+| \`VenusSkybox_URP_MobileVR.asset\` + \`_Renderer.asset\` | Profil URP mobile VR, copie du profil mobile du socle T-000806 avec les réglages ci-dessous. Le profil mobile du projet n'est pas modifié. |
 | \`VenusSkybox_LightingSettings.lighting\` | Réglages d'éclairage (GI) de la scène. |
 | \`VenusLighting_Quart1_Travail.asset\`, \`VenusLighting_Quart2_Pause.asset\`, \`VenusLighting_Quart3_Veille.asset\` | Profils de volume : étalonnage chaud, bloom léger. |
 | \`VenusSkyboxTest.unity\` | Scène de test : nef provisoire 24 × 14 × 12 m, baie de 18 × 7 m sur +Y avec vitre, passerelle, quelques props, lumière directionnelle chaude venant de la baie, volume global, caméras de capture. |
@@ -25,7 +25,7 @@ La scène de test utilise une nef **provisoire** en boîtes : elle ne dépend pa
 
 1. Ouvrir la scène et ajouter un objet vide avec \`VenusSkyEnvironment\`.
 2. \`skyboxMaterial\` = \`M_Venus_Clouds\`, \`bayLight\` = la lumière directionnelle de la baie.
-3. Pour le rendu mobile VR, assigner \`VenusSkybox_URP_MobileVR\` dans Project Settings > Graphics (ou dans le niveau de qualité Android) quand la nef est intégrée. Ce dossier ne change pas les réglages globaux du projet.
+3. Pour le rendu mobile VR, assigner \`VenusSkybox_URP_MobileVR\` dans Project Settings > Graphics (ou dans le niveau de qualité Android) quand la nef de T-000804 est intégrée. Ce dossier ne change pas les réglages globaux du projet.
 4. Convention : +Y pointe vers la baie ; la lumière de baie va de +Y vers −Y, légèrement vers le bas.
 
 ## Réglages URP mobile VR (PICO OS 6, cible 72–90 FPS)

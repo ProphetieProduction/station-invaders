@@ -1,6 +1,6 @@
 # Station Invaders — Project brief
 
-*Station Invaders · Prophétie Production · brief v1, 21 December 2026*
+*PICO Space Program · Prophétie Production · brief v1, 21 December 2026 · task T-000805*
 *Follows section 19 of `Sources/Master_Templates/Game/Template Game.md` (portable edition 2.1). Design source: [`station-invaders-level-design.md`](station-invaders-level-design.md) (v3 final, 21 December 2026), which prevails on any minor divergence.*
 
 A blank marked **to be defined** stays open for Steve's review; nothing here is invented to fill it. Production decisions made by Steve are marked as such.
@@ -9,7 +9,7 @@ A blank marked **to be defined** stays open for Steve's review; nothing here is 
 
 ## 1. Section 19 form
 
-- **Game name, version, owner and milestone:** Station Invaders, pre-production (no build yet). Owner: Steve Martineau / Prophétie Production, who keeps 100 % of the intellectual property. Milestone: deliverable slice due **1 February 2027, 15:00 Eastern**.
+- **Game name, version, owner and milestone:** Station Invaders, pre-production (no build yet). Owner: Steve Martineau / Prophétie Production, who keeps 100 % of the intellectual property. Project lead: Arthur (PICO). Milestone: deliverable slice due **1 February 2027, 15:00 Eastern**.
 - **What does the player want to do again after five minutes?** Move a 6 cm translucent glue through a huge station nave, stay near life inside the mobile biological bubbles of the crew, read the humans' gestures and gibberish, and use small diversions to bring a human, and the bubble around them, where the glue needs them.
 - **First minute, core action, feedback, reward, retry and stopping point:**
   - First minute: the intro in the sample-collection airlock (chapter 1). A small family of glues drifts in the golden clouds of Venus; a collection arm or probe draws in the glue's young; the adult glue clings to the container and enters the nave with it; the humans carry the container to the Halden Instruments lab and lock the young in **R-12**, high up. The glue is left alone, tiny, and hears or feels the young one's resonance. No text.
@@ -60,9 +60,9 @@ A blank marked **to be defined** stays open for Steve's review; nothing here is 
   - Cleaner robot: magnetic robot moving on floors, walls, catwalks and vault surfaces, attraction to puddles.
   - Objective: R-12 container, the young, lab access held by Soo-jin.
   - Inhabitants: Mara (maintenance chief), Idris (technician), Soo-jin (analyst), Pip (station Comp, a Guardian CP-04 orb), the magnetic cleaner robot.
-  - Existing production: 3D sources and exports in the 3D source folder (in progress). Availability of each resource: to be checked during production.
-- **Reuse IDs or fabrication inputs per missing resource, parts and pivots for hard surfaces, motion tests, contact sheets and art review against the selected lore:** to be defined. Hard-surface station props may follow a fabrication sequence (parts and pivots, then 3D source, export, contact and motion checks, visual review), to be confirmed.
-- **Optional production outputs, automation and review process:** art review, then approval by Steve. Details: to be defined.
+  - Existing production: 3D sources and exports in the 3D source folder (task T-000804, in progress). Availability of each resource: to be checked during production.
+- **Reuse IDs or fabrication inputs per missing resource, parts and pivots for hard surfaces, motion tests, contact sheets and art review against the selected lore:** to be defined. Hard-surface station props may use the Workshop fabrication path (parts and pivots, then 3D source, export, contact and motion checks, visual review), to be confirmed by the project lead.
+- **Optional Workshop outputs, automation and review process:** production is coordinated through the Workshop queue; review by the PICO project lead (Arthur) and approval by Steve. Details: to be defined.
 - **Expected deliverable, launch instructions, test evidence and approval owner:**
   - Deliverable: the playable slice described above, packaged for the PICO OS 6 emulator, with its public source repository. Submission deadline 1 February 2027, 15:00 Eastern.
   - Launch and test instructions: to be written once a build exists (see `README.md`, "Testing").
@@ -73,7 +73,7 @@ A blank marked **to be defined** stays open for Steve's review; nothing here is 
 - **Target platforms (computer, console, handheld device):** standalone VR headset running PICO OS 6; emulator used for development and testing.
 - **English baseline and supported language tags for interface, subtitles, voices and exports:** English baseline. The game has no dialogue and no text in play; supported language tags to be defined.
 - **Language selection, fallback order, script coverage, locale formatting and review owners:** to be defined.
-- **Approved naming, geographic and cultural references, if relevant:** in-universe names only: Terminus, Bromo, Halden Instruments, Talla, Guardian (Pip), and the crew names Mara, Idris, Soo-jin. Venus above the clouds is Steve's choice for v3 (see section 2).
+- **Approved naming, geographic and cultural references, if relevant:** in-universe names only: Meridian (Venus orbital station; Terminus is the Martian colony), Bromo, Halden Instruments, Talla, Guardian (Pip), and the crew names Mara, Idris, Soo-jin. Venus above the clouds is Steve's choice for v3 (see section 2).
 - **Intended markets, distribution channels and separate review checklist:** contest submission for the PICO Space Program; other markets and channels to be defined.
 - **Verified official .com domain, if available:** none verified; left blank.
 - **Controller supported (yes or no):** yes, headset controllers.
@@ -98,7 +98,7 @@ This game borrows names and ideas from the Prophétie universe. It is a game pro
 
 | Element | What the lore says | Use in the nave | Canon status |
 |---|---|---|---|
-| Terminus | Martian city, more than 10 000 inhabitants in 2046 | The nave belongs to the Terminus relay / study station, placed here above Venus. | Existing name, new placement proposed by the game |
+| Terminus | Martian city, more than 10 000 inhabitants in 2046 | The nave belongs to the **Meridian** relay / study station, above Venus. Terminus stays the Martian colony only. | Name set by Steve (27 Dec 2026) |
 | Venus | Not mentioned in the lore | Steve's choice for v3: golden, cream and amber clouds seen through the bay. | **Proposal, no authority over canon** |
 | Outside the biosphere | Life gives shelter; a mage fully open to the astral beyond Earth's living field risks losing bearings and reason almost at once. Whether a living cabin can offer shelter stays an open question. | Basis of the biological bubble: the glue, a sensitive being, holds on only near life. The game never says why; it makes it felt. | Interpretation for the game; the open question stays open |
 | 2049, "the theory" | Publication of the unified theory of mana | Discreet nod: an offprint in the Halden lab. | Existing |
@@ -125,14 +125,14 @@ Following Rulebook Template section 10, a game records only its deviations, each
 | D-05 | Game Template §19, mouse-wheel zoom | Mouse-wheel zoom | Not applicable on a headset. | Platform. | Proposed |
 | D-06 | Rulebook (Prophétie rules) | Rules as written | No numbered rule deviation identified: the slice uses no tabletop rules directly. The biological bubble is a game interpretation of a lore passage, not a rule change. | Checked against the level design v3. | Proposed |
 
-Contest constraint recorded as a project rule, not a deviation: **zero real brand**. The contest rules forbid commercial advertising and third-party branding, and any depiction of identifiable people other than the entrants. No real logo, brand, company or service name on props, crates, suits, screens or sounds. The magnetic cleaner robot is a generic station robot; no brand name or logo appears in the game. Only in-universe names are used: Terminus, Bromo, Halden Instruments, Talla.
+Contest constraint recorded as a project rule, not a deviation: **zero real brand**. The contest rules forbid commercial advertising and third-party branding, and any depiction of identifiable people other than the entrants. No real logo, brand, company or service name on props, crates, suits, screens or sounds. The magnetic cleaner robot is a generic station robot; no brand name or logo appears in the game. Only in-universe names are used: Meridian, Bromo, Halden Instruments, Talla.
 
 ---
 
 ## 4. Source selection
 
 - **Activity, point of view and first consequential choice:** a 6 cm glue from the clouds of Venus infiltrates the great nave to find its young, taken by mistake and locked in R-12. First consequential choice: which human bubble or plant refuge to follow first after the intro.
-- **Setting passage, date, local conditions and what each witness knows:** Prophétie, 2049, Terminus relay station above the clouds of Venus (proposal). The crew believes the glue to be a leftover of bio-polymer gel or a small toy; the glue does not speak and does not understand humans.
+- **Setting passage, date, local conditions and what each witness knows:** Prophétie, 2049, Meridian relay station above the clouds of Venus. The crew believes the glue to be a leftover of bio-polymer gel or a small toy; the glue does not speak and does not understand humans.
 - **Rule IDs and resolution of an uncertain outcome:** none cited; see D-06.
 - **Catalogue references, alternatives and what is actually available here:** to be defined.
 - **Condition changed for the second playthrough and effect on a bystander:** candidate, not decided: a different watch shift, which moves the humans and their bubbles; a bystander (crew member) reacts to diversions, puddles or the glue in the open.
@@ -150,4 +150,4 @@ Contest constraint recorded as a project rule, not a deviation: **zero real bran
 
 ## 6. Repository
 
-The public source repository of the game is `ProphetieProduction/station-invaders`.
+The dedicated public repository required for the contest is prepared but not yet created; see [`REPOSITORY.md`](REPOSITORY.md).

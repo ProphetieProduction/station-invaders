@@ -1,0 +1,94 @@
+[
+  {
+    "id": "Pip_Guardian",
+    "file": "Characters/Pip/Pip_Guardian.glb",
+    "card": "Characters/Pip/renders/mesures.json",
+    "sourceHash": "d4154d2753ef079c62914dabba5613758deaebbf289fcaf4b3cf1b9bb708a5a5",
+    "cardHash": "aa0eaeabb0cce7dccb8f98309e14a2e9d16396405320ebd4cb311db0816fc1eb",
+    "outputHash": "a8d72ccd671250d4df3426f7632c7993006ccfd6d85e7b1f8b0f7ba6de255755",
+    "size": [
+      0.30658361315727234,
+      0.3610918296681096,
+      0.3216820288027511
+    ],
+    "pivot": [
+      0,
+      0.08167130098802258,
+      0.009341023222902672
+    ],
+    "submeshes": [
+      {
+        "key": "Pip_Guardian",
+        "triangles": 816,
+        "source": "M_Pip_Halo"
+      },
+      {
+        "key": "Pip_Guardian_1",
+        "triangles": 120,
+        "source": "M_Pip_StatusLED"
+      },
+      {
+        "key": "Pip_Guardian_2",
+        "triangles": 1180,
+        "source": "M_Pip_Steel"
+      },
+      {
+        "key": "Pip_Guardian_3",
+        "triangles": 628,
+        "source": "M_Pip_Graphite"
+      },
+      {
+        "key": "Pip_Guardian_4",
+        "triangles": 224,
+        "source": "M_Pip_Lens"
+      },
+      {
+        "key": "Pip_Guardian_5",
+        "triangles": 360,
+        "source": "M_Pip_Core_Glow"
+      },
+      {
+        "key": "Pip_Guardian_6",
+        "triangles": 308,
+        "source": "M_Pip_Face"
+      },
+      {
+        "key": "Pip_Guardian_7",
+        "triangles": 960,
+        "source": "M_Pip_Shell"
+      }
+    ],
+    "triangles": 4596
+  },
+  {
+    "id": "CleanerBot",
+    "file": "Props/CleanerBot/Prop_CleanerBot.glb",
+    "card": "Props/CleanerBot/cleanerbot_mesures.json",
+    "sourceHash": "f76a5a76365823e7e3d97b52553a69a23661944536e1709834ad9b55ee95bf09",
+    "cardHash": "88965e092f45dcc38aed336e825b1e40425e1747400b04dc4b39c7ab74ab6732",
+    "outputHash": "3e4fa85ad81fe23503bce177156c3adfd71bb39d6d1f508bea6f93cc6a68c98c",
+    "size": [
+      0.5369281955063343,
+      0.15699999034404755,
+      0.46299999952316284
+    ],
+    "pivot": [
+      -0.01653589867055416,
+      0,
+      0.0065000057220458984
+    ],
+    "submeshes": [
+      {
+        "key": "CleanerBot",
+        "triangles": 5268,
+        "source": "M_CleanerBot_Body"
+      },
+      {
+        "key": "CleanerBot_1",
+        "triangles": 524,
+        "source": "M_CleanerBot_LED"
+      }
+    ],
+    "triangles": 5792
+  }
+]

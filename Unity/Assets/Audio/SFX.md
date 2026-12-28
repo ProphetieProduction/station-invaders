@@ -1,8 +1,8 @@
-# SFX et ambiance — Station Invaders, nef Terminus au-dessus de Vénus
+# SFX et ambiance — Station Invaders, nef Meridian au-dessus de Vénus
 
-*Station Invaders · proposition de sons, à vérifier puis à juger. Rien ici n'est approuvé tant que Steve ne l'a pas choisi.*
+*PICO Space Program · T-000816 · proposition de Sony, à vérifier par Arthur puis à juger. Rien ici n'est approuvé tant que Steve ne l'a pas choisi.*
 
-Effets sonores de la glue et ambiance de la station, livrés dans `Unity/Assets/Audio/` du projet Unity. Une partie de ces sons (ambiance de la nef, sursaut miroir, résonance de R-12, bourdonnement du nettoyeur) est utilisée dans la scène `VerticalSlice` ; les autres ne sont pas encore branchés.
+Effets sonores de la glue et ambiance de la station, livrés dans le dossier de staging `Productions/Games/Station-Invaders/Assets/Audio/` (à copier tel quel dans `Unity/Assets/` quand le projet Unity existera). Aucune intégration Unity n'est faite.
 
 ## Origine
 
@@ -41,7 +41,7 @@ Direction suivie (level design v3, BRIEF, prompt Blender, refs 01 à 07) : éche
 
 | Fichier | Durée | Type | Usage | Origine |
 |---|---|---|---|---|
-| `AMB_Nef_Terminus_Venus_Loop.wav` | 60,00 s | boucle stéréo | Ambiance de la nef Terminus en orbite au-dessus de Vénus : ventilation large et grave lentement modulée, grondement de coque, nappes lointaines des racks Bromo, cliquetis métalliques lointains, bips doux et lointains d'instruments Halden, deux grincements graves de structure. Fond continu commun aux trois quarts de bord ; les sons de changement de quart ne font pas partie de cette tâche. | Synthèse procédurale originale |
+| `AMB_Nef_Terminus_Venus_Loop.wav` | 60,00 s | boucle stéréo | Ambiance de la nef Meridian en orbite au-dessus de Vénus : ventilation large et grave lentement modulée, grondement de coque, nappes lointaines des racks Bromo, cliquetis métalliques lointains, bips doux et lointains d'instruments Halden, deux grincements graves de structure. Fond continu commun aux trois quarts de bord ; les sons de changement de quart ne font pas partie de cette tâche. | Synthèse procédurale originale |
 
 ## Contrôles effectués
 
@@ -53,4 +53,4 @@ Mesures faites sur les fichiers livrés (lecture du PCM) :
 - Boucles : construites pour être périodiques (fréquences calées sur la durée de boucle, bruit périodique, événements dont la queue est repliée sur le début). Au raccord fin → début, le saut d'échantillon reste inférieur aux plus grands sauts ordinaires du même fichier, et la forme d'onde comme le spectrogramme ne montrent pas de rupture. Ambiance : niveau stable sur toute la minute (fenêtres de 100 ms entre −25,6 et −20,7 dBFS RMS).
 - La boucle de déplacement ventouse comporte de courts silences entre les pas : ce sont les intervalles du rythme de reptation, pas des coupures.
 
-L'écoute humaine reste à faire par Steve : les contrôles ci-dessus sont des mesures, pas une écoute.
+L'écoute humaine reste à faire par Arthur et Steve : les contrôles ci-dessus sont des mesures, pas une écoute.

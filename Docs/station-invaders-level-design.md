@@ -1,7 +1,7 @@
 # Station Invaders — Level design de la grande nef au-dessus de Vénus
 
-*Station Invaders · Prophétie Production · document de conception **v3 finale**, 21 décembre 2026*
-*La v3 intègre la direction complète validée par Steve (« Go ») : Vénus, sauvetage du petit, bulle biologique mobile, quarts de bord, chimie de glue, robot nettoyeur magnétique.*
+*PICO Space Program · Prophétie Production · document de conception **v3 finale**, 21 décembre 2026*
+*Auteur : Arthur (chargé de projet PICO). La v3 intègre la direction complète validée par Steve (« Go ») : Vénus, sauvetage du petit, bulle biologique mobile, quarts de bord, chimie de glue, robot nettoyeur magnétique.*
 
 > Portée : une seule grande nef jouable au-dessus des nuages de Vénus, pour l'effet de grandeur (humains ~1,75 m, glue ~6 cm). Ce document est la source du prompt Blender \`station-invaders-astra-blender-prompt.md\`. Les versions précédentes sont archivées dans \`v1/\` et \`v2/\`.
 
@@ -26,7 +26,7 @@ Conservé de la v2 : zéro marque réelle, nef 24 × 14 × 12 m, 3 hauteurs, glu
 
 ## 1. Vision en bref
 
-Une petite glue de 6 cm, venue des nuages de Vénus, s'infiltre dans la grande nef de la station-relais de Terminus pour retrouver **son petit**, capturé par erreur et enfermé dans le caisson R-12 du labo Halden. Hors du monde vivant, elle ne peut survivre qu'à proximité de la vie : elle suit les humains dans leur **bulle biologique**, se réfugie près des plantes, et apprend à lire leurs gestes et leur gibberish pour les attirer là où elle a besoin d'eux. Tout passe par le regard, le son et le mouvement, sans dialogue.
+Une petite glue de 6 cm, venue des nuages de Vénus, s'infiltre dans la grande nef de la station-relais **Meridian** pour retrouver **son petit**, capturé par erreur et enfermé dans le caisson R-12 du labo Halden. Hors du monde vivant, elle ne peut survivre qu'à proximité de la vie : elle suit les humains dans leur **bulle biologique**, se réfugie près des plantes, et apprend à lire leurs gestes et leur gibberish pour les attirer là où elle a besoin d'eux. Tout passe par le regard, le son et le mouvement, sans dialogue.
 
 ---
 
@@ -35,13 +35,13 @@ Une petite glue de 6 cm, venue des nuages de Vénus, s'infiltre dans la grande n
 ### 2.1 Zéro marque réelle
 Les règles officielles du hackathon (Devpost, « Project Requirements ») interdisent « commercial advertising, third-party branding » et toute représentation de « identifiable people other than the Entrants ».
 - Aucun logo, aucune marque, aucun nom d'entreprise ou de service réel, sur les props, caisses, combinaisons, écrans ou sons.
-- Le robot-nettoyeur magnétique de station est un robot générique : dans le jeu, aucun nom ni logo de marque n'apparaît.
+- Le robot-nettoyeur est appelé **« robot nettoyeur magnétique de station »** comme surnom de conception seulement : dans le jeu, aucun nom ni logo de marque n'apparaît ; c'est un robot-nettoyeur générique de la station.
 - Photos personnelles : **stylisées, silhouettes ou portraits floutés, non identifiables**.
 
 ### 2.2 Ancrage dans Prophétie
 | Élément | Ce que dit le lore | Usage dans la nef |
 |---|---|---|
-| **Terminus** | ville martienne, plus de 10 000 habitants en 2046 | La nef appartient à la **station-relais / station d'étude de Terminus**, ici placée au-dessus de Vénus. |
+| **Terminus** | ville martienne, plus de 10 000 habitants en 2046 | La nef appartient à la **station-relais / station d'étude Meridian**, au-dessus de Vénus. **Terminus** reste exclusivement la colonie martienne. |
 | **Vénus** | **non mentionnée dans le lore** | Choix de Steve pour la v3. Proposition de jeu, sans autorité sur le canon tant que Steve ne l'y inscrit pas (\`premises.md\`). |
 | Hors biosphère | « Un magicien qui s'ouvre pleinement à l'astral au-delà du champ vivant de la Terre risque de perdre ses repères et sa raison presque aussitôt. » « La vie donne un abri. » La possibilité qu'une cabine vivante offre un abri reste une question ouverte. | Base de la **bulle biologique** : la glue, être sensible, ne tient qu'auprès de la vie. Le jeu ne dit jamais pourquoi ; il le fait ressentir. |
 | 2049, « la théorie » | publication de la théorie unifiée de la mana | Clin d'œil discret : un tiré à part au labo Halden. |
@@ -73,7 +73,7 @@ Les règles officielles du hackathon (Devpost, « Project Requirements ») inter
 | Petit de la glue | ~2,5–3 cm | ~0,5 |
 | Tasse à couvercle | ~12 cm | ~2 |
 | Humain | 1,75 m | ~29 |
-| Robot nettoyeur magnétique | Ø ~0,45 m, hauteur ~0,15 m | ~7,5 de diamètre |
+| robot nettoyeur magnétique | Ø ~0,45 m, hauteur ~0,15 m | ~7,5 de diamètre |
 | Nef | 24 m (X) × 14 m (Y) × 12 m (Z) | 400 × 233 × 200 |
 
 - Nef voûtée octogonale, **6 travées de 4 m**, **3 hauteurs de vie** (sol z = 0, passerelles médianes z ≈ 4 m, hautes z ≈ 8 m).
@@ -219,7 +219,7 @@ RF1 écran éteint · RF2 gobelet inox · RF3 vitre de caisson Halden · RF4 mir
 | **Idris**, technicien | sport, racks, bricolage | joueur ; premier à saluer la glue |
 | **Soo-jin**, analyste | labo Halden, R-12 | méticuleuse ; détient l'accès à R-12 |
 | **Pip**, Comp de station | orbe **Guardian (CP-04)** | lumière, pulsations, sons ; peut signaler la glue |
-| **Robot nettoyeur magnétique** | nettoyage | prédateur comique |
+| **robot nettoyeur magnétique** | nettoyage | prédateur comique |
 
 Tous s'expriment en **gibberish** expressif (Minions / Sims) ; la glue ne parle pas et ne comprend pas l'humain.
 
@@ -235,7 +235,7 @@ Objectif : une expérience complète, jouable de bout en bout sur l'émulateur P
 - Bulle biologique mobile (humains, plantes, serres) avec malaise hors bulle.
 - Les 3 quarts de bord.
 - Absorption de café + flaques ; charge électrique simple.
-- Robot nettoyeur magnétique.
+- robot nettoyeur magnétique.
 - Twist « Ah, t'étais là ? ».
 - Diversions et petits sabotages de base pour attirer un humain vers R-12.
 - Ouverture de R-12 et libération du petit ; fin de tranche.
@@ -248,7 +248,7 @@ Objectif : une expérience complète, jouable de bout en bout sur l'émulateur P
 - Caméléon complet.
 - Les 5 surfaces réfléchissantes et variantes de gag.
 - Équipements de glue, combinaisons de capacités (café + charge, flottaison + infiltration).
-- Plusieurs robots nettoyeurs, routines avancées.
+- Plusieurs robot nettoyeurs, routines avancées.
 - Suite après la libération : s'échapper ensemble, ou autre issue découverte en jouant.
 - Autres modules de la station-relais.
 
@@ -292,7 +292,7 @@ En cas de divergence mineure, **ce level design v3 fait foi**.
 | Matériaux | ≤ 12 |
 | Éclairage | baked + 1 directionnelle chaude (baie) + ≤ 2 ponctuelles |
 | Bulles biologiques | calcul de distance simple, effets de vignette/son légers |
-| Robot nettoyeur, flaques | peu d'objets simultanés (≤ 6 flaques, 1–2 robots nettoyeurs) |
+| robot nettoyeur, flaques | peu d'objets simultanés (≤ 6 flaques, 1–2 robot nettoyeurs) |
 | Reflets | limités aux surfaces RF |
 | Draw calls | ≤ 150 |
 

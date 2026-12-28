@@ -1,6 +1,6 @@
 # La glue vénusienne squishy — recherche de fond et preuve empirique
 
-*Station Invaders* · cible Unity 6 URP, PICO OS 6 (Snapdragon XR2 Gen 2), 72–90 FPS · 21 décembre 2026
+*Station Invaders* (PICO Space Program) · cible Unity 6 URP, PICO OS 6 (Snapdragon XR2 Gen 2), 72–90 FPS · 21 décembre 2026
 
 ## 1. En bref
 
@@ -101,11 +101,11 @@ Chaque lien ci-dessous a été ouvert et lu, sauf mention contraire.
 3. Unity : le skinning cage → visuel et les objets internes à ressorts.
 4. Unity : le shader `Glue_Ectoplasm` (Shader Graph ou HLSL) avec les paramètres ci-dessus.
 5. Contrôleur : propulsion, freinage, vessie de flottaison, passage dans les fentes.
-6. Profilage sur l'appareil PICO (temps CPU de `GlueBody` et temps GPU du blob en plein champ).
+6. The Sword : profilage sur l'appareil PICO (temps CPU de `GlueBody` et temps GPU du blob en plein champ).
 
 ## 5. Résultats empiriques mesurés
 
-Fichiers de recherche (non inclus dans ce dépôt) : `sim.py` (solveur de référence), `sim_fast.py` (solveur optimisé), `sim_run.py` (scénario), `render.py` et `render_frames.py` (rendu), `metrics.json`, `bench.json`, `bench_fast.json`, `equivalence.json`, `coverage.json`.
+Fichiers dans `/workspace/pico-docs/blob-research/` : `sim.py` (solveur de référence), `sim_fast.py` (solveur optimisé), `sim_run.py` (scénario), `render.py` et `render_frames.py` (rendu), `metrics.json`, `bench.json`, `bench_fast.json`, `equivalence.json`, `coverage.json`.
 
 ### Comportement physique (scénario de démo : 3 000 sommets, 480 Hz, 16 sous-pas par image de 30 FPS)
 

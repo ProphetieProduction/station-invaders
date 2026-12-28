@@ -21,7 +21,7 @@ using StationInvaders.Integration;
 using StationInvaders.VenusSkybox;
 using StationInvaders.UI;
 
-/// <summary>Assembles the Vertical Slice scene of Station Invaders.</summary>
+/// <summary>Assembles the Vertical Slice scene of Station Invaders (T-000825).</summary>
 public static class VerticalSliceBuilder
 {
     public const string ScenePath = "Assets/Scenes/VerticalSlice.unity";
@@ -200,7 +200,7 @@ public static class VerticalSliceBuilder
         }
 
         // Venus atmosphere sphere of the exterior export: its FBX material lost the cloud texture
-        // (black base, white emission). Use an unlit material with the Venus cloud texture.
+        // (black base, white emission). Use an unlit material with the Venus cloud texture of T-000824.
         var atmos = FindDeep(ext.transform, "SM_Exterior_Backdrop_Venus_Atmosphere_01");
         if (atmos != null)
         {
@@ -238,7 +238,7 @@ public static class VerticalSliceBuilder
         var r12 = FindDeep(nef.transform, "Prop_R12_Tank");
         var r12Lock = FindDeep(nef.transform, "Prop_R12_Lock");
         var silhouette = FindDeep(nef.transform, "Prop_R12_Silhouette");
-        var cleanerPose = FindDeep(nef.transform, "Prop_CleanerBot_PoseNef");
+        var cleanerBot = FindDeep(nef.transform, "Prop_CleanerBot");
         var coffee = FindDeep(nef.transform, "Prop_CoffeeStation");
         var elec = FindDeep(nef.transform, "Prop_ElecNode");
         var pip = FindDeep(nef.transform, "Char_Pip_Guardian");
@@ -248,7 +248,7 @@ public static class VerticalSliceBuilder
         var perches = FindAllDeep(nef.transform, n => System.Text.RegularExpressions.Regex.IsMatch(n, "^H\\d\\d$"));
         var refl = FindAllDeep(nef.transform, n => n.StartsWith("SM_REFL_RF"));
         Log("Landmarks: airlock=" + P(airlock) + " r12=" + P(r12) + " r12Lock=" + P(r12Lock) + " silhouette=" + P(silhouette)
-            + " cleanerPose=" + P(cleanerPose) + " coffee=" + P(coffee) + " elec=" + P(elec) + " pip=" + P(pip) + " greenhouse=" + P(greenhouse)
+            + " cleanerBot=" + P(cleanerBot) + " coffee=" + P(coffee) + " elec=" + P(elec) + " pip=" + P(pip) + " greenhouse=" + P(greenhouse)
             + " samplePod=" + P(samplePod) + " bioPlants=" + bioPlants.Count + " perches=" + perches.Count + " RF=" + refl.Count);
         foreach (var h in perches.OrderBy(h => h.name)) Log("  perch " + h.name + " " + h.position.ToString("F2"));
         foreach (var rf in refl) Log("  refl " + rf.name + " " + rf.position.ToString("F2"));
@@ -515,8 +515,8 @@ public static class VerticalSliceBuilder
         Log("BioPlant refuges: " + plantCount + ", greenhouse: " + (greenhouse != null));
 
         // ---------- Magnetic cleaner robot ----------
-        if (cleanerPose != null) { cleanerPose.gameObject.SetActive(false); cleanerPose.name = "Prop_CleanerBot_PoseNef"; } // replaced by the animated cleaner model
-        Vector3 botStart = cleanerPose != null ? cleanerPose.position : U(-7.5f, 1.2f, 8.0f);
+        if (cleanerBot != null) { cleanerBot.gameObject.SetActive(false); cleanerBot.name = "Prop_CleanerBot_PoseNef"; } // replaced by the animated cleaner model
+        Vector3 botStart = cleanerBot != null ? cleanerBot.position : U(-7.5f, 1.2f, 8.0f);
         var botGo = new GameObject("Prop_CleanerBot");
         botGo.transform.position = botStart;
         var botModel = Place("Assets/Models/Props/CleanerBot/Prop_CleanerBot.fbx", "CleanerBot_Model", botGo.transform, botStart, Quaternion.identity);
@@ -650,14 +650,6 @@ public static class VerticalSliceBuilder
         EditorSceneManager.MarkSceneDirty(scene);
         EditorSceneManager.SaveScene(scene, ScenePath);
         Log("Scene saved: " + ScenePath);
-
-        var scenes = EditorBuildSettings.scenes.ToList();
-        if (!scenes.Any(s => s.path == ScenePath))
-        {
-            scenes.Add(new EditorBuildSettingsScene(ScenePath, true));
-            EditorBuildSettings.scenes = scenes.ToArray();
-            Log("Added to build settings");
-        }
     }
 
     static string P(Transform t) => t == null ? "ABSENT" : t.position.ToString("F2");

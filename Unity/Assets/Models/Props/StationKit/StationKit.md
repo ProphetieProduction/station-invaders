@@ -1,11 +1,11 @@
-# StationKit — props 3D de la vie et de la science à bord (Terminus 2049)
+# StationKit — props 3D de la vie et de la science à bord (Meridian 2049)
 
-Station Invaders · `Unity/Assets/Models/Props/StationKit/`
+T-000814 · Station Invaders (PICO Space Program) · staging `Assets/Models/Props/StationKit/`
 
 ## Intention
 
 Kit de props gameplay de la vie quotidienne et de la science à bord : les objets avec lesquels la glue
-interagit. Style Everyday Machines de la nef : émail chaud, graphite, métal brossé, ivoire,
+interagit. Style Everyday Machines de la nef (T-000804) : émail chaud, graphite, métal brossé, ivoire,
 accents saturés réservés aux commandes, biseaux nets, palette du level design v3 (+10 % saturation),
 lumière chaude de la baie Vénus. La nef `Blender/` n'est pas modifiée ; les props de la nef
 (`Prop_CoffeeStation`, `Prop_CoffeePuddle`, `Prop_BioPlant`, `Prop_ElecNode`) gardent leurs noms pour

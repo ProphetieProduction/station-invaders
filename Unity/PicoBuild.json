@@ -1,0 +1,17 @@
+{
+  "Build": {
+    "file": "StationInvaders.apk",
+    "id": "com.prophetieproduction.stationinvaders",
+    "title": "Station Invaders"
+  },
+  "Preview": {
+    "file": "StationInvaders-Preview.apk",
+    "id": "com.prophetieproduction.stationinvaders.preview",
+    "title": "Station Invaders Preview"
+  },
+  "Trial": {
+    "file": "StationInvaders-QA.apk",
+    "id": "com.prophetieproduction.stationinvaders.trial",
+    "title": "Station Invaders QA"
+  }
+}

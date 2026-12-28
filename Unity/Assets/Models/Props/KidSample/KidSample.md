@@ -1,6 +1,6 @@
 # Le Petit (échantillon de glue) + capsule de confinement lumineuse
 
-Station Invaders · `Unity/Assets/Models/Props/KidSample/`
+T-000813 · Station Invaders (PICO Space Program) · staging `Assets/Models/Props/KidSample/`
 
 ## Intention
 
@@ -44,7 +44,7 @@ Prop_KidSample                      (racine vide, origine au sol de la capsule)
 
 Le Petit est livré **dans** la capsule, posé sur le plateau intérieur. Pour le montrer seul, le sortir de la
 capsule (il est posé sur z = 0,013 m) ou masquer la capsule. Aucune logique de libération n'est fournie.
-Le caisson R-12 de la nef n'est pas modifié : la capsule est un prop distinct, à placer dans R-12.
+Le caisson R-12 de la nef (T-000804) n'est pas modifié : la capsule est un prop distinct, à placer dans R-12.
 
 ## Échelle
 

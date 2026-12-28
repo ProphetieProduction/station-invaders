@@ -1,4 +1,4 @@
-﻿"""Reopen the native file, then import all six payloads in isolated scenes."""
+"""Reopen the native file, then import all six payloads in isolated scenes."""
 from pathlib import Path
 import sys
 import bpy
@@ -95,7 +95,7 @@ assert len([ob for ob in bpy.context.scene.objects if ob.type=="LIGHT"])==3
 bounds = {ob.name:(ob.matrix_world.translation.copy(),ob.dimensions.copy()) for ob in kit.sets[kit.COL].objects}
 measures = {ob.name:(ob.matrix_world.translation.copy(),ob.dimensions.copy())
             for ob in bpy.context.scene.objects if ob.name.startswith(("Prop_","Char_","Zone_","SM_REFL_"))}
-near(measures["Prop_CleanerBot_PoseNef"][1],(.45,.45,.15))
+near(measures["Prop_CleanerBot"][1],(.45,.45,.15))
 near(bpy.data.objects["REF_Egg"].dimensions,(.06,.06,.06))
 near(bpy.data.objects["glue-egg-scale"].location,(-9.722,-5.12,.94))
 window = measures["SM_REFL_RF5"][1]

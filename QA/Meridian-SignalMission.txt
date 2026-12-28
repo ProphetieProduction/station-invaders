@@ -1,0 +1,50 @@
+Android IL2CPP, PICO OS 6.3 emulator. 26 December 2026. Automated right-controller input, no screenshots.
+SHA-256 AB9627044E522DA8C55B68473D2D28B0514D8FC5431A14C8BD7B4217BB59AB56
+Route-261226-082015 using Test-MeridianRoute.ps1 -ThroughClouds -Solo -ReleaseLift. Full log in Unity/Logs/StationPico.
+
+[Orbit QA] 30 Hz replay, steps=167 solo-right
+[Meridian] arrival=True stereo=True eye=0x0 tracked=450
+[Orbit costs] [Meridian] room=title n=4 tris~228248 | Conservatory crowns=29736 | Sister ship=20900 | Atrium ribs=14980 | Nursery crowns=14868 | Core samples=14566 | Crew jersey=13904 | Conservatory bromeliads=12888 | Residential terraces=12696 | Return capsule=9996 | Nursery bromeliads=8592 | Conservatory oxygen beds=8400 | Power field=8032 | other=58690
+[Meridian] budget room=title visible mesh slots~67 tris~228248 wall excludes=354/203798 distance slots=13 merged lab=117 crew=107 reused payload=12416944 B distant sections=0 saved tris~0 lock excluded tris~0 middle floors=0 saved floor tris~0
+[Meridian] 43.4 fps, max frame 404 ms. XR True stereo=True eye=1536x1536 at (0.00, 0.00, -10.85) garden=False time=0.0.
+[Meridian] departure (0.00, 0.00, 14.60) solo=True right=True left=False
+[Orbit costs] [Meridian] room=Meridian n=840 tris~228052 | Conservatory crowns=29736 | Sister ship=20900 | Atrium ribs=14980 | Nursery crowns=14868 | Core samples=14566 | Crew jersey=13904 | Conservatory bromeliads=12888 | Residential terraces=12696 | Return capsule=9996 | Nursery bromeliads=8592 | Conservatory oxygen beds=8400 | Power field=8032 | other=58494
+[Meridian] budget room=Meridian visible mesh slots~69 tris~228052 wall excludes=0/0 distance slots=135 merged lab=117 crew=107 reused payload=12416944 B distant sections=0 saved tris~0 lock excluded tris~0 middle floors=0 saved floor tris~0
+[Orbit QA] 853 t=0.07 (0.000, 0.000, 14.600) fwd=(0.00, 0.00, 1.00) cold=0.0 draw=0.00 False/False/False/False/False/False/0/False/0/Rest/False
+[Meridian] 53.9 fps, max frame 167 ms. XR True stereo=True eye=1536x1536 at (0.00, 0.00, 14.60) garden=True time=4.1.
+[Meridian] 55.5 fps, max frame 84 ms. XR True stereo=True eye=1536x1536 at (-1.91, 0.00, 16.70) garden=True time=22.6.
+[Meridian] 57.4 fps, max frame 55 ms. XR True stereo=True eye=1536x1536 at (-3.87, 0.00, 18.16) garden=True time=73.5.
+[Meridian] 57.7 fps, max frame 58 ms. XR True stereo=True eye=1536x1536 at (-5.35, 0.00, 21.96) garden=True time=92.7.
+[Meridian] 58.0 fps, max frame 36 ms. XR True stereo=True eye=1536x1536 at (-0.08, 0.00, 21.96) garden=True time=112.1.
+[Meridian] 58.9 fps, max frame 40 ms. XR True stereo=True eye=1536x1536 at (5.28, 0.00, 21.99) garden=True time=131.7.
+[Meridian] 59.7 fps, max frame 49 ms. XR True stereo=True eye=1536x1536 at (5.17, 3.79, 30.21) garden=True time=151.6.
+[Meridian] 59.9 fps, max frame 34 ms. XR True stereo=True eye=1536x1536 at (1.81, 0.00, 32.21) garden=True time=171.6.
+[Orbit costs] [Meridian] room=nursery n=5516 tris~118118 | Sister ship=20900 | Core samples=14566 | Residential terraces=12696 | Return capsule=9996 | Nursery bromeliads=8592 | Atrium ribs=8464 | Conservatory oxygen beds=8400 | Power field=8032 | Seed bank=5780 | Seed library=5250 | Array=4728 | Pressure wall=4272 | other=6442
+[Meridian] budget room=nursery visible mesh slots~28 tris~118118 wall excludes=83/75264 distance slots=180 merged lab=117 crew=107 reused payload=12416944 B distant sections=0 saved tris~0 lock excluded tris~0 middle floors=0 saved floor tris~0
+[Meridian] 60.0 fps, max frame 23 ms. XR True stereo=True eye=1536x1536 at (0.18, 0.00, 35.36) garden=True time=191.6.
+[Meridian] 60.0 fps, max frame 23 ms. XR True stereo=True eye=1536x1536 at (0.18, 0.00, 41.37) garden=True time=211.6.
+[Meridian] 60.0 fps, max frame 28 ms. XR True stereo=True eye=1536x1536 at (0.18, 0.00, 39.98) garden=True time=231.7.
+[Orbit costs] [Meridian] room=Meridian n=7029 tris~275323 | Crew jersey=34480 | Conservatory crowns=29736 | Crew body=20691 | Core samples=14566 | Prop_CleanerBot_Body=14052 | Hull=12962 | Conservatory bromeliads=12888 | Residential terraces=12696 | Crew cargo=11886 | Atrium ribs=8688 | Conservatory oxygen beds=8400 | Power field=8032 | other=86246
+[Meridian] budget room=Meridian visible mesh slots~242 tris~275323 wall excludes=96/79560 distance slots=164 merged lab=117 crew=107 reused payload=12416944 B distant sections=12 saved tris~71904 lock excluded tris~81114 middle floors=0 saved floor tris~0
+[Orbit costs] [Meridian] room=Halden n=7298 tris~315005 | Hull=57308 | Crew jersey=34480 | FlightDeck sector 1=25080 | Prop_KidSample_Petit=24512 | Floor=22168 | Crew body=20691 | FlightDeck sector 2=13652 | Crew cargo=11886 | FlightDeck sector 6=10384 | Prop_CleanerBot_Body=9368 | FlightDeck sector 9=8648 | FlightDeck sector 7=8368 | other=68460
+[Meridian] budget room=Halden visible mesh slots~326 tris~315005 wall excludes=0/0 distance slots=133 merged lab=117 crew=107 reused payload=12416944 B distant sections=4 saved tris~23872 lock excluded tris~0 middle floors=3 saved floor tris~19920
+[Meridian] 60.0 fps, max frame 25 ms. XR True stereo=True eye=1536x1536 at (4.04, 0.40, 0.61) garden=False time=251.7.
+[Orbit QA] Nursery to Halden 7625
+[Meridian] 60.0 fps, max frame 27 ms. XR True stereo=True eye=1536x1536 at (3.87, 0.93, -3.98) garden=False time=291.5.
+[Meridian] 59.7 fps, max frame 38 ms. XR True stereo=True eye=1536x1536 at (4.10, 0.00, -1.33) garden=False time=311.5.
+[Meridian] 57.7 fps, max frame 105 ms. XR True stereo=True eye=1536x1536 at (4.10, 0.00, 4.44) garden=False time=330.7.
+[Meridian] 59.8 fps, max frame 28 ms. XR True stereo=True eye=1536x1536 at (5.01, 0.11, 7.40) garden=False time=350.6.
+[Meridian] 60.0 fps, max frame 24 ms. XR True stereo=True eye=1536x1536 at (5.01, 0.36, 7.47) garden=False time=670.4.
+[Meridian] 60.0 fps, max frame 24 ms. XR True stereo=True eye=1536x1536 at (5.01, 0.00, 6.97) garden=False time=971.5.
+[Meridian] 58.5 fps, max frame 53 ms. XR True stereo=True eye=1536x1536 at (4.20, 0.00, 3.82) garden=False time=991.0.
+[Orbit QA] SOLO pinned at 11643
+[Orbit QA] SOLO paired launch at 11757
+[Meridian] 59.4 fps, max frame 30 ms. XR True stereo=True eye=1536x1536 at (-4.19, 8.50, -8.56) garden=False time=1010.8.
+[Orbit costs] [Meridian] room=Halden-lift n=12622 tris~401648 | Hull=59484 | Crew jersey=41712 | FlightDeck sector 1=25080 | Sister ship=20900 | Crew body=20598 | Atrium ribs=14980 | Core samples=14566 | FlightDeck sector 2=13652 | Residential terraces=12696 | Prop_KidSample_Petit=12256 | Floor=11948 | Crew cargo=11886 | other=141890
+[Meridian] 58.7 fps, max frame 66 ms. XR True stereo=True eye=1536x1536 at (-4.19, 0.09, -8.56) garden=False time=1030.3.
+[Meridian] 59.5 fps, max frame 28 ms. XR True stereo=True eye=1536x1536 at (-4.26, 0.00, -6.98) garden=False time=1050.2.
+[Meridian] 59.0 fps, max frame 49 ms. XR True stereo=True eye=1536x1536 at (-3.87, 0.02, -6.97) garden=False time=1069.9.
+[Meridian] 59.1 fps, max frame 45 ms. XR True stereo=True eye=1536x1536 at (-3.87, 0.02, -6.97) garden=False time=1089.6.
+[Meridian] 55.7 fps, max frame 66 ms. XR True stereo=True eye=1536x1536 at (-3.87, 0.02, -6.97) garden=False time=1108.2.
+[Orbit QA] 15326 t=1114.86 (-3.866, 0.024, -6.966) fwd=(1.00, 0.00, 0.04) cold=0.0 draw=0.00 True/True/True/True/True/True/3/True/5/Rest/True
+[Orbit QA] PASS witnessed and answered n=15326 t=1114.86 max=0.1181m

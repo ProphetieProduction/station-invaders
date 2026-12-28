@@ -1,4 +1,4 @@
-# Astronaut — équipage humain de Terminus 2049
+# Astronaut — équipage humain de Meridian 2049 (T-000812)
 
 Modèle de base riggé, stylisé, sans visage identifiable, en trois variantes de tenue pour les trois astronautes de la station. Toutes les couleurs de la palette reçoivent +10 % de saturation dans le script.
 
@@ -71,4 +71,4 @@ Chaque action est rangée sur sa propre piste NLA, et les 6 clips sont présents
 
 ## Destination
 
-Les fichiers sont dans `Unity/Assets/Models/Characters/Astronaut/` du projet Unity, et les trois astronautes sont placés dans la scène `VerticalSlice`.
+Dossier de staging `Productions/Games/Station-Invaders/Assets/Models/Characters/Astronaut/`, à copier tel quel dans `Unity/Assets/` quand le projet Unity existera (T-000806).

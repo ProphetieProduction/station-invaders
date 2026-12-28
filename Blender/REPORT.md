@@ -1,16 +1,16 @@
-﻿# Station Invaders · Terminus au-dessus de Vénus
+# Station Invaders · Meridian au-dessus de Vénus
 
-v3 · 21 décembre 2026
+T-000804 · v3 · 21 décembre 2026 · Pour examen par Arthur
 
 [Ouvrir la nef dans Blender](StationInvaders_NefTerminus_Venus.blend) · [Vue d’ensemble](checks/check-01-venus-baie.png) · [Plan des prises](checks/check-07-top.png) · [Vue à 6 cm](checks/check-03-glue-egg-scale.png)
 
 La scène reprend la [conception v3](../Docs/station-invaders-level-design.md) et le [cahier Blender](../Docs/station-invaders-astra-blender-prompt.md). L’implantation au-dessus de Vénus est propre à cette production. Aucun changement au livre de l’univers.
 
-## Reprise
+## Reprise pour Arthur
 
-**[05 · R-12 et nettoyeur](checks/check-05-r12-cleaner.png)** réunit deux vues du même caisson. À gauche, le petit apparaît à l’échelle du robot. À droite, la caméra est à 9,7 cm devant la face extérieure de la vitre de 12 mm. Le [gros plan complet](checks/check-10-r12-window.png) montre un corps arrondi à contre-jour, deux bourgeons, un bras levé, un bras pendant et trois lobes. La silhouette mesure **29,97 mm de haut**, 34,54 mm bras compris et 17,55 mm de profondeur. Elle reste sans visage. Le maillage fermé `Prop_R12_Silhouette` est enfant de `Prop_R12_Tank`, avec son propre pivot pour la libération. Le dégradé menthe du diffuseur et le bord plus clair du petit utilisent `M_Beacon`.
+**[05 · R-12 et nettoyeur](checks/check-05-r12-cleanerbot.png)** réunit deux vues du même caisson. À gauche, le petit apparaît à l’échelle du robot. À droite, la caméra est à 9,7 cm devant la face extérieure de la vitre de 12 mm. Le [gros plan complet](checks/check-10-r12-window.png) montre un corps arrondi à contre-jour, deux bourgeons, un bras levé, un bras pendant et trois lobes. La silhouette mesure **29,97 mm de haut**, 34,54 mm bras compris et 17,55 mm de profondeur. Elle reste sans visage. Le maillage fermé `Prop_R12_Silhouette` est enfant de `Prop_R12_Tank`, avec son propre pivot pour la libération. Le dégradé menthe du diffuseur et le bord plus clair du petit utilisent `M_Beacon`.
 
-**[02 · Coin vie](checks/check-02-living-corner.png)** montre Pip en suspension au-dessus du socle. Le [gros plan de la niche](checks/check-11-pip-guardian.png) permet d’examiner la coque dorée de **30 cm de diamètre**, le halo, la caméra et le visage au repos. Le pivot de `Char_Pip_Guardian` reste au centre de l’orbe en (−8,820, −5,873, 1,972) m. Le générateur reprend la géométrie visible du [Guardian de Pip](../Assets/Models/Characters/Pip/Pip.md) dans une pose fixe, sans noyau masqué, armature ni pistes d’animation. La niche reste solidaire du mur. Pour utiliser le modèle animé, remplacer la version fixe et tenir compte des 24 cm entre la racine d’origine et le centre de sa coque.
+**[02 · Coin vie](checks/check-02-living-corner.png)** montre Pip en suspension au-dessus du socle. Le [gros plan de la niche](checks/check-11-pip-guardian.png) permet d’examiner la coque dorée de **30 cm de diamètre**, le halo, la caméra et le visage au repos. Le pivot de `Char_Pip_Guardian` reste au centre de l’orbe en (−8,820, −5,873, 1,972) m. Le générateur reprend la géométrie visible du [Guardian T-000810](../Assets/Models/Characters/Pip/Pip.md) dans une pose fixe, sans noyau masqué, armature ni pistes d’animation. La niche reste solidaire du mur. Pour utiliser le modèle animé, remplacer la version fixe et tenir compte des 24 cm entre la racine d’origine et le centre de sa coque.
 
 La coque, l’anneau lumineux et le reflet doré au fond de la niche partagent la [texture d’émission](textures/Beacon.png) des instruments. Les vues 02 et 11 ajoutent une diffusion optique légère au rendu. Pour retrouver l’éclat dans Unity, vérifier l’émission de `M_Beacon` (texture en sRGB, multiplicateur linéaire 5) et le mode transparent de `M_Glass_Dark` (alpha 0,064), surtout après import FBX. La diffusion du compositeur Blender reste propre aux images de contrôle.
 
@@ -43,13 +43,13 @@ Choisir un seul format par ensemble. Utiliser l’importeur FBX de l’éditeur 
 
 Le fichier utilise **12 matériaux**. Les deux GLB visibles contiennent 109 + 6 = **115 primitives**. Les 307 boîtes de collision représentent 3 684 triangles auxiliaires dans un fichier distinct. Ne pas les dessiner. Les 115 primitives donnent un ordre de grandeur pour une passe. Le nombre réel d’appels de dessin, notamment en stéréo et avec les ombres, reste à mesurer dans le moteur.
 
-**Essais réalisés.** Construction sans interface avec Blender 5.2.1 LTS. Cycles a signalé l’absence du module HIP facultatif lors de la détection des périphériques. Réouverture du .blend, vérification des plans intérieurs, des textures embarquées et des dimensions des onze PNG. Réimport séparé des trois GLB et trois FBX dans des scènes Blender vierges, avec contrôle du nombre de triangles, des deux canaux UV, des pivots et dimensions des objets nommés, des 24 positions H et des boîtes. Vérification supplémentaire des coordonnées Y haut, de l’alpha et de la texture d’émission directement dans le GLB.
+**Essais réalisés.** Construction sans interface avec Blender 5.2.1 LTS installé sur Prophete. Cycles a signalé l’absence du module HIP facultatif lors de la détection des périphériques. Réouverture du .blend, vérification des plans intérieurs, des textures embarquées et des dimensions des onze PNG. Réimport séparé des trois GLB et trois FBX dans des scènes Blender vierges, avec contrôle du nombre de triangles, des deux canaux UV, des pivots et dimensions des objets nommés, des 24 positions H et des boîtes. Vérification supplémentaire des coordonnées Y haut, de l’alpha et de la texture d’émission directement dans le GLB.
 
 Dans les trois formats, le test vise le petit depuis la caméra extérieure. Le rayon traverse les deux faces du verre et le petit avant de toucher le diffuseur. Des rayons décalés vérifient les deux bras et les espaces libres opposés. Le test de Pip mesure séparément la coque lumineuse et le halo. Le contrôle du maillage du petit a aussi vérifié l’orientation des faces, l’absence de trou et d’intersection entre faces disjointes, ainsi que l’aire non nulle des triangles dans les deux canaux UV.
 
 Après réimport de la nef seule en GLB puis en FBX, les deux gros plans ont été rendus à nouveau dans Blender avec les caméras et lumières du fichier de travail, sans retoucher les matériaux. Dans les deux cas, le petit reste lisible à travers la vitre et Pip garde sa coque dorée et son halo. L’émission mesurée vaut 5 et l’alpha du verre vaut 0,064.
 
-**Limites.** Blender 4.x n’est pas installé. Le compositeur des vues de contrôle utilise l’API de Blender 5.2. Unity 6 (6000.3.31f1) a interrompu l’essai en mode batch avant l’import, faute de licence valide (code 198). Aucun essai en casque ou sur émulateur PICO. L’échelle et le rendu dans Unity, la cuisson des lumières, la configuration des colliders et des reflets, ainsi que les performances en situation restent à vérifier à l’intégration. La validation artistique reste à faire.
+**Limites.** Blender 4.x n’est pas installé. Le compositeur des vues de contrôle utilise l’API de Blender 5.2. Unity 6 (6000.3.31f1) a interrompu l’essai en mode batch avant l’import, faute de licence valide (code 198). Aucun essai en casque ou sur émulateur PICO. L’échelle et le rendu dans Unity, la cuisson des lumières, la configuration des colliders et des reflets, ainsi que les performances en situation restent à vérifier à l’intégration. La validation artistique revient à Arthur.
 
 ## Contrôles visuels
 
@@ -59,7 +59,7 @@ Après réimport de la nef seule en GLB puis en FBX, les deux gros plans ont ét
 | [02 · Coin vie](checks/check-02-living-corner.png) | Café, Pip, bocal, harnais, livre, photo de silhouettes abstraites |
 | [03 · Taille œuf](checks/check-03-glue-egg-scale.png) | Caméra 6 cm au-dessus du plan à 0,88 m, sphère de diamètre 6 cm, tasse de 12 cm et RF2 |
 | [04 · Collecte](checks/check-04-sample-airlock.png) | Bras, capsule, rails, rebord H21 et S-07 |
-| [05 · R-12](checks/check-05-r12-cleaner.png) | Caisson, voyant, contacts, nettoyeur de 45 × 15 cm et détail du petit à travers la vitre |
+| [05 · R-12](checks/check-05-r12-cleanerbot.png) | Caisson, voyant, contacts, nettoyeur de 45 × 15 cm et détail du petit à travers la vitre |
 | [06 · Coupe](checks/check-06-section.png) | Baie et voûte avant retirées pour lire les niveaux 0, 4, 8 m |
 | [07 · Plan](checks/check-07-top.png) | Projection des 24 repères, passerelles et bagages hauts masqués |
 | [08 · Côté serre](checks/check-08-upper-garden.png) | Serre verticale, racks, contact électrique, suitports |
@@ -91,7 +91,7 @@ Les 24 × 14 × 12 m désignent l’espace nominal entre les plans intérieurs. 
 
 ## Reproduction locale
 
-Depuis la racine du dépôt, avec PowerShell et une installation de Blender 5.2.
+Depuis le dossier Station-Invaders, avec PowerShell et l’installation disponible sur Prophete.
 
 ```powershell
 $blender = 'C:\Program Files\Blender Foundation\Blender 5.2\blender.exe'
@@ -101,7 +101,7 @@ $blender = 'C:\Program Files\Blender Foundation\Blender 5.2\blender.exe'
 
 Ajouter `-- draft 2 5 10 11` au générateur pour les quatre aperçus de la reprise, `-- 2 5 10 11` pour les mêmes vues en pleine définition avec les modèles ou `-- export` pour reconstruire les seuls modèles. Le script réinitialise la scène dans le processus Blender. Les textures de finition sont calculées à graine fixe et empaquetées. Le .blend livré est autonome.
 
-La reconstruction lit [Pip_Guardian.blend](../Assets/Models/Characters/Pip/Pip_Guardian.blend) et les textures `T_Pip_Shell_Emission.png` et `T_Pip_Face_Emission.png` dans le sous-dossier `textures` du [modèle de Pip](../Assets/Models/Characters/Pip/). Ces sources restent intactes. Conserver également [la source des nuages](textures/Venus.png) avec les scripts. Le PNG source de la sphère inversée mesure 1 774 × 887 pixels. Son empreinte SHA-256 est `15e9cf8271dd1c0870eefff661955c1c2ef3a1a9431d0ed2add7287572b253a8`.
+La reconstruction lit [Pip_Guardian.blend](../Assets/Models/Characters/Pip/Pip_Guardian.blend) et les textures `T_Pip_Shell_Emission.png` et `T_Pip_Face_Emission.png` dans le sous-dossier `textures` du [modèle T-000810](../Assets/Models/Characters/Pip/). Ces sources restent intactes. Conserver également [la source des nuages](textures/Venus.png) avec les scripts. Le PNG source de la sphère inversée mesure 1 774 × 887 pixels. Son empreinte SHA-256 est `15e9cf8271dd1c0870eefff661955c1c2ef3a1a9431d0ed2add7287572b253a8`.
 
 <details>
 <summary>Texture Vénus · outil intégré ImageGen · prompt original</summary>

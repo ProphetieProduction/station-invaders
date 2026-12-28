@@ -1,0 +1,2023 @@
+{
+  "schema": "grok.level.blueprint/1",
+  "level": "station-invaders/tableau-02-coin-vie-cafe",
+  "note": "Proposition de blueprint modulaire du Tableau 2 de Station Invaders — à valider avant modélisation finale.",
+  "units": "m",
+  "axes": "z-up",
+  "grids": {
+    "macro": 1,
+    "travee": 4,
+    "sub": 0.25,
+    "micro": 0.01
+  },
+  "player": {
+    "name": "glue",
+    "size": 0.06,
+    "squeeze_min": 0.02,
+    "eye_height": 0.05,
+    "walkable_z": 0
+  },
+  "kits": [
+    "kit.catalogue.json"
+  ],
+  "tableau": {
+    "id": "tableau-02",
+    "titre": "Traverser le coin vie par la station à café",
+    "action": "Boire du café à la station H22 pour gagner le boost de vitesse et détourner le robot nettoyeur avec une flaque, puis atteindre la mini-serre refuge H23.",
+    "lieu": "Coin vie et station à café (travées T1–T2, côté −Y), x de −9,5 à −3,5 m, y de −6,5 à −1,5 m",
+    "quart": "2 · Pause café / cartes / sport",
+    "suite": "tableau-03 : de la mini-serre vers le labo Halden et le caisson R-12, avec nœud électrique",
+    "beats": [
+      {
+        "n": 1,
+        "nom": "Départ",
+        "pos": [
+          -9,
+          -1.8,
+          0.05
+        ],
+        "texte": "Depuis la plante en bocal du seuil, la glue découvre le coin vie baigné de la lumière dorée de Vénus."
+      },
+      {
+        "n": 2,
+        "nom": "Approche basse",
+        "pos": [
+          -8.5,
+          -4.5,
+          0.05
+        ],
+        "texte": "Elle s'aplatit sous la poignée IVA au sol (3,8 cm) et rejoint le pied du comptoir de la station à café."
+      },
+      {
+        "n": 3,
+        "nom": "Café et reflet RF2",
+        "pos": [
+          -8.8,
+          -5.55,
+          1.1
+        ],
+        "texte": "Sur le comptoir H22, la glue absorbe une goutte de café (+20 % volume, ×1,5 vitesse) et sursaute devant son reflet dans le gobelet inox RF2."
+      },
+      {
+        "n": 4,
+        "nom": "Danger lisible",
+        "pos": [
+          -7.4,
+          -4.5,
+          0.05
+        ],
+        "texte": "Le robot nettoyeur magnétique patrouille entre la table de carré et la mini-serre ; Pip pulse depuis sa niche vers H23."
+      },
+      {
+        "n": 5,
+        "nom": "Leurre ou traversée",
+        "pos": [
+          -6.75,
+          -4.7,
+          0.05
+        ],
+        "texte": "Voie maligne : poser une flaque de café côté Sud pour attirer le robot et glisser sous la poignée IVA Est (3,8 cm). Voie rapide : lancer par-dessus la table de carré sous boost café."
+      },
+      {
+        "n": 6,
+        "nom": "Refuge mini-serre",
+        "pos": [
+          -5,
+          -5.25,
+          0.05
+        ],
+        "texte": "Atteindre la mini-serre lumineuse H23 (îlot-refuge 2,5 m) avant le malaise hors bulle : le tableau est réussi."
+      },
+      {
+        "n": 7,
+        "nom": "Sortie",
+        "pos": [
+          -3.8,
+          -3.5,
+          0.05
+        ],
+        "texte": "Entre les deux racks Bromo, le labo Halden et la résonance de R-12 s'ouvrent vers +X : départ du tableau 3."
+      }
+    ]
+  },
+  "pieces": [
+    {
+      "id": "T2_floor_0_0",
+      "prefab": "SM_SI_Struct_Floor_Panel_1m_01",
+      "layer": "structural",
+      "pos": [
+        -9,
+        -6,
+        0
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "role": "sol modulaire du coin vie"
+    },
+    {
+      "id": "T2_floor_0_1",
+      "prefab": "SM_SI_Struct_Floor_Panel_1m_01",
+      "layer": "structural",
+      "pos": [
+        -9,
+        -5,
+        0
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "role": "sol modulaire du coin vie"
+    },
+    {
+      "id": "T2_floor_0_2",
+      "prefab": "SM_SI_Struct_Floor_Panel_1m_01",
+      "layer": "structural",
+      "pos": [
+        -9,
+        -4,
+        0
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "role": "sol modulaire du coin vie"
+    },
+    {
+      "id": "T2_floor_0_3",
+      "prefab": "SM_SI_Struct_Floor_Panel_1m_01",
+      "layer": "structural",
+      "pos": [
+        -9,
+        -3,
+        0
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "role": "sol modulaire du coin vie"
+    },
+    {
+      "id": "T2_floor_0_4",
+      "prefab": "SM_SI_Struct_Floor_Panel_1m_01",
+      "layer": "structural",
+      "pos": [
+        -9,
+        -2,
+        0
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "role": "sol modulaire du coin vie"
+    },
+    {
+      "id": "T2_floor_1_0",
+      "prefab": "SM_SI_Struct_Floor_Panel_1m_01",
+      "layer": "structural",
+      "pos": [
+        -8,
+        -6,
+        0
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "role": "sol modulaire du coin vie"
+    },
+    {
+      "id": "T2_floor_1_1",
+      "prefab": "SM_SI_Struct_Floor_Panel_1m_01",
+      "layer": "structural",
+      "pos": [
+        -8,
+        -5,
+        0
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "role": "sol modulaire du coin vie"
+    },
+    {
+      "id": "T2_floor_1_2",
+      "prefab": "SM_SI_Struct_Floor_Panel_1m_01",
+      "layer": "structural",
+      "pos": [
+        -8,
+        -4,
+        0
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "role": "sol modulaire du coin vie"
+    },
+    {
+      "id": "T2_floor_1_3",
+      "prefab": "SM_SI_Struct_Floor_Panel_1m_01",
+      "layer": "structural",
+      "pos": [
+        -8,
+        -3,
+        0
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "role": "sol modulaire du coin vie"
+    },
+    {
+      "id": "T2_floor_1_4",
+      "prefab": "SM_SI_Struct_Floor_Panel_1m_01",
+      "layer": "structural",
+      "pos": [
+        -8,
+        -2,
+        0
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "role": "sol modulaire du coin vie"
+    },
+    {
+      "id": "T2_floor_2_0",
+      "prefab": "SM_SI_Struct_Floor_Panel_1m_01",
+      "layer": "structural",
+      "pos": [
+        -7,
+        -6,
+        0
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "role": "sol modulaire du coin vie"
+    },
+    {
+      "id": "T2_floor_2_1",
+      "prefab": "SM_SI_Struct_Floor_Panel_1m_01",
+      "layer": "structural",
+      "pos": [
+        -7,
+        -5,
+        0
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "role": "sol modulaire du coin vie"
+    },
+    {
+      "id": "T2_floor_2_2",
+      "prefab": "SM_SI_Struct_Grate_Panel_1m_01",
+      "layer": "structural",
+      "pos": [
+        -7,
+        -4,
+        0
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "role": "caillebotis technique sous la table de carré"
+    },
+    {
+      "id": "T2_floor_2_3",
+      "prefab": "SM_SI_Struct_Grate_Panel_1m_01",
+      "layer": "structural",
+      "pos": [
+        -7,
+        -3,
+        0
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "role": "caillebotis technique sous la table de carré"
+    },
+    {
+      "id": "T2_floor_2_4",
+      "prefab": "SM_SI_Struct_Floor_Panel_1m_01",
+      "layer": "structural",
+      "pos": [
+        -7,
+        -2,
+        0
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "role": "sol modulaire du coin vie"
+    },
+    {
+      "id": "T2_floor_3_0",
+      "prefab": "SM_SI_Struct_Floor_Panel_1m_01",
+      "layer": "structural",
+      "pos": [
+        -6,
+        -6,
+        0
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "role": "sol modulaire du coin vie"
+    },
+    {
+      "id": "T2_floor_3_1",
+      "prefab": "SM_SI_Struct_Floor_Panel_1m_01",
+      "layer": "structural",
+      "pos": [
+        -6,
+        -5,
+        0
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "role": "sol modulaire du coin vie"
+    },
+    {
+      "id": "T2_floor_3_2",
+      "prefab": "SM_SI_Struct_Grate_Panel_1m_01",
+      "layer": "structural",
+      "pos": [
+        -6,
+        -4,
+        0
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "role": "caillebotis technique sous la table de carré"
+    },
+    {
+      "id": "T2_floor_3_3",
+      "prefab": "SM_SI_Struct_Grate_Panel_1m_01",
+      "layer": "structural",
+      "pos": [
+        -6,
+        -3,
+        0
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "role": "caillebotis technique sous la table de carré"
+    },
+    {
+      "id": "T2_floor_3_4",
+      "prefab": "SM_SI_Struct_Floor_Panel_1m_01",
+      "layer": "structural",
+      "pos": [
+        -6,
+        -2,
+        0
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "role": "sol modulaire du coin vie"
+    },
+    {
+      "id": "T2_floor_4_0",
+      "prefab": "SM_SI_Struct_Floor_Panel_1m_01",
+      "layer": "structural",
+      "pos": [
+        -5,
+        -6,
+        0
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "role": "sol modulaire du coin vie"
+    },
+    {
+      "id": "T2_floor_4_1",
+      "prefab": "SM_SI_Struct_Floor_Panel_1m_01",
+      "layer": "structural",
+      "pos": [
+        -5,
+        -5,
+        0
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "role": "sol modulaire du coin vie"
+    },
+    {
+      "id": "T2_floor_4_2",
+      "prefab": "SM_SI_Struct_Floor_Panel_1m_01",
+      "layer": "structural",
+      "pos": [
+        -5,
+        -4,
+        0
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "role": "sol modulaire du coin vie"
+    },
+    {
+      "id": "T2_floor_4_3",
+      "prefab": "SM_SI_Struct_Floor_Panel_1m_01",
+      "layer": "structural",
+      "pos": [
+        -5,
+        -3,
+        0
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "role": "sol modulaire du coin vie"
+    },
+    {
+      "id": "T2_floor_4_4",
+      "prefab": "SM_SI_Struct_Floor_Panel_1m_01",
+      "layer": "structural",
+      "pos": [
+        -5,
+        -2,
+        0
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "role": "sol modulaire du coin vie"
+    },
+    {
+      "id": "T2_floor_5_0",
+      "prefab": "SM_SI_Struct_Floor_Panel_1m_01",
+      "layer": "structural",
+      "pos": [
+        -4,
+        -6,
+        0
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "role": "sol modulaire du coin vie"
+    },
+    {
+      "id": "T2_floor_5_1",
+      "prefab": "SM_SI_Struct_Floor_Panel_1m_01",
+      "layer": "structural",
+      "pos": [
+        -4,
+        -5,
+        0
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "role": "sol modulaire du coin vie"
+    },
+    {
+      "id": "T2_floor_5_2",
+      "prefab": "SM_SI_Struct_Floor_Panel_1m_01",
+      "layer": "structural",
+      "pos": [
+        -4,
+        -4,
+        0
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "role": "sol modulaire du coin vie"
+    },
+    {
+      "id": "T2_floor_5_3",
+      "prefab": "SM_SI_Struct_Floor_Panel_1m_01",
+      "layer": "structural",
+      "pos": [
+        -4,
+        -3,
+        0
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "role": "sol modulaire du coin vie"
+    },
+    {
+      "id": "T2_floor_5_4",
+      "prefab": "SM_SI_Struct_Floor_Panel_1m_01",
+      "layer": "structural",
+      "pos": [
+        -4,
+        -2,
+        0
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "role": "sol modulaire du coin vie"
+    },
+    {
+      "id": "T2_bulkhead_0_0",
+      "prefab": "SM_SI_Struct_Bulkhead_Panel_1m_01",
+      "layer": "structural",
+      "pos": [
+        -9,
+        -6,
+        0
+      ],
+      "rot": [
+        0,
+        0,
+        90
+      ],
+      "role": "cloison côté −Y du coin vie"
+    },
+    {
+      "id": "T2_bulkhead_0_1",
+      "prefab": "SM_SI_Struct_Bulkhead_Panel_1m_01",
+      "layer": "structural",
+      "pos": [
+        -9,
+        -6,
+        1
+      ],
+      "rot": [
+        0,
+        0,
+        90
+      ],
+      "role": "cloison côté −Y du coin vie"
+    },
+    {
+      "id": "T2_bulkhead_0_2",
+      "prefab": "SM_SI_Struct_Bulkhead_Panel_1m_01",
+      "layer": "structural",
+      "pos": [
+        -9,
+        -6,
+        2
+      ],
+      "rot": [
+        0,
+        0,
+        90
+      ],
+      "role": "cloison côté −Y du coin vie"
+    },
+    {
+      "id": "T2_bulkhead_0_3",
+      "prefab": "SM_SI_Struct_Bulkhead_Panel_1m_01",
+      "layer": "structural",
+      "pos": [
+        -9,
+        -6,
+        3
+      ],
+      "rot": [
+        0,
+        0,
+        90
+      ],
+      "role": "cloison côté −Y du coin vie"
+    },
+    {
+      "id": "T2_bulkhead_1_0",
+      "prefab": "SM_SI_Struct_Bulkhead_Panel_1m_01",
+      "layer": "structural",
+      "pos": [
+        -8,
+        -6,
+        0
+      ],
+      "rot": [
+        0,
+        0,
+        90
+      ],
+      "role": "cloison côté −Y du coin vie"
+    },
+    {
+      "id": "T2_bulkhead_1_1",
+      "prefab": "SM_SI_Struct_Bulkhead_Panel_1m_01",
+      "layer": "structural",
+      "pos": [
+        -8,
+        -6,
+        1
+      ],
+      "rot": [
+        0,
+        0,
+        90
+      ],
+      "role": "cloison côté −Y du coin vie"
+    },
+    {
+      "id": "T2_bulkhead_1_2",
+      "prefab": "SM_SI_Struct_Bulkhead_Panel_1m_01",
+      "layer": "structural",
+      "pos": [
+        -8,
+        -6,
+        2
+      ],
+      "rot": [
+        0,
+        0,
+        90
+      ],
+      "role": "cloison côté −Y du coin vie"
+    },
+    {
+      "id": "T2_bulkhead_1_3",
+      "prefab": "SM_SI_Struct_Bulkhead_Panel_1m_01",
+      "layer": "structural",
+      "pos": [
+        -8,
+        -6,
+        3
+      ],
+      "rot": [
+        0,
+        0,
+        90
+      ],
+      "role": "cloison côté −Y du coin vie"
+    },
+    {
+      "id": "T2_bulkhead_2_0",
+      "prefab": "SM_SI_Struct_Bulkhead_Panel_1m_01",
+      "layer": "structural",
+      "pos": [
+        -7,
+        -6,
+        0
+      ],
+      "rot": [
+        0,
+        0,
+        90
+      ],
+      "role": "cloison côté −Y du coin vie"
+    },
+    {
+      "id": "T2_bulkhead_2_1",
+      "prefab": "SM_SI_Struct_Bulkhead_Panel_1m_01",
+      "layer": "structural",
+      "pos": [
+        -7,
+        -6,
+        1
+      ],
+      "rot": [
+        0,
+        0,
+        90
+      ],
+      "role": "cloison côté −Y du coin vie"
+    },
+    {
+      "id": "T2_bulkhead_2_2",
+      "prefab": "SM_SI_Struct_Bulkhead_Panel_1m_01",
+      "layer": "structural",
+      "pos": [
+        -7,
+        -6,
+        2
+      ],
+      "rot": [
+        0,
+        0,
+        90
+      ],
+      "role": "cloison côté −Y du coin vie"
+    },
+    {
+      "id": "T2_bulkhead_2_3",
+      "prefab": "SM_SI_Struct_Bulkhead_Panel_1m_01",
+      "layer": "structural",
+      "pos": [
+        -7,
+        -6,
+        3
+      ],
+      "rot": [
+        0,
+        0,
+        90
+      ],
+      "role": "cloison côté −Y du coin vie"
+    },
+    {
+      "id": "T2_bulkhead_3_0",
+      "prefab": "SM_SI_Struct_Bulkhead_Panel_1m_01",
+      "layer": "structural",
+      "pos": [
+        -6,
+        -6,
+        0
+      ],
+      "rot": [
+        0,
+        0,
+        90
+      ],
+      "role": "cloison côté −Y du coin vie"
+    },
+    {
+      "id": "T2_bulkhead_3_1",
+      "prefab": "SM_SI_Struct_Bulkhead_Panel_1m_01",
+      "layer": "structural",
+      "pos": [
+        -6,
+        -6,
+        1
+      ],
+      "rot": [
+        0,
+        0,
+        90
+      ],
+      "role": "cloison côté −Y du coin vie"
+    },
+    {
+      "id": "T2_bulkhead_3_2",
+      "prefab": "SM_SI_Struct_Bulkhead_Panel_1m_01",
+      "layer": "structural",
+      "pos": [
+        -6,
+        -6,
+        2
+      ],
+      "rot": [
+        0,
+        0,
+        90
+      ],
+      "role": "cloison côté −Y du coin vie"
+    },
+    {
+      "id": "T2_bulkhead_3_3",
+      "prefab": "SM_SI_Struct_Bulkhead_Panel_1m_01",
+      "layer": "structural",
+      "pos": [
+        -6,
+        -6,
+        3
+      ],
+      "rot": [
+        0,
+        0,
+        90
+      ],
+      "role": "cloison côté −Y du coin vie"
+    },
+    {
+      "id": "T2_bulkhead_4_0",
+      "prefab": "SM_SI_Struct_Bulkhead_Panel_1m_01",
+      "layer": "structural",
+      "pos": [
+        -5,
+        -6,
+        0
+      ],
+      "rot": [
+        0,
+        0,
+        90
+      ],
+      "role": "cloison côté −Y du coin vie"
+    },
+    {
+      "id": "T2_bulkhead_4_1",
+      "prefab": "SM_SI_Struct_Bulkhead_Panel_1m_01",
+      "layer": "structural",
+      "pos": [
+        -5,
+        -6,
+        1
+      ],
+      "rot": [
+        0,
+        0,
+        90
+      ],
+      "role": "cloison côté −Y du coin vie"
+    },
+    {
+      "id": "T2_bulkhead_4_2",
+      "prefab": "SM_SI_Struct_Bulkhead_Panel_1m_01",
+      "layer": "structural",
+      "pos": [
+        -5,
+        -6,
+        2
+      ],
+      "rot": [
+        0,
+        0,
+        90
+      ],
+      "role": "cloison côté −Y du coin vie"
+    },
+    {
+      "id": "T2_bulkhead_4_3",
+      "prefab": "SM_SI_Struct_Bulkhead_Panel_1m_01",
+      "layer": "structural",
+      "pos": [
+        -5,
+        -6,
+        3
+      ],
+      "rot": [
+        0,
+        0,
+        90
+      ],
+      "role": "cloison côté −Y du coin vie"
+    },
+    {
+      "id": "T2_bulkhead_5_0",
+      "prefab": "SM_SI_Struct_Bulkhead_Panel_1m_01",
+      "layer": "structural",
+      "pos": [
+        -4,
+        -6,
+        0
+      ],
+      "rot": [
+        0,
+        0,
+        90
+      ],
+      "role": "cloison côté −Y du coin vie"
+    },
+    {
+      "id": "T2_bulkhead_5_1",
+      "prefab": "SM_SI_Struct_Bulkhead_Panel_1m_01",
+      "layer": "structural",
+      "pos": [
+        -4,
+        -6,
+        1
+      ],
+      "rot": [
+        0,
+        0,
+        90
+      ],
+      "role": "cloison côté −Y du coin vie"
+    },
+    {
+      "id": "T2_bulkhead_5_2",
+      "prefab": "SM_SI_Struct_Bulkhead_Panel_1m_01",
+      "layer": "structural",
+      "pos": [
+        -4,
+        -6,
+        2
+      ],
+      "rot": [
+        0,
+        0,
+        90
+      ],
+      "role": "cloison côté −Y du coin vie"
+    },
+    {
+      "id": "T2_bulkhead_5_3",
+      "prefab": "SM_SI_Struct_Bulkhead_Panel_1m_01",
+      "layer": "structural",
+      "pos": [
+        -4,
+        -6,
+        3
+      ],
+      "rot": [
+        0,
+        0,
+        90
+      ],
+      "role": "cloison côté −Y du coin vie"
+    },
+    {
+      "id": "T2_panel_wood_0",
+      "prefab": "SM_SI_Archi_Wall_Panel_Wood_01",
+      "layer": "architectural",
+      "pos": [
+        -8.5,
+        -5.94,
+        1.5
+      ],
+      "rot": [
+        -90,
+        0,
+        0
+      ],
+      "off_grid": true,
+      "role": "panneau bois clair en applique sur la cloison du coin vie"
+    },
+    {
+      "id": "T2_panel_quilt_0",
+      "prefab": "SM_SI_Archi_Wall_Panel_Quilted_01",
+      "layer": "architectural",
+      "pos": [
+        -8.5,
+        -5.94,
+        2.5
+      ],
+      "rot": [
+        -90,
+        0,
+        0
+      ],
+      "off_grid": true,
+      "role": "panneau capitonné acoustique en applique"
+    },
+    {
+      "id": "T2_cable_tray_0",
+      "prefab": "SM_SI_Archi_Cable_Tray_1m_01",
+      "layer": "architectural",
+      "pos": [
+        -8.5,
+        -5.94,
+        3.15
+      ],
+      "rot": [
+        -90,
+        0,
+        0
+      ],
+      "off_grid": true,
+      "role": "chemin de câbles haut au-dessus du coin vie"
+    },
+    {
+      "id": "T2_panel_wood_1",
+      "prefab": "SM_SI_Archi_Wall_Panel_Wood_01",
+      "layer": "architectural",
+      "pos": [
+        -7.5,
+        -5.94,
+        1.5
+      ],
+      "rot": [
+        -90,
+        0,
+        0
+      ],
+      "off_grid": true,
+      "role": "panneau bois clair en applique sur la cloison du coin vie"
+    },
+    {
+      "id": "T2_panel_quilt_1",
+      "prefab": "SM_SI_Archi_Wall_Panel_Quilted_01",
+      "layer": "architectural",
+      "pos": [
+        -7.5,
+        -5.94,
+        2.5
+      ],
+      "rot": [
+        -90,
+        0,
+        0
+      ],
+      "off_grid": true,
+      "role": "panneau capitonné acoustique en applique"
+    },
+    {
+      "id": "T2_cable_tray_1",
+      "prefab": "SM_SI_Archi_Cable_Tray_1m_01",
+      "layer": "architectural",
+      "pos": [
+        -7.5,
+        -5.94,
+        3.15
+      ],
+      "rot": [
+        -90,
+        0,
+        0
+      ],
+      "off_grid": true,
+      "role": "chemin de câbles haut au-dessus du coin vie"
+    },
+    {
+      "id": "T2_panel_wood_2",
+      "prefab": "SM_SI_Archi_Wall_Panel_Wood_01",
+      "layer": "architectural",
+      "pos": [
+        -6.5,
+        -5.94,
+        1.5
+      ],
+      "rot": [
+        -90,
+        0,
+        0
+      ],
+      "off_grid": true,
+      "role": "panneau bois clair en applique sur la cloison du coin vie"
+    },
+    {
+      "id": "T2_panel_quilt_2",
+      "prefab": "SM_SI_Archi_Wall_Panel_Quilted_01",
+      "layer": "architectural",
+      "pos": [
+        -6.5,
+        -5.94,
+        2.5
+      ],
+      "rot": [
+        -90,
+        0,
+        0
+      ],
+      "off_grid": true,
+      "role": "panneau capitonné acoustique en applique"
+    },
+    {
+      "id": "T2_cable_tray_2",
+      "prefab": "SM_SI_Archi_Cable_Tray_1m_01",
+      "layer": "architectural",
+      "pos": [
+        -6.5,
+        -5.94,
+        3.15
+      ],
+      "rot": [
+        -90,
+        0,
+        0
+      ],
+      "off_grid": true,
+      "role": "chemin de câbles haut au-dessus du coin vie"
+    },
+    {
+      "id": "T2_panel_wood_3",
+      "prefab": "SM_SI_Archi_Wall_Panel_Wood_01",
+      "layer": "architectural",
+      "pos": [
+        -5.5,
+        -5.94,
+        1.5
+      ],
+      "rot": [
+        -90,
+        0,
+        0
+      ],
+      "off_grid": true,
+      "role": "panneau bois clair en applique sur la cloison du coin vie"
+    },
+    {
+      "id": "T2_panel_quilt_3",
+      "prefab": "SM_SI_Archi_Wall_Panel_Quilted_01",
+      "layer": "architectural",
+      "pos": [
+        -5.5,
+        -5.94,
+        2.5
+      ],
+      "rot": [
+        -90,
+        0,
+        0
+      ],
+      "off_grid": true,
+      "role": "panneau capitonné acoustique en applique"
+    },
+    {
+      "id": "T2_cable_tray_3",
+      "prefab": "SM_SI_Archi_Cable_Tray_1m_01",
+      "layer": "architectural",
+      "pos": [
+        -5.5,
+        -5.94,
+        3.15
+      ],
+      "rot": [
+        -90,
+        0,
+        0
+      ],
+      "off_grid": true,
+      "role": "chemin de câbles haut au-dessus du coin vie"
+    },
+    {
+      "id": "T2_galley_counter",
+      "prefab": "SM_SI_Archi_Galley_Counter_01",
+      "layer": "architectural",
+      "pos": [
+        -8.5,
+        -5.5,
+        0
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "role": "comptoir de la station à café, plateau à 0,90 m",
+      "sockets": {
+        "SK_dress_top": "T2_coffee_dispenser.SK_dress_base"
+      }
+    },
+    {
+      "id": "T2_crew_table",
+      "prefab": "SM_SI_Archi_Crew_Table_01",
+      "layer": "architectural",
+      "pos": [
+        -6.75,
+        -3.5,
+        0
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "role": "table de carré centrale, plateau à 0,75 m"
+    },
+    {
+      "id": "T2_mini_greenhouse",
+      "prefab": "SM_SI_Archi_MiniGreenhouse_01",
+      "layer": "architectural",
+      "pos": [
+        -5,
+        -5.25,
+        0
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "role": "mini-serre lumineuse, grand refuge biologique (bord supérieur H23 à 1,40 m)",
+      "sockets": {
+        "SK_dress_top": "T2_lamp_greenhouse.SK_dress_base"
+      }
+    },
+    {
+      "id": "T2_rack_bromo_E",
+      "prefab": "SM_SI_Archi_Rack_Bromo_01",
+      "layer": "architectural",
+      "pos": [
+        -4,
+        -5.25,
+        0
+      ],
+      "rot": [
+        0,
+        0,
+        90
+      ],
+      "role": "rack Bromo encadrant la sortie vers le labo Halden côté −Y"
+    },
+    {
+      "id": "T2_rack_bromo_N",
+      "prefab": "SM_SI_Archi_Rack_Bromo_01",
+      "layer": "architectural",
+      "pos": [
+        -4.25,
+        -2,
+        0
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "role": "rack Bromo encadrant la sortie vers le labo Halden côté +Y"
+    },
+    {
+      "id": "T2_rail_floor_W",
+      "prefab": "SM_SI_Archi_Handrail_IVA_50cm_01",
+      "layer": "architectural",
+      "pos": [
+        -8.5,
+        -4.5,
+        0
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "role": "poignée IVA au sol devant le comptoir café : passage aplati de 3,8 cm"
+    },
+    {
+      "id": "T2_rail_floor_E",
+      "prefab": "SM_SI_Archi_Handrail_IVA_50cm_01",
+      "layer": "architectural",
+      "pos": [
+        -5.75,
+        -4.75,
+        0
+      ],
+      "rot": [
+        0,
+        0,
+        90
+      ],
+      "role": "poignée IVA au sol devant la mini-serre : cachette aplatie de 3,8 cm hors patrouille"
+    },
+    {
+      "id": "T2_rail_counter_climb",
+      "prefab": "SM_SI_Archi_Handrail_IVA_25cm_01",
+      "layer": "architectural",
+      "pos": [
+        -8.5,
+        -5.15,
+        0.5
+      ],
+      "rot": [
+        0,
+        -90,
+        -90
+      ],
+      "off_grid": true,
+      "role": "poignée IVA verticale sur le flanc du comptoir pour grimper vers H22"
+    },
+    {
+      "id": "T2_rail_greenhouse_climb",
+      "prefab": "SM_SI_Archi_Handrail_IVA_25cm_01",
+      "layer": "architectural",
+      "pos": [
+        -5,
+        -4.95,
+        0.75
+      ],
+      "rot": [
+        0,
+        -90,
+        -90
+      ],
+      "off_grid": true,
+      "role": "poignée IVA verticale sur le piètement de la mini-serre vers le rebord H23"
+    },
+    {
+      "id": "T2_bioplant_entry",
+      "prefab": "SM_SI_Dress_BioPlant_Jar_01",
+      "layer": "dressing",
+      "pos": [
+        -9,
+        -1.8,
+        0
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "role": "plante en bocal au départ du coin vie : refuge biologique de rappel (rayon 1 m)"
+    },
+    {
+      "id": "T2_lamp_entry",
+      "prefab": "SM_SI_Dress_Indicator_Lamp_01",
+      "layer": "dressing",
+      "pos": [
+        -9,
+        -1.8,
+        0.32
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "role": "voyant vert-chaud du refuge de départ"
+    },
+    {
+      "id": "T2_crate_entry",
+      "prefab": "SM_SI_Dress_HaldenCrate_01",
+      "layer": "dressing",
+      "pos": [
+        -8.5,
+        -2.3,
+        0
+      ],
+      "rot": [
+        0,
+        0,
+        90
+      ],
+      "role": "caisse Halden d'approvisionnement en bordure de l'entrée"
+    },
+    {
+      "id": "T2_coffee_dispenser",
+      "prefab": "SM_SI_Dress_Coffee_Dispenser_01",
+      "layer": "dressing",
+      "pos": [
+        -8.8,
+        -5.55,
+        0.9
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "role": "distributeur de café capillaire (point d'absorption H22 à z = 1,10 m)"
+    },
+    {
+      "id": "T2_lamp_coffee",
+      "prefab": "SM_SI_Dress_Indicator_Lamp_01",
+      "layer": "dressing",
+      "pos": [
+        -8.8,
+        -5.55,
+        1.22
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "role": "voyant ambré indiquant la station à café chaude"
+    },
+    {
+      "id": "T2_coffee_cup_RF2",
+      "prefab": "SM_SI_Dress_Coffee_Cup_RF2_01",
+      "layer": "dressing",
+      "pos": [
+        -8.2,
+        -5.45,
+        0.9
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "role": "gobelet inox capillaire RF2 sur le comptoir : gag du reflet"
+    },
+    {
+      "id": "T2_puddle_counter",
+      "prefab": "SM_SI_Dress_Coffee_Puddle_01",
+      "layer": "dressing",
+      "pos": [
+        -8.44,
+        -5.3,
+        0.9
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "role": "goutte et flaque de café tiède sur le comptoir, prête à être absorbée"
+    },
+    {
+      "id": "T2_bench_S",
+      "prefab": "SM_SI_Dress_Crew_Bench_01",
+      "layer": "dressing",
+      "pos": [
+        -6.75,
+        -4.2,
+        0
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "role": "banquette Sud du coin vie"
+    },
+    {
+      "id": "T2_bench_N",
+      "prefab": "SM_SI_Dress_Crew_Bench_01",
+      "layer": "dressing",
+      "pos": [
+        -6.75,
+        -2.8,
+        0
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "role": "banquette Nord du coin vie"
+    },
+    {
+      "id": "T2_coffee_cup_table",
+      "prefab": "SM_SI_Dress_Coffee_Cup_RF2_01",
+      "layer": "dressing",
+      "pos": [
+        -6.45,
+        -3.45,
+        0.75
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "role": "gobelet inox posé sur la table de carré"
+    },
+    {
+      "id": "T2_puddle_decoy",
+      "prefab": "SM_SI_Dress_Coffee_Puddle_01",
+      "layer": "dressing",
+      "pos": [
+        -6.75,
+        -4.7,
+        0
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "role": "flaque de café au sol (leurre attirant le robot nettoyeur hors du passage vers la mini-serre)"
+    },
+    {
+      "id": "T2_lamp_greenhouse",
+      "prefab": "SM_SI_Dress_Indicator_Lamp_01",
+      "layer": "dressing",
+      "pos": [
+        -5,
+        -5.25,
+        1.4
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "role": "voyant vert doux du grand refuge de la mini-serre"
+    },
+    {
+      "id": "T2_pip_niche",
+      "prefab": "SM_SI_Dress_Pip_Niche_01",
+      "layer": "dressing",
+      "pos": [
+        -7,
+        -5.9,
+        2.25
+      ],
+      "rot": [
+        -90,
+        0,
+        0
+      ],
+      "role": "niche murale de Pip (Guardian CP-04) dominant le coin vie"
+    },
+    {
+      "id": "T2_strap_W",
+      "prefab": "SM_SI_Dress_Strap_01",
+      "layer": "dressing",
+      "pos": [
+        -8.5,
+        -5.9,
+        2.2
+      ],
+      "rot": [
+        -90,
+        0,
+        0
+      ],
+      "role": "sangle de maintien sur panneau capitonné"
+    },
+    {
+      "id": "T2_strap_E",
+      "prefab": "SM_SI_Dress_Strap_01",
+      "layer": "dressing",
+      "pos": [
+        -5.5,
+        -5.9,
+        2.2
+      ],
+      "rot": [
+        -90,
+        0,
+        0
+      ],
+      "role": "sangle de maintien près de la mini-serre"
+    },
+    {
+      "id": "T2_cable_loop",
+      "prefab": "SM_SI_Dress_Cable_Loop_01",
+      "layer": "dressing",
+      "pos": [
+        -6.5,
+        -5.9,
+        3.04
+      ],
+      "rot": [
+        -90,
+        0,
+        0
+      ],
+      "role": "boucle de câble sous le chemin de câbles"
+    }
+  ],
+  "annotations": {
+    "passages": [
+      {
+        "id": "entree_coin_vie",
+        "mode": "walk",
+        "center": [
+          -8.9,
+          -2.5,
+          0.03
+        ],
+        "axis": [
+          0,
+          -1,
+          0
+        ],
+        "between": [
+          "T2_bioplant_entry",
+          "T2_crate_entry"
+        ],
+        "clearance": 0.45,
+        "note": "passage libre depuis le refuge du seuil vers le coin vie"
+      },
+      {
+        "id": "sous_poignee_W",
+        "mode": "squeeze",
+        "center": [
+          -8.5,
+          -4.5,
+          0.02
+        ],
+        "axis": [
+          0,
+          -1,
+          0
+        ],
+        "between": [
+          "T2_rail_floor_W",
+          "T2_floor_0_1"
+        ],
+        "clearance": 0.038,
+        "note": "dégagement réel 3,8 cm sous la poignée IVA devant le comptoir"
+      },
+      {
+        "id": "montee_comptoir_H22",
+        "mode": "walk",
+        "center": [
+          -8.5,
+          -5.12,
+          0.5
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "between": [
+          "T2_galley_counter",
+          "T2_rail_counter_climb"
+        ],
+        "clearance": 0.25,
+        "note": "montée le long de la poignée verticale vers le plateau café H22"
+      },
+      {
+        "id": "couloir_sud_table",
+        "mode": "walk",
+        "center": [
+          -6.75,
+          -4.7,
+          0.03
+        ],
+        "axis": [
+          1,
+          0,
+          0
+        ],
+        "between": [
+          "T2_bench_S",
+          "T2_galley_counter"
+        ],
+        "clearance": 0.9,
+        "note": "couloir Sud sous la banquette, zone de pose de la flaque-leurre"
+      },
+      {
+        "id": "sous_poignee_E",
+        "mode": "squeeze",
+        "center": [
+          -5.75,
+          -4.75,
+          0.02
+        ],
+        "axis": [
+          1,
+          0,
+          0
+        ],
+        "between": [
+          "T2_rail_floor_E",
+          "T2_floor_3_1"
+        ],
+        "clearance": 0.038,
+        "note": "dégagement réel 3,8 cm sous la poignée IVA devant la mini-serre"
+      },
+      {
+        "id": "couloir_central_patrouille",
+        "mode": "walk",
+        "center": [
+          -5.5,
+          -3.5,
+          0.03
+        ],
+        "axis": [
+          1,
+          0,
+          0
+        ],
+        "between": [
+          "T2_crew_table",
+          "T2_rack_bromo_N"
+        ],
+        "clearance": 1.1,
+        "note": "travée balayée par le robot nettoyeur magnétique"
+      },
+      {
+        "id": "sortie_halden",
+        "mode": "walk",
+        "center": [
+          -3.9,
+          -3.5,
+          0.03
+        ],
+        "axis": [
+          1,
+          0,
+          0
+        ],
+        "between": [
+          "T2_rack_bromo_E",
+          "T2_rack_bromo_N"
+        ],
+        "clearance": 2.2,
+        "note": "ouverture vers le labo Halden (+X), départ du tableau 3"
+      }
+    ],
+    "glue_paths": [
+      {
+        "id": "voie_cafe_leurre",
+        "from": "T2_bioplant_entry",
+        "to": "T2_mini_greenhouse",
+        "type": "crawl+squeeze+coffee",
+        "via": [
+          "T2_rail_floor_W",
+          "T2_galley_counter",
+          "T2_coffee_dispenser",
+          "T2_puddle_decoy",
+          "T2_rail_floor_E"
+        ],
+        "points": [
+          [
+            -9,
+            -1.8,
+            0
+          ],
+          [
+            -8.9,
+            -3.4,
+            0
+          ],
+          [
+            -8.5,
+            -4.5,
+            0
+          ],
+          [
+            -8.5,
+            -5.12,
+            0.9
+          ],
+          [
+            -8.8,
+            -5.55,
+            1.1
+          ],
+          [
+            -8.2,
+            -5.45,
+            0.9
+          ],
+          [
+            -7.5,
+            -4.7,
+            0
+          ],
+          [
+            -6.75,
+            -4.7,
+            0
+          ],
+          [
+            -5.75,
+            -4.75,
+            0
+          ],
+          [
+            -5,
+            -4.9,
+            0
+          ]
+        ]
+      },
+      {
+        "id": "voie_rapide_table",
+        "from": "T2_bioplant_entry",
+        "to": "T2_mini_greenhouse",
+        "type": "coffee+launch",
+        "via": [
+          "T2_galley_counter",
+          "T2_crew_table"
+        ],
+        "points": [
+          [
+            -9,
+            -1.8,
+            0
+          ],
+          [
+            -8.5,
+            -4.5,
+            0
+          ],
+          [
+            -8.8,
+            -5.55,
+            1.1
+          ],
+          [
+            -7.4,
+            -3.5,
+            0.75
+          ],
+          [
+            -6.1,
+            -3.5,
+            0.75
+          ],
+          [
+            -5,
+            -4.9,
+            0
+          ]
+        ]
+      },
+      {
+        "id": "voie_nord_contour",
+        "from": "T2_bioplant_entry",
+        "to": "T2_mini_greenhouse",
+        "type": "crawl",
+        "via": [
+          "T2_bench_N",
+          "T2_rack_bromo_N"
+        ],
+        "points": [
+          [
+            -9,
+            -1.8,
+            0
+          ],
+          [
+            -7.8,
+            -2.2,
+            0
+          ],
+          [
+            -6.75,
+            -2.3,
+            0
+          ],
+          [
+            -5.1,
+            -2.6,
+            0
+          ],
+          [
+            -5,
+            -4.8,
+            0
+          ]
+        ]
+      }
+    ],
+    "launch_lines": [
+      {
+        "id": "comptoir_vers_table",
+        "from": [
+          -8.1,
+          -5.15,
+          0.93
+        ],
+        "to": [
+          -7.2,
+          -3.7,
+          0.78
+        ],
+        "speed": 2.2,
+        "note": "lancer depuis le comptoir café H22 vers la table de carré sous boost café"
+      },
+      {
+        "id": "table_vers_serre",
+        "from": [
+          -6.15,
+          -3.7,
+          0.78
+        ],
+        "to": [
+          -5,
+          -4.95,
+          1.4
+        ],
+        "speed": 2.6,
+        "note": "lancer par-dessus la patrouille du robot directement vers le rebord H23 de la mini-serre"
+      }
+    ],
+    "bio_refuges": [
+      {
+        "id": "plante_depart",
+        "piece": "T2_bioplant_entry",
+        "pos": [
+          -9,
+          -1.8,
+          0.16
+        ],
+        "radius": 1,
+        "source": "plante en bocal",
+        "note": "refuge de départ en continuité du Tableau 1"
+      },
+      {
+        "id": "mini_serre_coin_vie",
+        "piece": "T2_mini_greenhouse",
+        "pos": [
+          -5,
+          -5.25,
+          0.7
+        ],
+        "radius": 2.5,
+        "source": "mini-serre lumineuse",
+        "note": "grand îlot-refuge permanent ; but du Tableau 2 (H23)"
+      }
+    ],
+    "cleaner_patrols": [
+      {
+        "id": "patrouille_coin_vie",
+        "actor": "cleaner_bot",
+        "surface": "sol",
+        "quart": "2",
+        "points": [
+          [
+            -5.5,
+            -2.2,
+            0
+          ],
+          [
+            -5.5,
+            -4.2,
+            0
+          ]
+        ],
+        "speed": 0.25,
+        "pause_s": 1.5,
+        "sense_radius": 0.8,
+        "note": "coupe la travée entre la table de carré et la mini-serre ; attiré par la flaque-leurre T2_puddle_decoy (-6,75 ; -4,70)"
+      }
+    ],
+    "pip_cues": [
+      {
+        "id": "pip_niche_coin_vie",
+        "piece": "T2_pip_niche",
+        "pos": [
+          -7,
+          -5.84,
+          2.25
+        ],
+        "cue": "pulse doré orienté vers la mini-serre H23 dès que la glue atteint le comptoir café H22",
+        "bio_bubble": false
+      }
+    ],
+    "sight_lines": [
+      {
+        "id": "vue_depart_cafe",
+        "from": [
+          -9,
+          -1.8,
+          0.05
+        ],
+        "to": [
+          -8.8,
+          -5.55,
+          1.1
+        ],
+        "note": "depuis le départ, le voyant ambré de la station à café est lisible"
+      },
+      {
+        "id": "vue_cafe_serre",
+        "from": [
+          -8.8,
+          -5.55,
+          1.15
+        ],
+        "to": [
+          -5,
+          -5.25,
+          1.4
+        ],
+        "note": "depuis H22, la lueur vert-chaud de la mini-serre H23 et la patrouille du robot sont lisibles d'un seul regard"
+      }
+    ]
+  },
+  "budgets": {
+    "tris_total": 150000,
+    "materials": 12,
+    "draw_calls": 150
+  },
+  "sources": [
+    "Docs/station-invaders-level-design.md (v3 finale)",
+    "Docs/methode-level-design-modulaire.md",
+    "NASA ISS International Standard Payload Rack (ISPR) — 2,00 x 1,05 x 0,86 m",
+    "NASA ISS Advanced Plant Habitat (APH, EXPRESS Rack)",
+    "ISS Node 1 Unity Galley & Zvezda crew dining table",
+    "NASA Capillary Beverage Cup (~12 cm)"
+  ],
+  "gates": {
+    "recherche": {
+      "status": "pending",
+      "note": "dossier de références spatiales (ISS Galley, APH, ISPR, tasse capillaire) préparé ; validation Steve attendue"
+    },
+    "blueprint": {
+      "status": "pending",
+      "note": "blueprint modulaire du Tableau 2 proposé ; validation Steve attendue avant modélisation finale"
+    },
+    "fiches_kit": {
+      "status": "pending",
+      "note": "catalogue des 22 pièces (15 réutilisées + 7 nouvelles) proposé ; fiches artistiques à produire"
+    }
+  }
+}

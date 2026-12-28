@@ -1,6 +1,6 @@
-# Chimie de la glue — café et électricité
+# Chimie de la glue — café et électricité (T-000820)
 
-Station Invaders · scripts dans `Unity/Assets/Scripts/Chemistry/`.
+Station Invaders · PICO Space Program · scripts dans `Unity/Assets/Scripts/Chemistry/`.
 Source de conception : `Docs/station-invaders-level-design.md` v3, sections 9.5 et 9.6 (fait foi).
 
 ## Café
@@ -16,7 +16,7 @@ Valeurs publiques sur `GlueChemistry` : `Coffee01`, `Boost01`, `VolumeScale`, `S
 
 ### Interface publique des flaques
 
-Les autres systèmes, dont le robot nettoyeur magnétique, lisent seulement la liste des flaques :
+Les autres systèmes, dont le robot nettoyeur magnétique (T-000821), lisent seulement la liste des flaques :
 
 - `ICoffeePuddle` : `Position`, `SurfaceNormal`, `Radius`, `Amount01`, `IsActive`, `Transform`, `Contains(point)`, `Clean()`.
 - `CoffeePuddleRegistry.ActivePuddles` : liste en lecture seule, la plus ancienne d'abord.
@@ -35,7 +35,7 @@ Valeurs publiques : `Charge01`, `IsCharging`, `HasCharge`, `DischargeCount`, `Cr
 
 ## Lien avec la locomotion
 
-`GlueChemistry.SpeedMultiplier` est la valeur à lire. Si `GlueSurfaceLocomotion` est sur le même objet, son champ public `speedMultiplier` est piloté d'ici par réflexion, seulement pendant le boost, sans modifier les fichiers de cette tâche. À l'assemblage, si un autre système écrit aussi ce champ, les multiplicateurs devront être combinés.
+`GlueChemistry.SpeedMultiplier` est la valeur à lire. Si `GlueSurfaceLocomotion` (T-000817) est sur le même objet, son champ public `speedMultiplier` est piloté d'ici par réflexion, seulement pendant le boost, sans modifier les fichiers de cette tâche. À l'assemblage (T-000825), si un autre système écrit aussi ce champ, les multiplicateurs devront être combinés.
 
 ## Scène de test
 

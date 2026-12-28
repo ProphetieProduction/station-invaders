@@ -1,0 +1,57 @@
+[Orbit QA] 30 Hz replay, steps=162 solo-right
+[Orbit QA] 0 t=0.00 (0.000, 0.000, -10.850) fwd=(0.00, 0.00, 1.00) cold=0.0 draw=0.00 False/False/False/False/False/False/0/False/0/Rest/False
+[Meridian] budget room=title visible mesh slots~62 tris~236210 wall excludes=354/216966 distance slots=13 merged lab=117 crew=107 reused payload=12416944 B distant sections=0 saved tris~0 lock excluded tris~0
+[Meridian] departure (0.00, 0.00, 14.60) solo=True right=True left=False
+[Meridian] budget room=Meridian visible mesh slots~77 tris~237748 wall excludes=0/0 distance slots=131 merged lab=117 crew=107 reused payload=12416944 B distant sections=0 saved tris~0 lock excluded tris~0
+[Meridian] 42.5 fps, max frame 256 ms. XR True stereo=True eye=1536x1536 at (-0.31, 0.00, 16.70) garden=True time=12.9.
+[Meridian] 60.0 fps, max frame 28 ms. XR True stereo=True eye=1536x1536 at (-3.62, 0.00, 16.70) garden=True time=32.9.
+[Meridian] 58.7 fps, max frame 92 ms. XR True stereo=True eye=1536x1536 at (-3.87, 0.00, 21.38) garden=True time=84.2.
+[Orbit QA] 1800 t=90.40 (-4.650, 0.000, 21.961) fwd=(1.00, 0.00, 0.00) cold=0.0 draw=0.00 False/False/False/False/False/False/0/False/0/Rest/False
+[Meridian] 49.8 fps, max frame 174 ms. XR True stereo=True eye=1536x1536 at (-3.45, 0.00, 21.96) garden=True time=100.9.
+[Orbit QA] 2520 t=114.40 (0.610, 0.000, 21.961) fwd=(1.00, 0.00, 0.00) cold=0.0 draw=0.00 True/False/False/False/False/False/0/False/0/Rest/False
+[Meridian] 56.2 fps, max frame 76 ms. XR True stereo=True eye=1536x1536 at (2.17, 0.00, 21.96) garden=True time=119.6.
+[Meridian] 58.6 fps, max frame 47 ms. XR True stereo=True eye=1536x1536 at (5.28, 0.00, 24.22) garden=True time=139.2.
+[Orbit QA] 3600 t=150.40 (5.172, 3.790, 30.208) fwd=(0.00, 0.00, 1.00) cold=0.0 draw=0.00 True/True/False/False/True/False/0/False/0/Rest/False
+[Meridian] 53.5 fps, max frame 103 ms. XR True stereo=True eye=1536x1536 at (3.77, 3.79, 30.21) garden=True time=157.0.
+[Orbit QA] 3802 t=157.14 (3.732, 3.790, 30.208) fwd=(-1.00, 0.00, 0.00) cold=0.0 draw=0.00 True/True/False/False/True/False/0/False/0/Rest/False
+[Orbit QA] 3901 t=160.44 (3.037, 3.744, 30.208) fwd=(-1.00, 0.00, 0.00) cold=0.0 draw=0.00 True/True/False/False/True/False/0/False/0/Rest/False
+[Orbit QA] 3960 t=162.41 (2.000, 0.864, 30.208) fwd=(0.00, 0.00, 1.00) cold=0.0 draw=0.00 True/True/False/False/True/False/0/False/0/Rest/False
+[Orbit QA] 3993 t=163.51 (1.809, 0.413, 30.208) fwd=(0.00, -0.89, 0.45) cold=0.0 draw=0.00 True/True/False/False/True/False/0/False/0/Rest/False
+[Meridian] 56.2 fps, max frame 84 ms. XR True stereo=True eye=1536x1536 at (1.13, 0.00, 32.27) garden=True time=175.7.
+[Orbit QA] 4525 t=181.24 (0.178, 0.000, 32.273) fwd=(0.00, 0.00, 1.00) cold=9.7 draw=0.00 True/True/True/False/True/False/0/False/0/Rest/False
+[Meridian] budget room=nursery visible mesh slots~30 tris~183572 wall excludes=83/75264 distance slots=180 merged lab=117 crew=107 reused payload=12416944 B distant sections=0 saved tris~0 lock excluded tris~0
+[Meridian] 54.1 fps, max frame 86 ms. XR True stereo=True eye=1536x1536 at (0.18, 0.00, 36.02) garden=True time=193.8.
+[Meridian] 59.0 fps, max frame 38 ms. XR True stereo=True eye=1536x1536 at (0.18, 0.00, 41.94) garden=True time=213.5.
+[Meridian] 59.1 fps, max frame 31 ms. XR True stereo=True eye=1536x1536 at (0.18, 0.04, 39.56) garden=True time=233.3.
+[Meridian] budget room=Meridian visible mesh slots~241 tris~301743 wall excludes=96/79560 distance slots=164 merged lab=117 crew=107 reused payload=12416944 B distant sections=12 saved tris~71904 lock excluded tris~81114
+[Meridian] budget room=Halden visible mesh slots~326 tris~346397 wall excludes=0/0 distance slots=133 merged lab=117 crew=107 reused payload=12416944 B distant sections=4 saved tris~23872 lock excluded tris~0
+[Meridian] 56.6 fps, max frame 46 ms. XR True stereo=True eye=1536x1536 at (4.10, 0.34, -0.15) garden=False time=252.2.
+[Orbit QA] Nursery to Halden 6814
+[Orbit QA] 7187 t=289.82 (3.735, 0.932, -3.980) fwd=(1.00, 0.00, 0.00) cold=0.0 draw=0.00 True/True/True/True/True/True/0/False/0/Rest/False
+[Meridian] 56.4 fps, max frame 61 ms. XR True stereo=True eye=1536x1536 at (4.00, 0.93, -3.98) garden=False time=290.8.
+[Meridian] 55.5 fps, max frame 71 ms. XR True stereo=True eye=1536x1536 at (4.10, 0.00, -1.97) garden=False time=309.3.
+[Meridian] 59.3 fps, max frame 37 ms. XR True stereo=True eye=1536x1536 at (4.10, 0.00, 3.96) garden=False time=329.1.
+[Meridian] 37.4 fps, max frame 254 ms. XR True stereo=True eye=1536x1536 at (5.01, 0.00, 5.22) garden=False time=341.6.
+[Orbit QA] 9070 t=352.57 (5.006, 0.360, 7.473) fwd=(0.00, 0.00, 1.00) cold=0.0 draw=0.00 True/True/True/True/True/True/1/False/0/Rest/False
+[Orbit QA] 9076 t=352.77 (5.006, 0.360, 7.473) fwd=(0.00, 0.00, 1.00) cold=0.0 draw=0.00 True/True/True/True/True/True/1/False/0/Rest/False
+[Orbit QA] 9082 t=352.97 (5.006, 0.360, 7.473) fwd=(0.00, 0.00, 1.00) cold=0.0 draw=0.00 True/True/True/True/True/True/1/False/0/Rest/False
+[Meridian] 42.5 fps, max frame 207 ms. XR True stereo=True eye=1536x1536 at (5.01, 0.36, 7.47) garden=False time=402.8.
+[Meridian] 41.0 fps, max frame 147 ms. XR True stereo=True eye=1536x1536 at (5.01, 0.36, 7.47) garden=False time=648.8.
+[Meridian] 54.7 fps, max frame 106 ms. XR True stereo=True eye=1536x1536 at (5.01, 0.36, 7.47) garden=False time=968.5.
+[Meridian] 58.4 fps, max frame 71 ms. XR True stereo=True eye=1536x1536 at (4.91, 0.00, 3.82) garden=False time=987.9.
+[Orbit QA] SOLO pinned at 10832
+[Orbit QA] 10946 t=995.92 (4.300, 0.000, 3.971) fwd=(-0.55, 0.00, -0.83) cold=0.0 draw=1.00 True/True/True/True/True/True/1/False/0/Rest/False
+[Orbit QA] SOLO paired launch at 10946
+[Orbit QA] 11132 t=1002.12 (-4.194, 0.090, -8.562) fwd=(-0.56, 0.00, -0.83) cold=0.0 draw=0.00 True/True/True/True/True/True/1/False/0/Rest/False
+[Meridian] 51.1 fps, max frame 79 ms. XR True stereo=True eye=1536x1536 at (-4.19, 3.17, -8.56) garden=False time=1004.9.
+[Orbit QA] 11695 t=1020.88 (-4.194, 8.500, -8.562) fwd=(-0.04, 0.00, 1.00) cold=0.0 draw=0.00 True/True/True/True/True/True/3/False/0/Rest/False
+[Meridian] 51.9 fps, max frame 98 ms. XR True stereo=True eye=1536x1536 at (-4.19, 7.00, -8.56) garden=False time=1022.3.
+[Orbit QA] 11880 t=1027.04 (-4.194, 1.753, -8.562) fwd=(-0.04, 0.00, 1.00) cold=1.1 draw=0.00 True/True/True/True/True/True/3/False/0/Rest/False
+[Meridian] 44.0 fps, max frame 480 ms. XR True stereo=True eye=1536x1536 at (-4.19, 0.09, -8.56) garden=False time=1037.0.
+[Meridian] 51.7 fps, max frame 77 ms. XR True stereo=True eye=1536x1536 at (-3.87, 0.02, -6.97) garden=False time=1054.2.
+[Meridian] 58.8 fps, max frame 32 ms. XR True stereo=True eye=1536x1536 at (-3.87, 0.02, -6.97) garden=False time=1073.8.
+[Meridian] 58.5 fps, max frame 36 ms. XR True stereo=True eye=1536x1536 at (-3.87, 0.02, -6.97) garden=False time=1093.3.
+[Orbit QA] 13903 t=1094.46 (-3.866, 0.024, -6.966) fwd=(1.00, 0.00, 0.04) cold=0.0 draw=0.00 True/True/True/True/True/True/3/True/5/Rest/False
+[Meridian] 59.7 fps, max frame 31 ms. XR True stereo=True eye=1536x1536 at (-3.87, 0.02, -6.97) garden=False time=1113.2.
+[Orbit QA] 14516 t=1114.89 (-3.866, 0.024, -6.966) fwd=(1.00, 0.00, 0.04) cold=0.0 draw=0.00 True/True/True/True/True/True/3/True/5/Rest/True
+[Orbit QA] PASS witnessed and answered n=14516 t=1114.89 max=0.1181m

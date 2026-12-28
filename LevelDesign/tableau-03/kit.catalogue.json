@@ -1,0 +1,598 @@
+{
+  "schema": "grok.level.kit/1",
+  "project": "Station Invaders",
+  "tableau": "tableau-03",
+  "units": "m",
+  "axes": "z-up",
+  "note": "Catalogue modulaire du Tableau 3 (couloir technique Halden & nœud électrique Bromo) : 14 pièces réutilisées des Tableaux 1–2 + 9 nouvelles pièces dédiées.",
+  "pieces": [
+    {
+      "prefab": "SM_SI_Struct_Floor_Panel_1m_01",
+      "layer": "structural",
+      "grid": 1,
+      "pivot": "floor-center",
+      "footprint": {
+        "min": [
+          -0.5,
+          -0.5,
+          -0.08
+        ],
+        "max": [
+          0.5,
+          0.5,
+          0
+        ]
+      },
+      "dims": "dalle de sol 1 × 1 m, épaisseur 8 cm",
+      "sockets": [
+        "SK_edge_N",
+        "SK_edge_S",
+        "SK_edge_E",
+        "SK_edge_W",
+        "SK_rail_01",
+        "SK_dress_top"
+      ],
+      "tris_budget": 120,
+      "reference": "plancher de station ; grille de la nef (travée 4 m)",
+      "pivot_note": "floor-center"
+    },
+    {
+      "prefab": "SM_SI_Struct_Grate_Panel_1m_01",
+      "layer": "structural",
+      "grid": 1,
+      "pivot": "floor-center",
+      "footprint": {
+        "min": [
+          -0.5,
+          -0.5,
+          -0.08
+        ],
+        "max": [
+          0.5,
+          0.5,
+          0
+        ]
+      },
+      "dims": "plancher-grille 1 × 1 m, épaisseur 8 cm, ajouré (mailles à coter sur plans techniques ; proposition 12 cm)",
+      "sockets": [
+        "SK_edge_N",
+        "SK_edge_S",
+        "SK_edge_E",
+        "SK_edge_W",
+        "SK_dress_top"
+      ],
+      "tris_budget": 900,
+      "reference": "Skylab Orbital Workshop : planchers-grilles en aluminium ajouré",
+      "pivot_note": "floor-center"
+    },
+    {
+      "prefab": "SM_SI_Struct_Bulkhead_Panel_1m_01",
+      "layer": "structural",
+      "grid": 1,
+      "pivot": "floor-center",
+      "footprint": {
+        "min": [
+          -0.06,
+          -0.5,
+          0
+        ],
+        "max": [
+          0.06,
+          0.5,
+          1
+        ]
+      },
+      "dims": "panneau de cloison 1 × 1 m, épaisseur 12 cm, normale locale +X",
+      "sockets": [
+        "SK_edge_N",
+        "SK_edge_S",
+        "SK_edge_top",
+        "SK_edge_bottom",
+        "SK_handle_mount_01",
+        "SK_handle_mount_02",
+        "SK_panel_mount_01"
+      ],
+      "tris_budget": 150,
+      "reference": "cloison d'extrémité de la nef (x = −12)",
+      "pivot_note": "floor-center"
+    },
+    {
+      "prefab": "SM_SI_Archi_Handrail_IVA_50cm_01",
+      "layer": "architectural",
+      "grid": 0.25,
+      "pivot": "mount-center",
+      "footprint": {
+        "min": [
+          -0.25,
+          -0.015,
+          0
+        ],
+        "max": [
+          0.25,
+          0.015,
+          0.053
+        ]
+      },
+      "dims": "poignée IVA de 50 cm le long de X local : prise ≥ 14 cm, dégagement 3,8 cm sous la barre (dessous de la barre à z = 3,8 cm), section oblongue 3 × 1,5 cm, pieds aux deux bouts ; normale de montage locale +Z",
+      "sockets": [
+        "SK_handle_mount_base"
+      ],
+      "tris_budget": 600,
+      "reference": "poignées IVA : prise ≥ 14,0 cm, dégagement ≥ 3,8 cm (ISS Crew Integration Standard, cité dans la méthode §1.1)",
+      "pivot_note": "mount-center"
+    },
+    {
+      "prefab": "SM_SI_Archi_Handrail_IVA_25cm_01",
+      "layer": "architectural",
+      "grid": 0.25,
+      "pivot": "mount-center",
+      "footprint": {
+        "min": [
+          -0.125,
+          -0.015,
+          0
+        ],
+        "max": [
+          0.125,
+          0.015,
+          0.053
+        ]
+      },
+      "dims": "poignée IVA de 25 cm le long de X local, mêmes section et dégagement de 3,8 cm ; normale de montage locale +Z",
+      "sockets": [
+        "SK_handle_mount_base"
+      ],
+      "tris_budget": 500,
+      "reference": "poignées IVA (même source)",
+      "pivot_note": "mount-center"
+    },
+    {
+      "prefab": "SM_SI_Archi_Wall_Panel_Quilted_01",
+      "layer": "architectural",
+      "grid": 0.25,
+      "pivot": "mount-center",
+      "footprint": {
+        "min": [
+          -0.5,
+          -0.5,
+          0
+        ],
+        "max": [
+          0.5,
+          0.5,
+          0.04
+        ]
+      },
+      "dims": "panneau mural matelassé 1 × 1 m, épaisseur 4 cm",
+      "sockets": [
+        "SK_panel_mount_base"
+      ],
+      "tris_budget": 400,
+      "reference": "intérieur chaleureux à parois matelassées (station privée récente) : « familier, mais inconfortable »",
+      "pivot_note": "mount-center : origine sur la surface de montage, la pièce sort vers +Z local"
+    },
+    {
+      "prefab": "SM_SI_Archi_Wall_Panel_Wood_01",
+      "layer": "architectural",
+      "grid": 0.25,
+      "pivot": "mount-center",
+      "footprint": {
+        "min": [
+          -0.5,
+          -0.5,
+          0
+        ],
+        "max": [
+          0.5,
+          0.5,
+          0.03
+        ]
+      },
+      "dims": "panneau mural plaqué bois 1 × 1 m, épaisseur 3 cm",
+      "sockets": [
+        "SK_panel_mount_base"
+      ],
+      "tris_budget": 200,
+      "reference": "panneaux plaqués bois d'une station privée récente",
+      "pivot_note": "mount-center : origine sur la surface de montage, la pièce sort vers +Z local"
+    },
+    {
+      "prefab": "SM_SI_Archi_Rack_Bromo_01",
+      "layer": "architectural",
+      "grid": 0.25,
+      "pivot": "floor-center",
+      "footprint": {
+        "min": [
+          -0.525,
+          -0.43,
+          0
+        ],
+        "max": [
+          0.525,
+          0.43,
+          2
+        ]
+      },
+      "dims": "rack Bromo 1,05 × 0,86 × 2,00 m, passages de câbles latéraux, pivots bas",
+      "sockets": [
+        "SK_rack_floor_base",
+        "SK_dress_top",
+        "SK_dress_side_L",
+        "SK_dress_side_R"
+      ],
+      "tris_budget": 2200,
+      "reference": "rack standard de charge utile ≈ 2 m × 1,05 m × 85,9 cm",
+      "pivot_note": "floor-center"
+    },
+    {
+      "prefab": "SM_SI_Archi_Cable_Tray_1m_01",
+      "layer": "architectural",
+      "grid": 0.25,
+      "pivot": "mount-center",
+      "footprint": {
+        "min": [
+          -0.5,
+          -0.06,
+          0
+        ],
+        "max": [
+          0.5,
+          0.06,
+          0.03
+        ]
+      },
+      "dims": "chemin de câbles 1 m × 12 cm, fixé en applique",
+      "sockets": [
+        "SK_panel_mount_base",
+        "SK_dress_run"
+      ],
+      "tris_budget": 300,
+      "reference": "chemins de câbles et passages latéraux des racks",
+      "pivot_note": "mount-center : origine sur la surface de montage, la pièce sort vers +Z local"
+    },
+    {
+      "prefab": "SM_SI_Dress_BioPlant_Jar_01",
+      "layer": "dressing",
+      "grid": 0.01,
+      "pivot": "bottom-center",
+      "footprint": {
+        "min": [
+          -0.125,
+          -0.12,
+          0
+        ],
+        "max": [
+          0.125,
+          0.12,
+          0.32
+        ]
+      },
+      "dims": "plante en bocal 0,25 × 0,24 × 0,32 m, anneau lumineux chaud-menthe ; refuge biologique ~1 m",
+      "sockets": [
+        "SK_dress_base"
+      ],
+      "tris_budget": 1136,
+      "reference": "Prop_BioPlant du StationKit (mesuré)",
+      "pivot_note": "bottom-center"
+    },
+    {
+      "prefab": "SM_SI_Dress_HaldenCrate_01",
+      "layer": "dressing",
+      "grid": 0.01,
+      "pivot": "bottom-center",
+      "footprint": {
+        "min": [
+          -0.62,
+          -0.24,
+          0
+        ],
+        "max": [
+          0.62,
+          0.24,
+          0.68
+        ]
+      },
+      "dims": "ensemble de trois caisses Halden Instruments 1,24 × 0,48 × 0,68 m",
+      "sockets": [
+        "SK_dress_base"
+      ],
+      "tris_budget": 2034,
+      "reference": "Prop_HaldenCrate du StationKit (mesuré)",
+      "pivot_note": "bottom-center"
+    },
+    {
+      "prefab": "SM_SI_Dress_Pip_Niche_01",
+      "layer": "dressing",
+      "grid": 0.01,
+      "pivot": "mount-center",
+      "footprint": {
+        "min": [
+          -0.24,
+          -0.24,
+          0
+        ],
+        "max": [
+          0.24,
+          0.24,
+          0.12
+        ]
+      },
+      "dims": "niche murale de Pip, Guardian CP-04 (orbe de 30 cm), solidaire de la cloison",
+      "sockets": [
+        "SK_panel_mount_base"
+      ],
+      "tris_budget": 900,
+      "reference": "niche de Pip existante (Blender/REPORT.md : coque de 30 cm)",
+      "pivot_note": "mount-center : origine sur la surface de montage, la pièce sort vers +Z local"
+    },
+    {
+      "prefab": "SM_SI_Dress_Indicator_Lamp_01",
+      "layer": "dressing",
+      "grid": 0.01,
+      "pivot": "mount-center",
+      "footprint": {
+        "min": [
+          -0.03,
+          -0.03,
+          0
+        ],
+        "max": [
+          0.03,
+          0.03,
+          0.02
+        ]
+      },
+      "dims": "voyant d'état 6 × 6 cm",
+      "sockets": [
+        "SK_dress_base"
+      ],
+      "tris_budget": 80,
+      "reference": "voyants du sas de collecte",
+      "pivot_note": "mount-center : origine sur la surface de montage, la pièce sort vers +Z local"
+    },
+    {
+      "prefab": "SM_SI_Dress_Cable_Loop_01",
+      "layer": "dressing",
+      "grid": 0.01,
+      "pivot": "mount-center",
+      "footprint": {
+        "min": [
+          -0.12,
+          -0.04,
+          0
+        ],
+        "max": [
+          0.12,
+          0.04,
+          0.06
+        ]
+      },
+      "dims": "boucle de câble 24 cm, écart au mur ≥ 2 cm",
+      "sockets": [
+        "SK_dress_base"
+      ],
+      "tris_budget": 200,
+      "reference": "câbles ≥ 1 cm (prompt Blender §7)",
+      "pivot_note": "mount-center : origine sur la surface de montage, la pièce sort vers +Z local"
+    },
+    {
+      "prefab": "SM_SI_Archi_Elec_Panel_01",
+      "layer": "architectural",
+      "grid": "sub",
+      "role": "Panneau de distribution électrique Bromo/Halden en applique murale (bus 120 V DC inspiré des UDP ISS Destiny/Columbus)",
+      "footprint": {
+        "min": [
+          -0.3,
+          -0.12,
+          0
+        ],
+        "max": [
+          0.3,
+          0.12,
+          0.8
+        ]
+      },
+      "sockets": [
+        "SK_panel_mount_base",
+        "SK_elec_node_front",
+        "SK_cable_top"
+      ],
+      "tris_budget": 950,
+      "source": "NASA ISS Destiny Lab / Columbus Utility Distribution Panel (UDP) & SPDA (~0,60 × 0,24 × 0,80 m)"
+    },
+    {
+      "prefab": "SM_SI_Archi_Halden_Bench_01",
+      "layer": "architectural",
+      "grid": "sub",
+      "role": "Banc d'essais du labo Halden Instruments (plan de travail à 0,90 m, inspiré du banc Biolab / MSG de l'ISS)",
+      "footprint": {
+        "min": [
+          -0.7,
+          -0.35,
+          0
+        ],
+        "max": [
+          0.7,
+          0.35,
+          0.9
+        ]
+      },
+      "sockets": [
+        "SK_bench_floor_base",
+        "SK_dress_top",
+        "SK_handle_mount_front"
+      ],
+      "tris_budget": 1450,
+      "source": "NASA ISS Microgravity Science Glovebox (MSG) / Columbus Biolab workbench (hauteur 0,90 m, profondeur 0,70 m)"
+    },
+    {
+      "prefab": "SM_SI_Archi_Halden_LabCase_RF3_01",
+      "layer": "architectural",
+      "grid": "sub",
+      "role": "Caisson d'observation vitré Halden Instruments posé sur banc (vitre avant réfléchissante RF3 pour le gag du reflet électrisé)",
+      "footprint": {
+        "min": [
+          -0.5,
+          -0.28,
+          0
+        ],
+        "max": [
+          0.5,
+          0.28,
+          0.76
+        ]
+      },
+      "sockets": [
+        "SK_case_base",
+        "SK_dress_top",
+        "SK_reflect_RF3"
+      ],
+      "tris_budget": 1200,
+      "source": "NASA ISS Microgravity Science Glovebox (MSG) observation hood (1,00 × 0,56 × 0,76 m)"
+    },
+    {
+      "prefab": "SM_SI_Archi_Vertical_Greenhouse_01",
+      "layer": "architectural",
+      "grid": "sub",
+      "role": "Serre verticale hydroponique à 3 étages LED vert-chaud — grand îlot-refuge biologique permanent (rayon 2,5 m) au pied de la montée R-12",
+      "footprint": {
+        "min": [
+          -0.5,
+          -0.35,
+          0
+        ],
+        "max": [
+          0.5,
+          0.35,
+          2
+        ]
+      },
+      "sockets": [
+        "SK_greenhouse_floor_base",
+        "SK_dress_top",
+        "SK_bio_refuge_center"
+      ],
+      "tris_budget": 1850,
+      "source": "NASA ISS Veggie / Ohalo-III / EDEN ISS vertical hydroponic rack (1,00 × 0,70 × 2,00 m)"
+    },
+    {
+      "prefab": "SM_SI_Archi_Conduit_Bridge_01",
+      "layer": "architectural",
+      "grid": "sub",
+      "role": "Pont de gaines techniques suspendu (1,00 × 0,28 × 0,18 m) offrant une voie haute par lancers Lone Echo au-dessus du robot nettoyeur",
+      "footprint": {
+        "min": [
+          -0.5,
+          -0.14,
+          0
+        ],
+        "max": [
+          0.5,
+          0.14,
+          0.18
+        ]
+      },
+      "sockets": [
+        "SK_bridge_W",
+        "SK_bridge_E",
+        "SK_dress_top"
+      ],
+      "tris_budget": 520,
+      "source": "NASA ISS Destiny Standoff Cable Raceway & overhead utility duct (~0,28 × 0,18 m)"
+    },
+    {
+      "prefab": "SM_SI_Dress_Elec_Node_01",
+      "layer": "dressing",
+      "grid": "micro",
+      "role": "Nœud électrique Bromo (contact condensateur exposé) permettant à la glue d'absorber une charge électrique temporaire (~12 s)",
+      "footprint": {
+        "min": [
+          -0.13,
+          -0.07,
+          0
+        ],
+        "max": [
+          0.13,
+          0.07,
+          0.26
+        ]
+      },
+      "sockets": [
+        "SK_panel_mount_base"
+      ],
+      "tris_budget": 480,
+      "source": "NASA ISS Remote Power Controller Module (RPCM) / prise de service 120 V DC"
+    },
+    {
+      "prefab": "SM_SI_Dress_Lock_Relay_01",
+      "layer": "dressing",
+      "grid": "micro",
+      "role": "Relais de verrouillage magnétique Halden (deux plots cuivre + voyant) : déverrouille le passage vers R-12 lorsqu'il reçoit la charge électrique de la glue",
+      "footprint": {
+        "min": [
+          -0.12,
+          -0.06,
+          0
+        ],
+        "max": [
+          0.12,
+          0.06,
+          0.3
+        ]
+      },
+      "sockets": [
+        "SK_panel_mount_base",
+        "SK_dress_top"
+      ],
+      "tris_budget": 460,
+      "source": "Boîtier relais de verrouillage d'écoutille orbitale ISS / Halden Instruments"
+    },
+    {
+      "prefab": "SM_SI_Dress_Battery_Pack_01",
+      "layer": "dressing",
+      "grid": "micro",
+      "role": "Bloc-batterie modulaire Bromo/Halden au sol (0,36 × 0,24 × 0,22 m) : couvert bas et marchepied intermédiaire (~3,7 hauteurs de glue)",
+      "footprint": {
+        "min": [
+          -0.18,
+          -0.12,
+          0
+        ],
+        "max": [
+          0.18,
+          0.12,
+          0.22
+        ]
+      },
+      "sockets": [
+        "SK_dress_base",
+        "SK_dress_top"
+      ],
+      "tris_budget": 420,
+      "source": "ISS ORU Battery Pack / module d'alimentation portable de laboratoire"
+    },
+    {
+      "prefab": "SM_SI_Dress_Warning_Beacon_01",
+      "layer": "dressing",
+      "grid": "micro",
+      "role": "Balise ambrée de quart de veille (Quart 3) signalant la zone haute tension et l'accès au labo Halden R-12",
+      "footprint": {
+        "min": [
+          -0.07,
+          -0.07,
+          0
+        ],
+        "max": [
+          0.07,
+          0.07,
+          0.18
+        ]
+      },
+      "sockets": [
+        "SK_dress_base"
+      ],
+      "tris_budget": 260,
+      "source": "Balise de signalisation basse consommation de module orbital (Quart 3 Veille)"
+    }
+  ]
+}

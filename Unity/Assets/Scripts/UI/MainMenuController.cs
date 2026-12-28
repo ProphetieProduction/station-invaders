@@ -412,7 +412,7 @@ namespace StationInvaders.UI
             "A Prophétie Production game\n\n" +
             "Created by\nSteve Martineau\n\n" +
             "Prophétie Production\n\n" +
-            "Terminus relay station, above the clouds of Venus\n\n" +
+            "Meridian relay station, above the clouds of Venus\n\n" +
             "Acknowledgments\n" +
             "Thank you to everyone who played.";
     }

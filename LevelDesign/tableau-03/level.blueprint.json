@@ -1,0 +1,2329 @@
+{
+  "schema": "grok.level.blueprint/1",
+  "level": "station-invaders/tableau-03-couloir-halden-elec",
+  "note": "Proposition de blueprint modulaire du Tableau 3 de Station Invaders — à valider avant modélisation finale.",
+  "units": "m",
+  "axes": "z-up",
+  "grids": {
+    "macro": 1,
+    "travee": 4,
+    "sub": 0.25,
+    "micro": 0.01
+  },
+  "player": {
+    "name": "glue",
+    "size": 0.06,
+    "squeeze_min": 0.02,
+    "eye_height": 0.05,
+    "walkable_z": 0
+  },
+  "kits": [
+    "kit.catalogue.json"
+  ],
+  "tableau": {
+    "id": "tableau-03",
+    "titre": "Traverser le couloir technique Halden par charge électrique",
+    "action": "Absorber une charge électrique au nœud Bromo, court-circuiter le robot nettoyeur ou activer le relais Halden, puis rejoindre la serre verticale au pied de R-12.",
+    "lieu": "Couloir technique Halden et racks Bromo (travées T3–T4, côté −Y), x de −3,5 à +3,5 m, y de −6,5 à −1,5 m",
+    "quart": "3 · Veille / repos",
+    "suite": "tableau-04 : ascension depuis la serre verticale vers le caisson R-12 (z ≈ 8,5 m) pour libérer le petit",
+    "beats": [
+      {
+        "n": 1,
+        "nom": "Départ veille",
+        "pos": [
+          -3,
+          -2.25,
+          0.05
+        ],
+        "texte": "Depuis la plante en bocal du seuil, la glue découvre le couloir technique plongé dans la lumière tamisée du Quart 3 et les balises ambrées."
+      },
+      {
+        "n": 2,
+        "nom": "Approche basse",
+        "pos": [
+          -1.5,
+          -3.5,
+          0.05
+        ],
+        "texte": "Elle s'aplatit sous la poignée IVA Ouest (3,8 cm) et rejoint le bloc-batterie au pied du panneau électrique Bromo."
+      },
+      {
+        "n": 3,
+        "nom": "Charge électrique",
+        "pos": [
+          -1.25,
+          -5.56,
+          1.15
+        ],
+        "texte": "Sur le nœud Bromo, la glue absorbe une charge électrique (~12 s) : son corps crépite d'étincelles ambre-menthe."
+      },
+      {
+        "n": 4,
+        "nom": "Reflet RF3 et danger",
+        "pos": [
+          0,
+          -5.25,
+          1.1
+        ],
+        "texte": "Sur le banc Halden, elle sursaute devant son reflet électrisé dans la vitre du caisson RF3 ; en contrebas, le robot nettoyeur patrouille la tranchée."
+      },
+      {
+        "n": 5,
+        "nom": "Décharge ou pont haut",
+        "pos": [
+          1.5,
+          -4.76,
+          0.75
+        ],
+        "texte": "Voie maligne : décharger sur le relais Halden ou court-circuiter le robot (6 s). Voie haute : lancer Lone Echo via le pont de gaines suspendu (1,75 m)."
+      },
+      {
+        "n": 6,
+        "nom": "Refuge serre verticale",
+        "pos": [
+          2.75,
+          -5.25,
+          0.05
+        ],
+        "texte": "Rejoindre la serre verticale hydroponique (îlot-refuge 2,5 m) avant le malaise hors bulle : le tableau est réussi."
+      },
+      {
+        "n": 7,
+        "nom": "Sortie vers R-12",
+        "pos": [
+          3.25,
+          -3.75,
+          0.05
+        ],
+        "texte": "Entre la serre verticale et le rack Bromo Nord, la résonance du petit dans R-12 guide l'ascension du tableau 4."
+      }
+    ]
+  },
+  "pieces": [
+    {
+      "id": "T3_floor_0_0",
+      "prefab": "SM_SI_Struct_Floor_Panel_1m_01",
+      "layer": "structural",
+      "pos": [
+        -3,
+        -6,
+        0
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "role": "sol modulaire du couloir technique Halden"
+    },
+    {
+      "id": "T3_floor_0_1",
+      "prefab": "SM_SI_Struct_Floor_Panel_1m_01",
+      "layer": "structural",
+      "pos": [
+        -3,
+        -5,
+        0
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "role": "sol modulaire du couloir technique Halden"
+    },
+    {
+      "id": "T3_grate_0_2",
+      "prefab": "SM_SI_Struct_Grate_Panel_1m_01",
+      "layer": "structural",
+      "pos": [
+        -3,
+        -4,
+        0
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "role": "caillebotis de tranchée technique centrale (câbles et bus électrique)"
+    },
+    {
+      "id": "T3_floor_0_3",
+      "prefab": "SM_SI_Struct_Floor_Panel_1m_01",
+      "layer": "structural",
+      "pos": [
+        -3,
+        -3,
+        0
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "role": "sol modulaire du couloir technique Halden"
+    },
+    {
+      "id": "T3_floor_0_4",
+      "prefab": "SM_SI_Struct_Floor_Panel_1m_01",
+      "layer": "structural",
+      "pos": [
+        -3,
+        -2,
+        0
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "role": "sol modulaire du couloir technique Halden"
+    },
+    {
+      "id": "T3_floor_1_0",
+      "prefab": "SM_SI_Struct_Floor_Panel_1m_01",
+      "layer": "structural",
+      "pos": [
+        -2,
+        -6,
+        0
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "role": "sol modulaire du couloir technique Halden"
+    },
+    {
+      "id": "T3_floor_1_1",
+      "prefab": "SM_SI_Struct_Floor_Panel_1m_01",
+      "layer": "structural",
+      "pos": [
+        -2,
+        -5,
+        0
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "role": "sol modulaire du couloir technique Halden"
+    },
+    {
+      "id": "T3_grate_1_2",
+      "prefab": "SM_SI_Struct_Grate_Panel_1m_01",
+      "layer": "structural",
+      "pos": [
+        -2,
+        -4,
+        0
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "role": "caillebotis de tranchée technique centrale (câbles et bus électrique)"
+    },
+    {
+      "id": "T3_floor_1_3",
+      "prefab": "SM_SI_Struct_Floor_Panel_1m_01",
+      "layer": "structural",
+      "pos": [
+        -2,
+        -3,
+        0
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "role": "sol modulaire du couloir technique Halden"
+    },
+    {
+      "id": "T3_floor_1_4",
+      "prefab": "SM_SI_Struct_Floor_Panel_1m_01",
+      "layer": "structural",
+      "pos": [
+        -2,
+        -2,
+        0
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "role": "sol modulaire du couloir technique Halden"
+    },
+    {
+      "id": "T3_floor_2_0",
+      "prefab": "SM_SI_Struct_Floor_Panel_1m_01",
+      "layer": "structural",
+      "pos": [
+        -1,
+        -6,
+        0
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "role": "sol modulaire du couloir technique Halden"
+    },
+    {
+      "id": "T3_floor_2_1",
+      "prefab": "SM_SI_Struct_Floor_Panel_1m_01",
+      "layer": "structural",
+      "pos": [
+        -1,
+        -5,
+        0
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "role": "sol modulaire du couloir technique Halden"
+    },
+    {
+      "id": "T3_grate_2_2",
+      "prefab": "SM_SI_Struct_Grate_Panel_1m_01",
+      "layer": "structural",
+      "pos": [
+        -1,
+        -4,
+        0
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "role": "caillebotis de tranchée technique centrale (câbles et bus électrique)"
+    },
+    {
+      "id": "T3_floor_2_3",
+      "prefab": "SM_SI_Struct_Floor_Panel_1m_01",
+      "layer": "structural",
+      "pos": [
+        -1,
+        -3,
+        0
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "role": "sol modulaire du couloir technique Halden"
+    },
+    {
+      "id": "T3_floor_2_4",
+      "prefab": "SM_SI_Struct_Floor_Panel_1m_01",
+      "layer": "structural",
+      "pos": [
+        -1,
+        -2,
+        0
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "role": "sol modulaire du couloir technique Halden"
+    },
+    {
+      "id": "T3_floor_3_0",
+      "prefab": "SM_SI_Struct_Floor_Panel_1m_01",
+      "layer": "structural",
+      "pos": [
+        0,
+        -6,
+        0
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "role": "sol modulaire du couloir technique Halden"
+    },
+    {
+      "id": "T3_floor_3_1",
+      "prefab": "SM_SI_Struct_Floor_Panel_1m_01",
+      "layer": "structural",
+      "pos": [
+        0,
+        -5,
+        0
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "role": "sol modulaire du couloir technique Halden"
+    },
+    {
+      "id": "T3_grate_3_2",
+      "prefab": "SM_SI_Struct_Grate_Panel_1m_01",
+      "layer": "structural",
+      "pos": [
+        0,
+        -4,
+        0
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "role": "caillebotis de tranchée technique centrale (câbles et bus électrique)"
+    },
+    {
+      "id": "T3_floor_3_3",
+      "prefab": "SM_SI_Struct_Floor_Panel_1m_01",
+      "layer": "structural",
+      "pos": [
+        0,
+        -3,
+        0
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "role": "sol modulaire du couloir technique Halden"
+    },
+    {
+      "id": "T3_floor_3_4",
+      "prefab": "SM_SI_Struct_Floor_Panel_1m_01",
+      "layer": "structural",
+      "pos": [
+        0,
+        -2,
+        0
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "role": "sol modulaire du couloir technique Halden"
+    },
+    {
+      "id": "T3_floor_4_0",
+      "prefab": "SM_SI_Struct_Floor_Panel_1m_01",
+      "layer": "structural",
+      "pos": [
+        1,
+        -6,
+        0
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "role": "sol modulaire du couloir technique Halden"
+    },
+    {
+      "id": "T3_floor_4_1",
+      "prefab": "SM_SI_Struct_Floor_Panel_1m_01",
+      "layer": "structural",
+      "pos": [
+        1,
+        -5,
+        0
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "role": "sol modulaire du couloir technique Halden"
+    },
+    {
+      "id": "T3_grate_4_2",
+      "prefab": "SM_SI_Struct_Grate_Panel_1m_01",
+      "layer": "structural",
+      "pos": [
+        1,
+        -4,
+        0
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "role": "caillebotis de tranchée technique centrale (câbles et bus électrique)"
+    },
+    {
+      "id": "T3_floor_4_3",
+      "prefab": "SM_SI_Struct_Floor_Panel_1m_01",
+      "layer": "structural",
+      "pos": [
+        1,
+        -3,
+        0
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "role": "sol modulaire du couloir technique Halden"
+    },
+    {
+      "id": "T3_floor_4_4",
+      "prefab": "SM_SI_Struct_Floor_Panel_1m_01",
+      "layer": "structural",
+      "pos": [
+        1,
+        -2,
+        0
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "role": "sol modulaire du couloir technique Halden"
+    },
+    {
+      "id": "T3_floor_5_0",
+      "prefab": "SM_SI_Struct_Floor_Panel_1m_01",
+      "layer": "structural",
+      "pos": [
+        2,
+        -6,
+        0
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "role": "sol modulaire du couloir technique Halden"
+    },
+    {
+      "id": "T3_floor_5_1",
+      "prefab": "SM_SI_Struct_Floor_Panel_1m_01",
+      "layer": "structural",
+      "pos": [
+        2,
+        -5,
+        0
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "role": "sol modulaire du couloir technique Halden"
+    },
+    {
+      "id": "T3_grate_5_2",
+      "prefab": "SM_SI_Struct_Grate_Panel_1m_01",
+      "layer": "structural",
+      "pos": [
+        2,
+        -4,
+        0
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "role": "caillebotis de tranchée technique centrale (câbles et bus électrique)"
+    },
+    {
+      "id": "T3_floor_5_3",
+      "prefab": "SM_SI_Struct_Floor_Panel_1m_01",
+      "layer": "structural",
+      "pos": [
+        2,
+        -3,
+        0
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "role": "sol modulaire du couloir technique Halden"
+    },
+    {
+      "id": "T3_floor_5_4",
+      "prefab": "SM_SI_Struct_Floor_Panel_1m_01",
+      "layer": "structural",
+      "pos": [
+        2,
+        -2,
+        0
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "role": "sol modulaire du couloir technique Halden"
+    },
+    {
+      "id": "T3_floor_6_0",
+      "prefab": "SM_SI_Struct_Floor_Panel_1m_01",
+      "layer": "structural",
+      "pos": [
+        3,
+        -6,
+        0
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "role": "sol modulaire du couloir technique Halden"
+    },
+    {
+      "id": "T3_floor_6_1",
+      "prefab": "SM_SI_Struct_Floor_Panel_1m_01",
+      "layer": "structural",
+      "pos": [
+        3,
+        -5,
+        0
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "role": "sol modulaire du couloir technique Halden"
+    },
+    {
+      "id": "T3_grate_6_2",
+      "prefab": "SM_SI_Struct_Grate_Panel_1m_01",
+      "layer": "structural",
+      "pos": [
+        3,
+        -4,
+        0
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "role": "caillebotis de tranchée technique centrale (câbles et bus électrique)"
+    },
+    {
+      "id": "T3_floor_6_3",
+      "prefab": "SM_SI_Struct_Floor_Panel_1m_01",
+      "layer": "structural",
+      "pos": [
+        3,
+        -3,
+        0
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "role": "sol modulaire du couloir technique Halden"
+    },
+    {
+      "id": "T3_floor_6_4",
+      "prefab": "SM_SI_Struct_Floor_Panel_1m_01",
+      "layer": "structural",
+      "pos": [
+        3,
+        -2,
+        0
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "role": "sol modulaire du couloir technique Halden"
+    },
+    {
+      "id": "T3_bulkhead_0_0",
+      "prefab": "SM_SI_Struct_Bulkhead_Panel_1m_01",
+      "layer": "structural",
+      "pos": [
+        -3,
+        -6,
+        0
+      ],
+      "rot": [
+        0,
+        0,
+        90
+      ],
+      "role": "cloison côté −Y du couloir technique Halden"
+    },
+    {
+      "id": "T3_bulkhead_0_1",
+      "prefab": "SM_SI_Struct_Bulkhead_Panel_1m_01",
+      "layer": "structural",
+      "pos": [
+        -3,
+        -6,
+        1
+      ],
+      "rot": [
+        0,
+        0,
+        90
+      ],
+      "role": "cloison côté −Y du couloir technique Halden"
+    },
+    {
+      "id": "T3_bulkhead_0_2",
+      "prefab": "SM_SI_Struct_Bulkhead_Panel_1m_01",
+      "layer": "structural",
+      "pos": [
+        -3,
+        -6,
+        2
+      ],
+      "rot": [
+        0,
+        0,
+        90
+      ],
+      "role": "cloison côté −Y du couloir technique Halden"
+    },
+    {
+      "id": "T3_bulkhead_0_3",
+      "prefab": "SM_SI_Struct_Bulkhead_Panel_1m_01",
+      "layer": "structural",
+      "pos": [
+        -3,
+        -6,
+        3
+      ],
+      "rot": [
+        0,
+        0,
+        90
+      ],
+      "role": "cloison côté −Y du couloir technique Halden"
+    },
+    {
+      "id": "T3_bulkhead_1_0",
+      "prefab": "SM_SI_Struct_Bulkhead_Panel_1m_01",
+      "layer": "structural",
+      "pos": [
+        -2,
+        -6,
+        0
+      ],
+      "rot": [
+        0,
+        0,
+        90
+      ],
+      "role": "cloison côté −Y du couloir technique Halden"
+    },
+    {
+      "id": "T3_bulkhead_1_1",
+      "prefab": "SM_SI_Struct_Bulkhead_Panel_1m_01",
+      "layer": "structural",
+      "pos": [
+        -2,
+        -6,
+        1
+      ],
+      "rot": [
+        0,
+        0,
+        90
+      ],
+      "role": "cloison côté −Y du couloir technique Halden"
+    },
+    {
+      "id": "T3_bulkhead_1_2",
+      "prefab": "SM_SI_Struct_Bulkhead_Panel_1m_01",
+      "layer": "structural",
+      "pos": [
+        -2,
+        -6,
+        2
+      ],
+      "rot": [
+        0,
+        0,
+        90
+      ],
+      "role": "cloison côté −Y du couloir technique Halden"
+    },
+    {
+      "id": "T3_bulkhead_1_3",
+      "prefab": "SM_SI_Struct_Bulkhead_Panel_1m_01",
+      "layer": "structural",
+      "pos": [
+        -2,
+        -6,
+        3
+      ],
+      "rot": [
+        0,
+        0,
+        90
+      ],
+      "role": "cloison côté −Y du couloir technique Halden"
+    },
+    {
+      "id": "T3_bulkhead_2_0",
+      "prefab": "SM_SI_Struct_Bulkhead_Panel_1m_01",
+      "layer": "structural",
+      "pos": [
+        -1,
+        -6,
+        0
+      ],
+      "rot": [
+        0,
+        0,
+        90
+      ],
+      "role": "cloison côté −Y du couloir technique Halden"
+    },
+    {
+      "id": "T3_bulkhead_2_1",
+      "prefab": "SM_SI_Struct_Bulkhead_Panel_1m_01",
+      "layer": "structural",
+      "pos": [
+        -1,
+        -6,
+        1
+      ],
+      "rot": [
+        0,
+        0,
+        90
+      ],
+      "role": "cloison côté −Y du couloir technique Halden"
+    },
+    {
+      "id": "T3_bulkhead_2_2",
+      "prefab": "SM_SI_Struct_Bulkhead_Panel_1m_01",
+      "layer": "structural",
+      "pos": [
+        -1,
+        -6,
+        2
+      ],
+      "rot": [
+        0,
+        0,
+        90
+      ],
+      "role": "cloison côté −Y du couloir technique Halden"
+    },
+    {
+      "id": "T3_bulkhead_2_3",
+      "prefab": "SM_SI_Struct_Bulkhead_Panel_1m_01",
+      "layer": "structural",
+      "pos": [
+        -1,
+        -6,
+        3
+      ],
+      "rot": [
+        0,
+        0,
+        90
+      ],
+      "role": "cloison côté −Y du couloir technique Halden"
+    },
+    {
+      "id": "T3_bulkhead_3_0",
+      "prefab": "SM_SI_Struct_Bulkhead_Panel_1m_01",
+      "layer": "structural",
+      "pos": [
+        0,
+        -6,
+        0
+      ],
+      "rot": [
+        0,
+        0,
+        90
+      ],
+      "role": "cloison côté −Y du couloir technique Halden"
+    },
+    {
+      "id": "T3_bulkhead_3_1",
+      "prefab": "SM_SI_Struct_Bulkhead_Panel_1m_01",
+      "layer": "structural",
+      "pos": [
+        0,
+        -6,
+        1
+      ],
+      "rot": [
+        0,
+        0,
+        90
+      ],
+      "role": "cloison côté −Y du couloir technique Halden"
+    },
+    {
+      "id": "T3_bulkhead_3_2",
+      "prefab": "SM_SI_Struct_Bulkhead_Panel_1m_01",
+      "layer": "structural",
+      "pos": [
+        0,
+        -6,
+        2
+      ],
+      "rot": [
+        0,
+        0,
+        90
+      ],
+      "role": "cloison côté −Y du couloir technique Halden"
+    },
+    {
+      "id": "T3_bulkhead_3_3",
+      "prefab": "SM_SI_Struct_Bulkhead_Panel_1m_01",
+      "layer": "structural",
+      "pos": [
+        0,
+        -6,
+        3
+      ],
+      "rot": [
+        0,
+        0,
+        90
+      ],
+      "role": "cloison côté −Y du couloir technique Halden"
+    },
+    {
+      "id": "T3_bulkhead_4_0",
+      "prefab": "SM_SI_Struct_Bulkhead_Panel_1m_01",
+      "layer": "structural",
+      "pos": [
+        1,
+        -6,
+        0
+      ],
+      "rot": [
+        0,
+        0,
+        90
+      ],
+      "role": "cloison côté −Y du couloir technique Halden"
+    },
+    {
+      "id": "T3_bulkhead_4_1",
+      "prefab": "SM_SI_Struct_Bulkhead_Panel_1m_01",
+      "layer": "structural",
+      "pos": [
+        1,
+        -6,
+        1
+      ],
+      "rot": [
+        0,
+        0,
+        90
+      ],
+      "role": "cloison côté −Y du couloir technique Halden"
+    },
+    {
+      "id": "T3_bulkhead_4_2",
+      "prefab": "SM_SI_Struct_Bulkhead_Panel_1m_01",
+      "layer": "structural",
+      "pos": [
+        1,
+        -6,
+        2
+      ],
+      "rot": [
+        0,
+        0,
+        90
+      ],
+      "role": "cloison côté −Y du couloir technique Halden"
+    },
+    {
+      "id": "T3_bulkhead_4_3",
+      "prefab": "SM_SI_Struct_Bulkhead_Panel_1m_01",
+      "layer": "structural",
+      "pos": [
+        1,
+        -6,
+        3
+      ],
+      "rot": [
+        0,
+        0,
+        90
+      ],
+      "role": "cloison côté −Y du couloir technique Halden"
+    },
+    {
+      "id": "T3_bulkhead_5_0",
+      "prefab": "SM_SI_Struct_Bulkhead_Panel_1m_01",
+      "layer": "structural",
+      "pos": [
+        2,
+        -6,
+        0
+      ],
+      "rot": [
+        0,
+        0,
+        90
+      ],
+      "role": "cloison côté −Y du couloir technique Halden"
+    },
+    {
+      "id": "T3_bulkhead_5_1",
+      "prefab": "SM_SI_Struct_Bulkhead_Panel_1m_01",
+      "layer": "structural",
+      "pos": [
+        2,
+        -6,
+        1
+      ],
+      "rot": [
+        0,
+        0,
+        90
+      ],
+      "role": "cloison côté −Y du couloir technique Halden"
+    },
+    {
+      "id": "T3_bulkhead_5_2",
+      "prefab": "SM_SI_Struct_Bulkhead_Panel_1m_01",
+      "layer": "structural",
+      "pos": [
+        2,
+        -6,
+        2
+      ],
+      "rot": [
+        0,
+        0,
+        90
+      ],
+      "role": "cloison côté −Y du couloir technique Halden"
+    },
+    {
+      "id": "T3_bulkhead_5_3",
+      "prefab": "SM_SI_Struct_Bulkhead_Panel_1m_01",
+      "layer": "structural",
+      "pos": [
+        2,
+        -6,
+        3
+      ],
+      "rot": [
+        0,
+        0,
+        90
+      ],
+      "role": "cloison côté −Y du couloir technique Halden"
+    },
+    {
+      "id": "T3_bulkhead_6_0",
+      "prefab": "SM_SI_Struct_Bulkhead_Panel_1m_01",
+      "layer": "structural",
+      "pos": [
+        3,
+        -6,
+        0
+      ],
+      "rot": [
+        0,
+        0,
+        90
+      ],
+      "role": "cloison côté −Y du couloir technique Halden"
+    },
+    {
+      "id": "T3_bulkhead_6_1",
+      "prefab": "SM_SI_Struct_Bulkhead_Panel_1m_01",
+      "layer": "structural",
+      "pos": [
+        3,
+        -6,
+        1
+      ],
+      "rot": [
+        0,
+        0,
+        90
+      ],
+      "role": "cloison côté −Y du couloir technique Halden"
+    },
+    {
+      "id": "T3_bulkhead_6_2",
+      "prefab": "SM_SI_Struct_Bulkhead_Panel_1m_01",
+      "layer": "structural",
+      "pos": [
+        3,
+        -6,
+        2
+      ],
+      "rot": [
+        0,
+        0,
+        90
+      ],
+      "role": "cloison côté −Y du couloir technique Halden"
+    },
+    {
+      "id": "T3_bulkhead_6_3",
+      "prefab": "SM_SI_Struct_Bulkhead_Panel_1m_01",
+      "layer": "structural",
+      "pos": [
+        3,
+        -6,
+        3
+      ],
+      "rot": [
+        0,
+        0,
+        90
+      ],
+      "role": "cloison côté −Y du couloir technique Halden"
+    },
+    {
+      "id": "T3_panel_low_0",
+      "prefab": "SM_SI_Archi_Wall_Panel_Quilted_01",
+      "layer": "architectural",
+      "pos": [
+        -2.5,
+        -5.94,
+        1.5
+      ],
+      "rot": [
+        -90,
+        0,
+        0
+      ],
+      "off_grid": true,
+      "role": "panneau capitonné acoustique du couloir technique"
+    },
+    {
+      "id": "T3_panel_high_0",
+      "prefab": "SM_SI_Archi_Wall_Panel_Quilted_01",
+      "layer": "architectural",
+      "pos": [
+        -2.5,
+        -5.94,
+        2.5
+      ],
+      "rot": [
+        -90,
+        0,
+        0
+      ],
+      "off_grid": true,
+      "role": "panneau capitonné acoustique haut"
+    },
+    {
+      "id": "T3_panel_low_1",
+      "prefab": "SM_SI_Archi_Wall_Panel_Quilted_01",
+      "layer": "architectural",
+      "pos": [
+        -1.5,
+        -5.94,
+        1.5
+      ],
+      "rot": [
+        -90,
+        0,
+        0
+      ],
+      "off_grid": true,
+      "role": "panneau capitonné acoustique du couloir technique"
+    },
+    {
+      "id": "T3_panel_high_1",
+      "prefab": "SM_SI_Archi_Wall_Panel_Quilted_01",
+      "layer": "architectural",
+      "pos": [
+        -1.5,
+        -5.94,
+        2.5
+      ],
+      "rot": [
+        -90,
+        0,
+        0
+      ],
+      "off_grid": true,
+      "role": "panneau capitonné acoustique haut"
+    },
+    {
+      "id": "T3_panel_low_2",
+      "prefab": "SM_SI_Archi_Wall_Panel_Quilted_01",
+      "layer": "architectural",
+      "pos": [
+        -0.5,
+        -5.94,
+        1.5
+      ],
+      "rot": [
+        -90,
+        0,
+        0
+      ],
+      "off_grid": true,
+      "role": "panneau capitonné acoustique du couloir technique"
+    },
+    {
+      "id": "T3_panel_high_2",
+      "prefab": "SM_SI_Archi_Wall_Panel_Quilted_01",
+      "layer": "architectural",
+      "pos": [
+        -0.5,
+        -5.94,
+        2.5
+      ],
+      "rot": [
+        -90,
+        0,
+        0
+      ],
+      "off_grid": true,
+      "role": "panneau capitonné acoustique haut"
+    },
+    {
+      "id": "T3_panel_low_3",
+      "prefab": "SM_SI_Archi_Wall_Panel_Quilted_01",
+      "layer": "architectural",
+      "pos": [
+        0.5,
+        -5.94,
+        1.5
+      ],
+      "rot": [
+        -90,
+        0,
+        0
+      ],
+      "off_grid": true,
+      "role": "panneau capitonné acoustique du couloir technique"
+    },
+    {
+      "id": "T3_panel_high_3",
+      "prefab": "SM_SI_Archi_Wall_Panel_Quilted_01",
+      "layer": "architectural",
+      "pos": [
+        0.5,
+        -5.94,
+        2.5
+      ],
+      "rot": [
+        -90,
+        0,
+        0
+      ],
+      "off_grid": true,
+      "role": "panneau capitonné acoustique haut"
+    },
+    {
+      "id": "T3_panel_low_4",
+      "prefab": "SM_SI_Archi_Wall_Panel_Quilted_01",
+      "layer": "architectural",
+      "pos": [
+        1.5,
+        -5.94,
+        1.5
+      ],
+      "rot": [
+        -90,
+        0,
+        0
+      ],
+      "off_grid": true,
+      "role": "panneau capitonné acoustique du couloir technique"
+    },
+    {
+      "id": "T3_panel_high_4",
+      "prefab": "SM_SI_Archi_Wall_Panel_Quilted_01",
+      "layer": "architectural",
+      "pos": [
+        1.5,
+        -5.94,
+        2.5
+      ],
+      "rot": [
+        -90,
+        0,
+        0
+      ],
+      "off_grid": true,
+      "role": "panneau capitonné acoustique haut"
+    },
+    {
+      "id": "T3_panel_low_5",
+      "prefab": "SM_SI_Archi_Wall_Panel_Wood_01",
+      "layer": "architectural",
+      "pos": [
+        2.5,
+        -5.94,
+        1.5
+      ],
+      "rot": [
+        -90,
+        0,
+        0
+      ],
+      "off_grid": true,
+      "role": "panneau bois clair en applique près de la serre verticale"
+    },
+    {
+      "id": "T3_panel_high_5",
+      "prefab": "SM_SI_Archi_Wall_Panel_Wood_01",
+      "layer": "architectural",
+      "pos": [
+        2.5,
+        -5.94,
+        2.5
+      ],
+      "rot": [
+        -90,
+        0,
+        0
+      ],
+      "off_grid": true,
+      "role": "panneau bois clair haut près de la serre verticale"
+    },
+    {
+      "id": "T3_cable_tray_0",
+      "prefab": "SM_SI_Archi_Cable_Tray_1m_01",
+      "layer": "architectural",
+      "pos": [
+        -2.5,
+        -5.94,
+        3.15
+      ],
+      "rot": [
+        -90,
+        0,
+        0
+      ],
+      "off_grid": true,
+      "role": "chemin de câbles haute tension alimentant les racks Bromo et le labo Halden"
+    },
+    {
+      "id": "T3_cable_tray_1",
+      "prefab": "SM_SI_Archi_Cable_Tray_1m_01",
+      "layer": "architectural",
+      "pos": [
+        -1.5,
+        -5.94,
+        3.15
+      ],
+      "rot": [
+        -90,
+        0,
+        0
+      ],
+      "off_grid": true,
+      "role": "chemin de câbles haute tension alimentant les racks Bromo et le labo Halden"
+    },
+    {
+      "id": "T3_cable_tray_2",
+      "prefab": "SM_SI_Archi_Cable_Tray_1m_01",
+      "layer": "architectural",
+      "pos": [
+        -0.5,
+        -5.94,
+        3.15
+      ],
+      "rot": [
+        -90,
+        0,
+        0
+      ],
+      "off_grid": true,
+      "role": "chemin de câbles haute tension alimentant les racks Bromo et le labo Halden"
+    },
+    {
+      "id": "T3_cable_tray_3",
+      "prefab": "SM_SI_Archi_Cable_Tray_1m_01",
+      "layer": "architectural",
+      "pos": [
+        0.5,
+        -5.94,
+        3.15
+      ],
+      "rot": [
+        -90,
+        0,
+        0
+      ],
+      "off_grid": true,
+      "role": "chemin de câbles haute tension alimentant les racks Bromo et le labo Halden"
+    },
+    {
+      "id": "T3_cable_tray_4",
+      "prefab": "SM_SI_Archi_Cable_Tray_1m_01",
+      "layer": "architectural",
+      "pos": [
+        1.5,
+        -5.94,
+        3.15
+      ],
+      "rot": [
+        -90,
+        0,
+        0
+      ],
+      "off_grid": true,
+      "role": "chemin de câbles haute tension alimentant les racks Bromo et le labo Halden"
+    },
+    {
+      "id": "T3_cable_tray_5",
+      "prefab": "SM_SI_Archi_Cable_Tray_1m_01",
+      "layer": "architectural",
+      "pos": [
+        2.5,
+        -5.94,
+        3.15
+      ],
+      "rot": [
+        -90,
+        0,
+        0
+      ],
+      "off_grid": true,
+      "role": "chemin de câbles haute tension alimentant les racks Bromo et le labo Halden"
+    },
+    {
+      "id": "T3_rack_bromo_W",
+      "prefab": "SM_SI_Archi_Rack_Bromo_01",
+      "layer": "architectural",
+      "pos": [
+        -2.25,
+        -5.25,
+        0
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "role": "rack Bromo d'alimentation côté Ouest (bus électrique de travée)"
+    },
+    {
+      "id": "T3_elec_panel_W",
+      "prefab": "SM_SI_Archi_Elec_Panel_01",
+      "layer": "architectural",
+      "pos": [
+        -1.25,
+        -5.75,
+        0.75
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "role": "panneau de distribution électrique Bromo portant le nœud de charge"
+    },
+    {
+      "id": "T3_halden_bench",
+      "prefab": "SM_SI_Archi_Halden_Bench_01",
+      "layer": "architectural",
+      "pos": [
+        0,
+        -5.25,
+        0
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "role": "banc d'essais Halden Instruments (plan de travail à 0,90 m)"
+    },
+    {
+      "id": "T3_halden_case_RF3",
+      "prefab": "SM_SI_Archi_Halden_LabCase_RF3_01",
+      "layer": "architectural",
+      "pos": [
+        0,
+        -5.25,
+        0.9
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "off_grid": true,
+      "role": "caisson d'observation vitré Halden (surface réfléchissante RF3 pour le gag du reflet électrisé)"
+    },
+    {
+      "id": "T3_rack_bromo_E",
+      "prefab": "SM_SI_Archi_Rack_Bromo_01",
+      "layer": "architectural",
+      "pos": [
+        1.5,
+        -5.25,
+        0
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "role": "rack Bromo portant le relais de verrouillage magnétique vers R-12"
+    },
+    {
+      "id": "T3_vertical_greenhouse",
+      "prefab": "SM_SI_Archi_Vertical_Greenhouse_01",
+      "layer": "architectural",
+      "pos": [
+        2.75,
+        -5.25,
+        0
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "role": "serre verticale hydroponique : grand îlot-refuge biologique (rayon 2,5 m) au pied de la montée R-12"
+    },
+    {
+      "id": "T3_rack_bromo_N",
+      "prefab": "SM_SI_Archi_Rack_Bromo_01",
+      "layer": "architectural",
+      "pos": [
+        2.75,
+        -2.25,
+        0
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "role": "rack Bromo côté baie Vénus encadrant la sortie vers le caisson R-12"
+    },
+    {
+      "id": "T3_conduit_bridge_0",
+      "prefab": "SM_SI_Archi_Conduit_Bridge_01",
+      "layer": "architectural",
+      "pos": [
+        0.5,
+        -3.75,
+        1.75
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "role": "pont de gaines suspendu (tronçon Ouest) pour la traversée haute par lancers Lone Echo"
+    },
+    {
+      "id": "T3_conduit_bridge_1",
+      "prefab": "SM_SI_Archi_Conduit_Bridge_01",
+      "layer": "architectural",
+      "pos": [
+        1.5,
+        -3.75,
+        1.75
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "role": "pont de gaines suspendu (tronçon Est) menant vers la serre verticale"
+    },
+    {
+      "id": "T3_rail_floor_W",
+      "prefab": "SM_SI_Archi_Handrail_IVA_50cm_01",
+      "layer": "architectural",
+      "pos": [
+        -1.5,
+        -3.5,
+        0
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "role": "poignée IVA au sol devant le panneau électrique : cachette aplatie de 3,8 cm"
+    },
+    {
+      "id": "T3_rail_floor_E",
+      "prefab": "SM_SI_Archi_Handrail_IVA_50cm_01",
+      "layer": "architectural",
+      "pos": [
+        1.25,
+        -3.75,
+        0
+      ],
+      "rot": [
+        0,
+        0,
+        90
+      ],
+      "role": "poignée IVA au sol sur le caillebotis devant le relais : passage aplati de 3,8 cm hors patrouille"
+    },
+    {
+      "id": "T3_rail_bench_climb",
+      "prefab": "SM_SI_Archi_Handrail_IVA_25cm_01",
+      "layer": "architectural",
+      "pos": [
+        -0.5,
+        -4.9,
+        0.5
+      ],
+      "rot": [
+        0,
+        -90,
+        -90
+      ],
+      "off_grid": true,
+      "role": "poignée IVA verticale sur le flanc du banc Halden pour grimper vers RF3 et le nœud électrique"
+    },
+    {
+      "id": "T3_bioplant_entry",
+      "prefab": "SM_SI_Dress_BioPlant_Jar_01",
+      "layer": "dressing",
+      "pos": [
+        -3,
+        -2.25,
+        0
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "role": "plante en bocal au seuil d'entrée depuis le Tableau 2 : refuge biologique de rappel (rayon 1 m)"
+    },
+    {
+      "id": "T3_lamp_entry",
+      "prefab": "SM_SI_Dress_Indicator_Lamp_01",
+      "layer": "dressing",
+      "pos": [
+        -3,
+        -2.25,
+        0.32
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "role": "voyant vert-chaud du refuge d'entrée"
+    },
+    {
+      "id": "T3_crate_entry",
+      "prefab": "SM_SI_Dress_HaldenCrate_01",
+      "layer": "dressing",
+      "pos": [
+        -3,
+        -3.6,
+        0
+      ],
+      "rot": [
+        0,
+        0,
+        90
+      ],
+      "role": "caisse Halden d'instrumentation au seuil Ouest"
+    },
+    {
+      "id": "T3_crate_N",
+      "prefab": "SM_SI_Dress_HaldenCrate_01",
+      "layer": "dressing",
+      "pos": [
+        -0.8,
+        -2.3,
+        0
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "role": "caisse Halden formant un couvert sur le contournement Nord côté baie Vénus"
+    },
+    {
+      "id": "T3_battery_pack_W",
+      "prefab": "SM_SI_Dress_Battery_Pack_01",
+      "layer": "dressing",
+      "pos": [
+        -1.5,
+        -4.35,
+        0
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "role": "bloc-batterie Bromo au sol servant de marchepied vers le panneau électrique"
+    },
+    {
+      "id": "T3_battery_pack_N",
+      "prefab": "SM_SI_Dress_Battery_Pack_01",
+      "layer": "dressing",
+      "pos": [
+        0.6,
+        -2.55,
+        0
+      ],
+      "rot": [
+        0,
+        0,
+        90
+      ],
+      "role": "bloc-batterie Bromo sur la voie basse de contournement Nord"
+    },
+    {
+      "id": "T3_elec_node_main",
+      "prefab": "SM_SI_Dress_Elec_Node_01",
+      "layer": "dressing",
+      "pos": [
+        -1.25,
+        -5.56,
+        1.02
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "role": "nœud électrique Bromo (contact condensateur) où la glue absorbe sa charge électrique"
+    },
+    {
+      "id": "T3_lock_relay",
+      "prefab": "SM_SI_Dress_Lock_Relay_01",
+      "layer": "dressing",
+      "pos": [
+        1.5,
+        -4.76,
+        0.65
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "role": "relais de verrouillage magnétique Halden à alimenter par la charge électrique de la glue"
+    },
+    {
+      "id": "T3_lamp_relay",
+      "prefab": "SM_SI_Dress_Indicator_Lamp_01",
+      "layer": "dressing",
+      "pos": [
+        1.5,
+        -4.76,
+        0.95
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "role": "voyant de statut du relais Halden (rouge verrouillé → ambre/vert déverrouillé)"
+    },
+    {
+      "id": "T3_lamp_greenhouse",
+      "prefab": "SM_SI_Dress_Indicator_Lamp_01",
+      "layer": "dressing",
+      "pos": [
+        2.75,
+        -5.25,
+        2
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "role": "voyant vert doux au sommet de la serre verticale refuge"
+    },
+    {
+      "id": "T3_warning_beacon_W",
+      "prefab": "SM_SI_Dress_Warning_Beacon_01",
+      "layer": "dressing",
+      "pos": [
+        -2.25,
+        -5.25,
+        2
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "role": "balise ambrée de veille (Quart 3) au-dessus du rack Bromo Ouest"
+    },
+    {
+      "id": "T3_warning_beacon_E",
+      "prefab": "SM_SI_Dress_Warning_Beacon_01",
+      "layer": "dressing",
+      "pos": [
+        1.5,
+        -5.25,
+        2
+      ],
+      "rot": [
+        0,
+        0,
+        0
+      ],
+      "role": "balise ambrée de veille (Quart 3) au-dessus du rack Bromo Est"
+    },
+    {
+      "id": "T3_pip_niche",
+      "prefab": "SM_SI_Dress_Pip_Niche_01",
+      "layer": "dressing",
+      "pos": [
+        0,
+        -5.9,
+        2.25
+      ],
+      "rot": [
+        -90,
+        0,
+        0
+      ],
+      "role": "niche murale de Pip (Guardian CP-04) dominant le banc Halden et le relais"
+    },
+    {
+      "id": "T3_cable_loop_W",
+      "prefab": "SM_SI_Dress_Cable_Loop_01",
+      "layer": "dressing",
+      "pos": [
+        -1.5,
+        -5.9,
+        3.04
+      ],
+      "rot": [
+        -90,
+        0,
+        0
+      ],
+      "role": "boucle de câble haute tension au-dessus du panneau électrique"
+    },
+    {
+      "id": "T3_cable_loop_E",
+      "prefab": "SM_SI_Dress_Cable_Loop_01",
+      "layer": "dressing",
+      "pos": [
+        0.5,
+        -5.9,
+        3.04
+      ],
+      "rot": [
+        -90,
+        0,
+        0
+      ],
+      "role": "boucle de câble au-dessus du banc d'essais Halden"
+    }
+  ],
+  "annotations": {
+    "passages": [
+      {
+        "id": "entree_couloir_halden",
+        "mode": "walk",
+        "center": [
+          -3,
+          -2.68,
+          0.03
+        ],
+        "axis": [
+          0,
+          -1,
+          0
+        ],
+        "between": [
+          "T3_bioplant_entry",
+          "T3_crate_entry"
+        ],
+        "clearance": 0.61,
+        "note": "passage libre de 61 cm entre la plante d'entrée et la caisse Halden"
+      },
+      {
+        "id": "sous_poignee_W",
+        "mode": "squeeze",
+        "center": [
+          -1.5,
+          -3.5,
+          0.02
+        ],
+        "axis": [
+          0,
+          -1,
+          0
+        ],
+        "between": [
+          "T3_rail_floor_W",
+          "T3_grate_1_2"
+        ],
+        "clearance": 0.038,
+        "note": "dégagement mesuré 3,8 cm sous la poignée IVA Ouest : la glue aplatie (2 cm) s'y abrite"
+      },
+      {
+        "id": "acces_panneau_elec",
+        "mode": "walk",
+        "center": [
+          -1.35,
+          -4.85,
+          0.03
+        ],
+        "axis": [
+          0,
+          -1,
+          0
+        ],
+        "between": [
+          "T3_battery_pack_W",
+          "T3_elec_panel_W"
+        ],
+        "clearance": 0.68,
+        "note": "accès dégagé entre le bloc-batterie et le pied du panneau électrique"
+      },
+      {
+        "id": "couloir_banc_rack_E",
+        "mode": "walk",
+        "center": [
+          0.84,
+          -5.25,
+          0.03
+        ],
+        "axis": [
+          0,
+          -1,
+          0
+        ],
+        "between": [
+          "T3_halden_bench",
+          "T3_rack_bromo_E"
+        ],
+        "clearance": 0.275,
+        "note": "interstice technique de 27,5 cm entre le banc Halden et le rack Bromo Est"
+      },
+      {
+        "id": "sous_poignee_E",
+        "mode": "squeeze",
+        "center": [
+          1.25,
+          -3.75,
+          0.02
+        ],
+        "axis": [
+          1,
+          0,
+          0
+        ],
+        "between": [
+          "T3_rail_floor_E",
+          "T3_grate_4_2"
+        ],
+        "clearance": 0.038,
+        "note": "dégagement mesuré 3,8 cm sous la poignée IVA Est devant le relais magnétique"
+      },
+      {
+        "id": "seuil_serre_verticale",
+        "mode": "walk",
+        "center": [
+          2.14,
+          -5.25,
+          0.03
+        ],
+        "axis": [
+          1,
+          0,
+          0
+        ],
+        "between": [
+          "T3_rack_bromo_E",
+          "T3_vertical_greenhouse"
+        ],
+        "clearance": 0.225,
+        "note": "passage latéral de 22,5 cm vers la serre verticale refuge"
+      },
+      {
+        "id": "sortie_vers_R12",
+        "mode": "walk",
+        "center": [
+          2.75,
+          -3.79,
+          0.03
+        ],
+        "axis": [
+          1,
+          0,
+          0
+        ],
+        "between": [
+          "T3_vertical_greenhouse",
+          "T3_rack_bromo_N"
+        ],
+        "clearance": 2.22,
+        "note": "ouverture de 2,22 m vers le labo Halden et l'ascension vers R-12"
+      }
+    ],
+    "glue_paths": [
+      {
+        "id": "voie_charge_relais",
+        "from": "T3_bioplant_entry",
+        "to": "T3_vertical_greenhouse",
+        "type": "crawl+squeeze+electric",
+        "via": [
+          "T3_rail_floor_W",
+          "T3_elec_node_main",
+          "T3_halden_case_RF3",
+          "T3_lock_relay",
+          "T3_rail_floor_E"
+        ],
+        "points": [
+          [
+            -3,
+            -2.25,
+            0
+          ],
+          [
+            -2.2,
+            -3,
+            0
+          ],
+          [
+            -1.5,
+            -3.5,
+            0
+          ],
+          [
+            -1.5,
+            -4.35,
+            0.22
+          ],
+          [
+            -1.25,
+            -5.56,
+            1.15
+          ],
+          [
+            -0.5,
+            -4.9,
+            0.9
+          ],
+          [
+            0,
+            -5.25,
+            0.9
+          ],
+          [
+            0.84,
+            -4.9,
+            0
+          ],
+          [
+            1.25,
+            -3.75,
+            0
+          ],
+          [
+            1.5,
+            -4.76,
+            0.65
+          ],
+          [
+            2.75,
+            -5.25,
+            0
+          ]
+        ]
+      },
+      {
+        "id": "voie_haute_gaines",
+        "from": "T3_bioplant_entry",
+        "to": "T3_vertical_greenhouse",
+        "type": "climb+launch+buoyancy",
+        "via": [
+          "T3_rail_bench_climb",
+          "T3_halden_case_RF3",
+          "T3_conduit_bridge_0",
+          "T3_conduit_bridge_1"
+        ],
+        "points": [
+          [
+            -3,
+            -2.25,
+            0
+          ],
+          [
+            -1.25,
+            -5.56,
+            1.15
+          ],
+          [
+            -0.5,
+            -4.9,
+            0.9
+          ],
+          [
+            0,
+            -5.25,
+            1.66
+          ],
+          [
+            0.5,
+            -3.75,
+            1.93
+          ],
+          [
+            1.5,
+            -3.75,
+            1.93
+          ],
+          [
+            2.75,
+            -5.25,
+            1.4
+          ]
+        ]
+      },
+      {
+        "id": "voie_nord_furtive",
+        "from": "T3_bioplant_entry",
+        "to": "T3_vertical_greenhouse",
+        "type": "crawl+stealth",
+        "via": [
+          "T3_crate_N",
+          "T3_battery_pack_N",
+          "T3_rail_floor_E"
+        ],
+        "points": [
+          [
+            -3,
+            -2.25,
+            0
+          ],
+          [
+            -1.6,
+            -2.25,
+            0
+          ],
+          [
+            -0.8,
+            -2.75,
+            0
+          ],
+          [
+            0.6,
+            -2.85,
+            0
+          ],
+          [
+            1.25,
+            -3.75,
+            0
+          ],
+          [
+            2.2,
+            -4.6,
+            0
+          ],
+          [
+            2.75,
+            -5.25,
+            0
+          ]
+        ]
+      }
+    ],
+    "launch_lines": [
+      {
+        "id": "caisson_vers_pont_gaines",
+        "from": [
+          0,
+          -5.1,
+          1.66
+        ],
+        "to": [
+          0.5,
+          -3.75,
+          1.93
+        ],
+        "speed": 2.4,
+        "note": "lancer Lone Echo depuis le dessus du caisson Halden RF3 vers le pont de gaines suspendu"
+      },
+      {
+        "id": "pont_gaines_vers_serre",
+        "from": [
+          1.8,
+          -3.75,
+          1.93
+        ],
+        "to": [
+          2.75,
+          -4.95,
+          1.45
+        ],
+        "speed": 2.8,
+        "note": "lancer ou dérive en vessie de flottaison depuis le pont de gaines vers la serre verticale"
+      }
+    ],
+    "bio_refuges": [
+      {
+        "id": "plante_seuil_halden",
+        "piece": "T3_bioplant_entry",
+        "pos": [
+          -3,
+          -2.25,
+          0.16
+        ],
+        "radius": 1,
+        "source": "plante en bocal",
+        "note": "refuge de départ en continuité du Tableau 2"
+      },
+      {
+        "id": "serre_verticale_R12",
+        "piece": "T3_vertical_greenhouse",
+        "pos": [
+          2.75,
+          -5.25,
+          0.85
+        ],
+        "radius": 2.5,
+        "source": "serre verticale hydroponique",
+        "note": "grand îlot-refuge permanent au pied de la montée vers R-12"
+      }
+    ],
+    "cleaner_patrols": [
+      {
+        "id": "patrouille_couloir_halden",
+        "actor": "cleaner_bot",
+        "surface": "sol",
+        "quart": "3",
+        "points": [
+          [
+            -0.5,
+            -3.85,
+            0
+          ],
+          [
+            1.8,
+            -3.85,
+            0
+          ],
+          [
+            1.8,
+            -2.95,
+            0
+          ],
+          [
+            -0.5,
+            -2.95,
+            0
+          ]
+        ],
+        "speed": 0.32,
+        "pause_s": 1,
+        "sense_radius": 0.9,
+        "note": "patrouille active du Quart 3 sur la tranchée centrale ; neutralisable 6 s par court-circuit électrique de la glue"
+      }
+    ],
+    "pip_cues": [
+      {
+        "id": "pip_niche_halden",
+        "piece": "T3_pip_niche",
+        "pos": [
+          0,
+          -5.84,
+          2.25
+        ],
+        "cue": "pulse bleu-ambré pointant le nœud électrique Bromo puis le relais Halden dès que la glue approche",
+        "bio_bubble": false
+      }
+    ],
+    "sight_lines": [
+      {
+        "id": "vue_depart_noeud_elec",
+        "from": [
+          -3,
+          -2.25,
+          0.05
+        ],
+        "to": [
+          -1.25,
+          -5.56,
+          1.15
+        ],
+        "note": "depuis le départ, les balises ambrées et le crépitement du nœud Bromo attirent immédiatement le regard"
+      },
+      {
+        "id": "vue_banc_serre_verticale",
+        "from": [
+          0,
+          -5.25,
+          1.15
+        ],
+        "to": [
+          2.75,
+          -5.25,
+          1.4
+        ],
+        "note": "depuis le banc Halden RF3, la lueur vert-chaud de la serre verticale et le relais magnétique sont parfaitement lisibles"
+      }
+    ]
+  },
+  "budgets": {
+    "tris_total": 150000,
+    "materials": 12,
+    "draw_calls": 150
+  },
+  "sources": [
+    "Docs/station-invaders-level-design.md (v3 finale)",
+    "Docs/methode-level-design-modulaire.md",
+    "NASA ISS International Standard Payload Rack (ISPR) — 2,00 × 1,05 × 0,86 m",
+    "NASA ISS Destiny Lab / Columbus Utility Distribution Panel (UDP) & SPDA",
+    "NASA ISS Microgravity Science Glovebox (MSG) / Columbus Biolab workbench",
+    "NASA ISS Veggie / Ohalo-III / EDEN ISS vertical hydroponic rack",
+    "NASA ISS Destiny Standoff Cable Raceway & RPCM 120 V DC utility tap"
+  ],
+  "gates": {
+    "recherche": {
+      "status": "pending",
+      "note": "dossier de références spatiales (ISS Destiny UDP, MSG/Biolab, Veggie/EDEN ISS, ISPR) préparé ; validation Steve attendue"
+    },
+    "blueprint": {
+      "status": "pending",
+      "note": "blueprint modulaire du Tableau 3 proposé ; validation Steve attendue avant modélisation finale"
+    },
+    "fiches_kit": {
+      "status": "pending",
+      "note": "catalogue des 23 pièces (14 réutilisées des Tableaux 1–2 + 9 nouvelles) prêt pour validation"
+    }
+  }
+}

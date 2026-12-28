@@ -25,10 +25,10 @@ namespace StationInvaders.Morphing
         [Header("Dimensions au repos (m)")]
         public float restHeight = 0.060f;
         public float restWidth = 0.045f;
-        [Tooltip("Hauteur relative de la forme « ecrase » (4,2 cm / 6 cm = 0,70).")]
-        public float squashHeightFactor = 0.70f;
-        [Tooltip("Élargissement relatif de la forme « ecrase ».")]
-        public float squashWidthFactor = 1.25f;
+        [Tooltip("Hauteur relative de la forme « ecrase » (2,0 cm / 6,0 cm = 1/3 pour passer sous les poignées IVA de 3,8 cm).")]
+        public float squashHeightFactor = 1f / 3f;
+        [Tooltip("Élargissement relatif de la forme « ecrase » à volume constant (sqrt(3) ≈ 1,7321).")]
+        public float squashWidthFactor = 1.7320508f;
         [Tooltip("Hauteur relative de la forme « gonfle » (8,4 cm / 6 cm = 1,40).")]
         public float inflateHeightFactor = 1.40f;
         public float inflateWidthFactor = 1.40f;
@@ -67,6 +67,10 @@ namespace StationInvaders.Morphing
         /// <summary>Hauteur physique actuelle de la glue (collider), en mètres.</summary>
         public float CurrentHeight { get; private set; }
         public float CurrentWidth { get; private set; }
+        /// <summary>Rapport de volume courant (w^2 * h / volume repos) ; proche de 1 en aplatissement 2 cm.</summary>
+        public float CurrentVolumeRatio { get; private set; } = 1f;
+        /// <summary>Vrai si la hauteur physique actuelle passe sous le dégagement indiqué (ex. 0,038 m sous poignée IVA).</summary>
+        public bool CanPassUnderClearance(float clearanceMeters, float safetyMargin = 0.002f) => CurrentHeight + safetyMargin <= clearanceMeters;
         public bool UsedFallbackScale { get; private set; }
         public Color CamouflageSurfaceColor { get; private set; }
         public bool CamouflageSurfaceFound { get; private set; }
@@ -156,8 +160,12 @@ namespace StationInvaders.Morphing
             shapeKeys.Apply(inflate, squash);
             UsedFallbackScale = !shapeKeys.HasShapeKeys;
 
-            float h = Mathf.Lerp(1f, squashHeightFactor, squash) * Mathf.Lerp(1f, inflateHeightFactor, inflate) * SizeScale;
-            float w = Mathf.Lerp(1f, squashWidthFactor, squash) * Mathf.Lerp(1f, inflateWidthFactor, inflate) * SizeScale;
+            float hRatio = Mathf.Lerp(1f, squashHeightFactor, squash);
+            // Volume-preserving horizontal spread during flatten-to-2cm: w^2 * h == 1.
+            float wRatio = squash > 0.0001f ? (1f / Mathf.Sqrt(Mathf.Max(0.15f, hRatio))) : 1f;
+            float h = hRatio * Mathf.Lerp(1f, inflateHeightFactor, inflate) * SizeScale;
+            float w = wRatio * Mathf.Lerp(1f, inflateWidthFactor, inflate) * SizeScale;
+            CurrentVolumeRatio = wRatio * wRatio * hRatio;
             // La torsion affine un peu la silhouette de face : aide à se faufiler, sans changer la hauteur.
             w *= Mathf.Lerp(1f, 0.9f, Mathf.Abs(Twist));
             CurrentHeight = restHeight * h;

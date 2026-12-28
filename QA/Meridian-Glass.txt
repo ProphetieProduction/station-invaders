@@ -1,0 +1,46 @@
+Android IL2CPP, PICO OS 6.3 emulator. 26 December 2026. Automated right-controller input, eye captures.
+SHA-256 B1DA26FE0FD6D242114691248050F7B7F0FA2B4E8CD8B4E134BEE140335E2B96
+Route-261226-074925 using Test-MeridianRoute.ps1 -Install -Solo -Clouds -Capture. Full log in Unity/Logs/StationPico.
+
+[Orbit QA] 30 Hz replay, steps=8 solo-right
+[Meridian] arrival=True stereo=True eye=0x0 tracked=449
+[Meridian] budget room=title visible mesh slots~66 tris~228248 wall excludes=354/203798 distance slots=13 merged lab=117 crew=107 reused payload=12416944 B distant sections=0 saved tris~0 lock excluded tris~0 middle floors=0 saved floor tris~0
+[Orbit QA] CLOUD Family n=98 scene=1.43 clock=0.00 flat=0.00 grip=0.00 gate=False pos=(0.00, 0.00, -10.85)
+[Orbit QA] CLOUD photo=Cloud-8DF634EB94E96FE-Family.png
+[Orbit QA] CLOUD FamilyRight n=101 scene=1.53 clock=0.00 flat=0.00 grip=0.00 gate=False pos=(0.00, 0.00, -10.85)
+[Orbit QA] CLOUD photo=Cloud-8DF634EB94E96FE-FamilyRight.png
+[Orbit QA] CLOUD Echo n=164 scene=3.63 clock=0.00 flat=1.00 grip=0.00 gate=False pos=(0.00, 0.00, -10.85)
+[Orbit QA] CLOUD photo=Cloud-8DF634EB94E96FE-Echo.png
+[Orbit QA] CLOUD Intake n=271 scene=7.20 clock=0.00 flat=0.00 grip=0.00 gate=False pos=(0.00, 0.00, -10.85)
+[Orbit QA] CLOUD photo=Cloud-8DF634EB94E96FE-Intake.png
+[Meridian] 32.9 fps, max frame 447 ms. XR True stereo=True eye=1536x1536 at (0.00, 0.00, -10.85) garden=False time=0.0.
+[Orbit QA] CLOUD Ring n=365 scene=10.00 clock=0.00 flat=0.00 grip=0.00 gate=False pos=(0.00, 0.00, -10.85)
+[Orbit QA] CLOUD photo=Cloud-8DF634EB94E96FE-Ring.png
+[Orbit QA] CLOUD RingRight n=369 scene=10.00 clock=0.00 flat=0.00 grip=0.00 gate=False pos=(0.00, 0.00, -10.85)
+[Orbit QA] CLOUD photo=Cloud-8DF634EB94E96FE-RingRight.png
+[Orbit QA] CLOUD Hold n=401 scene=10.50 clock=0.00 flat=0.00 grip=1.00 gate=False pos=(0.00, 0.00, -10.85)
+[Orbit QA] CLOUD photo=Cloud-8DF634EB94E96FE-Hold.png
+[Orbit QA] CLOUD HoldRight n=404 scene=10.60 clock=0.00 flat=0.00 grip=1.00 gate=False pos=(0.00, 0.00, -10.85)
+[Orbit QA] CLOUD photo=Cloud-8DF634EB94E96FE-HoldRight.png
+[Orbit QA] CLOUD Bench n=526 scene=14.67 clock=0.00 flat=0.00 grip=0.00 gate=False pos=(0.00, 0.00, -10.85)
+[Orbit QA] CLOUD photo=Cloud-8DF634EB94E96FE-Bench.png
+[Orbit QA] CLOUD BenchRight n=530 scene=14.80 clock=0.00 flat=0.00 grip=0.00 gate=False pos=(0.00, 0.00, -10.85)
+[Orbit QA] CLOUD photo=Cloud-8DF634EB94E96FE-BenchRight.png
+[Orbit QA] CLOUD Hand n=582 scene=16.53 clock=0.00 flat=0.00 grip=0.00 gate=False pos=(0.00, 0.00, -10.85)
+[Orbit QA] CLOUD photo=Cloud-8DF634EB94E96FE-Hand.png
+[Orbit QA] CLOUD Lift n=615 scene=17.63 clock=0.00 flat=0.00 grip=0.00 gate=False pos=(0.00, 0.00, -10.85)
+[Orbit QA] CLOUD photo=Cloud-8DF634EB94E96FE-Lift.png
+[Orbit QA] CLOUD Walk n=667 scene=19.37 clock=0.00 flat=0.00 grip=0.00 gate=False pos=(0.00, 0.00, -10.85)
+[Orbit QA] CLOUD photo=Cloud-8DF634EB94E96FE-Walk.png
+[Orbit QA] CLOUD Signal n=730 scene=21.47 clock=0.00 flat=0.00 grip=0.00 gate=False pos=(0.00, 0.00, -10.85)
+[Orbit QA] CLOUD photo=Cloud-8DF634EB94E96FE-Signal.png
+[Meridian] 41.1 fps, max frame 650 ms. XR True stereo=True eye=1536x1536 at (0.00, 0.00, -10.85) garden=False time=0.0.
+[Orbit QA] CLOUD Answer n=793 scene=23.57 clock=0.00 flat=0.00 grip=0.00 gate=False pos=(0.00, 0.00, -10.85)
+[Orbit QA] CLOUD photo=Cloud-8DF634EB94E96FE-Answer.png
+[Meridian] departure (0.00, 0.00, 14.60) solo=True right=True left=False
+[Meridian] budget room=Meridian visible mesh slots~68 tris~228052 wall excludes=0/0 distance slots=135 merged lab=117 crew=107 reused payload=12416944 B distant sections=0 saved tris~0 lock excluded tris~0 middle floors=0 saved floor tris~0
+[Orbit QA] CLOUD Release n=843 scene=0.00 clock=0.00 flat=0.00 grip=0.00 gate=True pos=(0.00, 0.00, 14.60)
+[Orbit QA] CLOUD photo=Cloud-8DF634EB94E96FE-Release.png
+[Orbit QA] CLOUD Entry n=893 scene=0.00 clock=1.40 flat=0.00 grip=0.00 gate=False pos=(0.00, 0.00, 14.89)
+[Orbit QA] CLOUD photo=Cloud-8DF634EB94E96FE-Entry.png
+[Orbit QA] PASS Clouds family=True squeeze=True pause=True grip=True carry=True touch=True release=True clean=True n=924 t=2.43 max=0.0100m

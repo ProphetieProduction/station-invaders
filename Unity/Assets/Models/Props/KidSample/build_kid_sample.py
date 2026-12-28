@@ -1,5 +1,5 @@
 # Le Petit (echantillon de glue) + capsule de confinement lumineuse du labo Halden Instruments
-# Station Invaders
+# T-000813 - Station Invaders (PICO Space Program)
 #
 # Script Blender reproductible (Blender 5.2 LTS, mode headless) :
 #   blender -b --factory-startup -P build_kid_sample.py

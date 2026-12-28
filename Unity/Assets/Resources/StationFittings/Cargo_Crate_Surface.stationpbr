@@ -1,0 +1,15 @@
+{
+  "albedo": "Cargo_Crate_Albedo.jpg",
+  "color": [
+    1,
+    1,
+    1,
+    1
+  ],
+  "normal": true,
+  "normalScale": 1,
+  "occlusion": 1,
+  "doubleSided": true,
+  "cut": false,
+  "cutoff": 0.5
+}

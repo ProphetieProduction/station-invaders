@@ -1,0 +1,44 @@
+Android IL2CPP, PICO OS 6.3 emulator. 26 December 2026. Automated right-controller input, no screenshots.
+SHA-256 0A8B5D04317992F96805F2A532865E4C0BDFAB6883F7D35AF7803F7CF3EFA0F1
+Route-261226-065725 using Test-MeridianRoute.ps1 -Solo -ReleaseLift. Full local log in Unity/Logs/StationPico.
+
+[Meridian] arrival=True stereo=True eye=0x0 tracked=445
+[Meridian] budget room=title visible mesh slots~62 tris~228248 wall excludes=354/203798 distance slots=13 merged lab=117 crew=107 reused payload=12416944 B distant sections=0 saved tris~0 lock excluded tris~0 middle floors=0 saved floor tris~0
+[Meridian] budget room=Meridian visible mesh slots~77 tris~229898 wall excludes=0/0 distance slots=130 merged lab=117 crew=107 reused payload=12416944 B distant sections=0 saved tris~0 lock excluded tris~0 middle floors=0 saved floor tris~0
+[Meridian] 34.1 fps, max frame 449 ms. XR True stereo=True eye=1536x1536 at (0.00, 0.00, 16.38) garden=True time=10.0.
+[Meridian] 41.6 fps, max frame 220 ms. XR True stereo=True eye=1536x1536 at (-2.13, 0.00, 16.70) garden=True time=23.9.
+[Meridian] 53.2 fps, max frame 76 ms. XR True stereo=True eye=1536x1536 at (-3.87, 0.00, 18.14) garden=True time=73.4.
+[Meridian] 59.7 fps, max frame 32 ms. XR True stereo=True eye=1536x1536 at (-5.47, 0.00, 21.96) garden=True time=93.3.
+[Meridian] 59.9 fps, max frame 29 ms. XR True stereo=True eye=1536x1536 at (0.27, 0.00, 21.96) garden=True time=113.3.
+[Meridian] 51.6 fps, max frame 98 ms. XR True stereo=True eye=1536x1536 at (5.28, 0.00, 21.96) garden=True time=130.5.
+[Meridian] 53.2 fps, max frame 76 ms. XR True stereo=True eye=1536x1536 at (5.17, 3.79, 30.21) garden=True time=148.2.
+[Meridian] 59.3 fps, max frame 39 ms. XR True stereo=True eye=1536x1536 at (1.81, 0.00, 31.13) garden=True time=168.0.
+[Meridian] 56.4 fps, max frame 65 ms. XR True stereo=True eye=1536x1536 at (0.18, 0.00, 33.92) garden=True time=186.8.
+[Meridian] budget room=nursery visible mesh slots~30 tris~175610 wall excludes=83/75264 distance slots=180 merged lab=117 crew=107 reused payload=12416944 B distant sections=0 saved tris~0 lock excluded tris~0 middle floors=0 saved floor tris~0
+[Meridian] 56.8 fps, max frame 94 ms. XR True stereo=True eye=1536x1536 at (0.18, 0.00, 39.62) garden=True time=205.8.
+[Meridian] 59.9 fps, max frame 35 ms. XR True stereo=True eye=1536x1536 at (0.18, 0.00, 41.68) garden=True time=225.8.
+[Meridian] budget room=Meridian visible mesh slots~242 tris~298783 wall excludes=96/79560 distance slots=164 merged lab=117 crew=107 reused payload=12416944 B distant sections=12 saved tris~71904 lock excluded tris~81114 middle floors=0 saved floor tris~0
+[Meridian] 60.0 fps, max frame 26 ms. XR True stereo=True eye=1536x1536 at (0.00, 1.19, 13.93) garden=True time=245.8.
+[Meridian] budget room=Halden visible mesh slots~326 tris~315005 wall excludes=0/0 distance slots=133 merged lab=117 crew=107 reused payload=12416944 B distant sections=4 saved tris~23872 lock excluded tris~0 middle floors=3 saved floor tris~19920
+[Orbit QA] Nursery to Halden 6814
+[Meridian] 59.9 fps, max frame 31 ms. XR True stereo=True eye=1536x1536 at (4.80, 0.73, -3.98) garden=False time=285.6.
+[Meridian] 59.6 fps, max frame 33 ms. XR True stereo=True eye=1536x1536 at (4.10, 0.00, -3.12) garden=False time=305.5.
+[Meridian] 60.0 fps, max frame 24 ms. XR True stereo=True eye=1536x1536 at (4.10, 0.00, 2.88) garden=False time=325.5.
+[Meridian] 59.9 fps, max frame 36 ms. XR True stereo=True eye=1536x1536 at (5.01, 0.00, 5.97) garden=False time=345.5.
+[Meridian] 60.0 fps, max frame 26 ms. XR True stereo=True eye=1536x1536 at (5.01, 0.36, 7.47) garden=False time=578.0.
+[Meridian] 60.0 fps, max frame 23 ms. XR True stereo=True eye=1536x1536 at (5.01, 0.36, 7.47) garden=False time=938.0.
+[Meridian] 60.0 fps, max frame 23 ms. XR True stereo=True eye=1536x1536 at (5.01, 0.00, 3.82) garden=False time=986.3.
+[Orbit QA] SOLO pinned at 10832
+[Orbit QA] 10946 t=995.92 (4.300, 0.000, 3.971) fwd=(-0.55, 0.00, -0.83) cold=0.0 draw=1.00 True/True/True/True/True/True/1/False/0/Rest/False
+[Orbit QA] SOLO paired launch at 10946
+[Orbit QA] 10947 t=995.95 (4.238, 0.034, 3.879) fwd=(-0.56, 0.00, -0.83) cold=0.0 draw=1.00 True/True/True/True/True/True/1/False/0/Rest/False
+[Meridian] 59.6 fps, max frame 39 ms. XR True stereo=True eye=1536x1536 at (-4.19, 4.53, -8.56) garden=False time=1006.2.
+[Orbit QA] 11697 t=1020.95 (-4.194, 8.463, -8.562) fwd=(-0.04, 0.00, 1.00) cold=0.0 draw=0.00 True/True/True/True/True/True/3/False/0/Rest/False
+[Meridian] 60.0 fps, max frame 23 ms. XR True stereo=True eye=1536x1536 at (-4.19, 2.67, -8.56) garden=False time=1026.2.
+[Orbit QA] 11880 t=1027.04 (-4.194, 1.753, -8.562) fwd=(-0.04, 0.00, 1.00) cold=1.1 draw=0.00 True/True/True/True/True/True/3/False/0/Rest/False
+[Meridian] 60.0 fps, max frame 24 ms. XR True stereo=True eye=1536x1536 at (-4.23, 0.00, -7.78) garden=False time=1046.2.
+[Meridian] 60.0 fps, max frame 24 ms. XR True stereo=True eye=1536x1536 at (-3.87, 0.02, -6.97) garden=False time=1066.2.
+[Meridian] 60.0 fps, max frame 25 ms. XR True stereo=True eye=1536x1536 at (-3.87, 0.02, -6.97) garden=False time=1086.2.
+[Meridian] 59.9 fps, max frame 24 ms. XR True stereo=True eye=1536x1536 at (-3.87, 0.02, -6.97) garden=False time=1106.2.
+[Orbit QA] 14516 t=1114.89 (-3.866, 0.024, -6.966) fwd=(1.00, 0.00, 0.04) cold=0.0 draw=0.00 True/True/True/True/True/True/3/True/5/Rest/True
+[Orbit QA] PASS witnessed and answered n=14516 t=1114.89 max=0.1181m

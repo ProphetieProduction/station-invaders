@@ -1,0 +1,38 @@
+Meridian / Windows editor session / 26 December 2026
+QA/MeridianTraversal.txt, 30 simulated frames per second. T advances the watch in shelter.
+Here in metres. Gas, pulse clip and reply mask follow gear. Coordinates use local decimal commas.
+This trace predates the Android build. It is not a PICO performance measurement.
+
+1 t=0,0  (0.000, 0.000, -10.850) up=(0.0, 1.0, 0.0) cold=0,0 gear=False/False/0 fwd=(0.00, 0.00, 1.00) draw=0,0 tray=0,0 bots=(1.7, 0.0, -3.0)(-1.7, 0.0, 9.0) Soo=(-2.6, 0.0, -7.0)
+42 t=0,1 Enter (0.000, 0.000, 14.600) up=(0.0, 1.0, 0.0) cold=0,0 gear=False/False/0 fwd=(0.00, 0.00, 1.00) draw=0,0 tray=0,0 bots=(1.7, 0.0, -3.0)(-1.7, 0.0, 9.0) Soo=(-2.6, 0.0, -7.0)
+QUEST 42 (0,00 0,00 14,60) film 0,0 Brine=False Aster=False door=False colony=False drone=(3.59, 0.00, 18.30) Meridian   /   Find the two voices behind the glass
+1134 t=68,2 Q (-3.871, 0.000, 16.700) up=(0.0, 1.0, 0.0) cold=0,0 gear=False/False/0 fwd=(0.00, 0.00, 1.00) draw=0,0 tray=0,0 bots=(-0.9, 0.0, -8.7)(-1.7, 0.0, 5.0) Soo=(-2.6, 0.0, -7.0)
+QUEST 1134 (-3,87 0,00 16,70) film 26,0 Brine=False Aster=False door=False colony=False drone=(-7.40, 0.00, 22.00) Brine film charged    /    26 s to find the blue vessel
+1902 t=93,8 Q (-5.962, 0.000, 21.989) up=(0.0, 1.0, 0.0) cold=0,0 gear=False/False/0 fwd=(0.00, 0.00, 1.00) draw=0,0 tray=0,0 bots=(1.6, 0.0, -9.0)(-0.6, 0.0, 1.2) Soo=(-2.6, 0.0, -7.0)
+QUEST 1902 (-5,96 0,00 21,99) film 0,0 Brine=True Aster=False door=False colony=False drone=(-6.51, 0.00, 26.66) Brine joined you    /    Q shorts a nearby sweeper
+3626 t=151,3 Q (5.172, 3.790, 30.222) up=(0.0, 1.0, 0.0) cold=0,0 gear=True/False/0 fwd=(0.00, 0.00, 1.00) draw=0,0 tray=0,0 bots=(-1.6, 0.0, -1.0)(0.4, 0.0, 8.9) Soo=(-4.2, 5.1, -8.5)
+QUEST 3626 (5,17 3,79 30,22) film 0,0 Brine=True Aster=True door=False colony=False drone=(3.57, 0.00, 24.30) Aster joined you    /    Hold Space to slow your fall
+4425 t=177,9 K (-0.002, 0.000, 32.694) up=(0.0, 1.0, 0.0) cold=0,4 gear=True/False/0 fwd=(0.00, 0.00, 1.00) draw=0,0 tray=0,0 bots=(-1.7, 0.0, -6.2)(-1.6, 0.0, 9.0) Soo=(-4.3, 8.5, -6.2)
+QUEST 4425 (0,00 0,00 32,69) film 0,0 Brine=True Aster=True door=True colony=False drone=(3.60, 0.00, 18.52) The three of you open the vault
+5624 t=217,9 Q (-0.002, 0.000, 43.655) up=(0.0, 1.0, 0.0) cold=0,0 gear=True/False/0 fwd=(0.00, 0.00, 1.00) draw=0,0 tray=0,0 bots=(1.6, 0.0, -9.0)(-1.4, 0.0, 1.2) Soo=(-4.3, 8.5, -6.2)
+QUEST 5624 (0,00 0,00 43,65) film 0,0 Brine=True Aster=True door=True colony=True drone=(-4.89, 0.00, 18.31) The seed vault is alive. Take its pulse to the red plate.
+6044 t=231,9 Q (-0.002, 0.000, 40.401) up=(0.0, 1.0, 0.0) cold=0,0 gear=True/False/0 fwd=(-0.01, 0.00, 1.00) draw=0,0 tray=0,0 bots=(1.6, 0.0, -6.8)(1.6, 0.0, 1.0) Soo=(-4.3, 8.5, -6.2)
+QUEST 6044 (0,00 0,00 40,40) film 0,0 Brine=True Aster=True door=True colony=True drone=(-7.36, 0.00, 18.87) Pollen express   /   Latch engaged
+6814 t=257,6  (4.095, 0.000, -3.980) up=(0.0, 1.0, 0.0) cold=0,0 gear=True/False/0 fwd=(0.00, 0.00, 1.00) draw=0,0 tray=0,7 bots=(1.6, 0.0, -6.6)(1.6, 0.0, 1.0) Soo=(-3.0, 0.0, -1.0)
+QUEST 6814 (4,10 0,00 -3,98) film 0,0 Brine=True Aster=True door=True colony=True drone=(-7.39, 0.00, 24.44) Halden    /    Watch for the instrument drawer
+CHECK Nursery to Halden   6814 frames
+7178 t=290,7 D (3.985, 0.932, -3.980) up=(0.0, 1.0, 0.0) cold=0,0 gear=True/True/0 fwd=(0.00, 0.00, 1.00) draw=0,0 tray=1,0 bots=(0.6, 0.0, -1.2)(1.8, 0.0, 7.9) Soo=(-3.0, 0.0, -0.5)
+QUEST 7178 (3,98 0,93 -3,98) film 0,0 Brine=True Aster=True door=True colony=True drone=(-2.56, 0.00, 26.70) Pulse clip   /   Touch both cultures with Q
+8918 t=348,6 Q (5.005, 0.360, 7.473) up=(0.0, 1.0, 0.0) cold=0,0 gear=True/True/1 fwd=(0.00, 0.00, 1.00) draw=0,0 tray=1,0 bots=(-2.0, 0.0, -6.1)(-1.7, 0.0, 5.1) Soo=(-3.0, 0.0, -0.5)
+QUEST 8918 (5,00 0,36 7,47) film 0,0 Brine=True Aster=True door=True colony=True drone=(3.59, 0.00, 20.23) B replies once   /   Left
+10834 t=997,3 Space (1.769, 1.174, 0.236) up=(0.0, 1.0, 0.0) cold=0,9 gear=True/True/1 fwd=(-0.56, 0.00, -0.83) draw=0,0 tray=1,0 bots=(1.6, 0.0, -9.0)(-1.8, 0.0, 1.7) Soo=(-3.0, 0.0, -0.5)
+QUEST 10834 (1,77 1,17 0,24) film 0,0 Brine=True Aster=True door=True colony=True drone=(-6.98, 0.00, 26.66) B replies once   /   Left
+11316 t=1013,3  (-4.188, 8.500, -8.554) up=(0.0, 1.0, 0.0) cold=0,0 gear=True/True/1 fwd=(-0.04, 0.00, 1.00) draw=0,0 tray=1,0 bots=(1.6, 0.0, -8.6)(0.6, 0.0, 1.1) Soo=(-3.0, 0.0, -0.5)
+QUEST 11316 (-4,19 8,50 -8,55) film 0,0 Brine=True Aster=True door=True colony=True drone=(-3.49, 0.00, 26.67) Lift to R-12   /   Step off toward the culture
+11422 t=1016,9 Q (-4.226, 8.500, -7.625) up=(0.0, 1.0, 0.0) cold=0,0 gear=True/True/3 fwd=(-0.04, 0.00, 1.00) draw=0,0 tray=1,0 bots=(1.6, 0.0, -7.8)(1.4, 0.0, 1.0) Soo=(-3.0, 0.0, -0.5)
+QUEST 11422 (-4,23 8,50 -7,62) film 0,0 Brine=True Aster=True door=True colony=True drone=(-2.73, 0.00, 26.68) R-12 replies twice   /   Right, right
+12445 t=1051,0  (-3.861, 0.024, -6.957) up=(0.0, 1.0, 0.0) cold=2,8 gear=True/True/3 fwd=(-0.04, 0.00, 1.00) draw=0,0 tray=1,0 bots=(-1.2, 0.0, -1.9)(1.8, 0.0, 7.7) Soo=(-3.0, 0.0, -0.5)
+QUEST 12445 (-3,86 0,02 -6,96) film 0,0 Brine=True Aster=True door=True colony=True drone=(3.56, 0.00, 25.59) R-12 replies twice   /   Right, right
+13120 t=1073,5 LeftAlt+K (-3.861, 0.024, -6.957) up=(0.0, 1.0, 0.0) cold=0,0 gear=True/True/3 fwd=(1.00, 0.00, 0.02) draw=0,0 tray=0,0 bots=(-1.2, 0.0, -1.2)(-1.4, 0.0, 9.0) Soo=(-2.6, 0.0, -7.0)
+QUEST 13120 (-3,86 0,02 -6,96) film 0,0 Brine=True Aster=True door=True colony=True drone=(3.59, 0.00, 20.70) Soo-jin paged   /   Stay on the red plate
+PASS witnessed 13690 at 1092,46 s

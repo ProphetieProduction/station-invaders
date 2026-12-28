@@ -1,0 +1,11 @@
+12-26 03:44:32.551  6771  6790 I Unity   : [Meridian XR] PICO camera and dual aim installed. Stereo True
+12-26 03:44:32.667  6771  6790 I Unity   : [Meridian XR] Head reference set. Left False Right True
+12-26 03:44:32.677  6771  6790 I Unity   : [Meridian] arrival=True stereo=True eye=0x0 detail=635
+12-26 03:44:42.687  6771  6790 I Unity   : [Meridian] 36.2 fps, max frame 190 ms. XR True stereo=True eye=1536x1536 at (0.00, 0.00, -10.85) garden=False time=0.0.
+12-26 03:44:43.879  6771  6790 I Unity   : [Meridian] departure (0.00, 0.00, 14.60) solo=True right=True left=False
+12-26 03:44:52.769  6771  6790 I Unity   : [Meridian] 35.7 fps, max frame 209 ms. XR True stereo=True eye=1536x1536 at (0.00, 0.00, 14.60) garden=True time=8.1.
+12-26 03:45:32.792  6771  6790 I Unity   : [Meridian] 41.0 fps, max frame 102 ms. XR True stereo=True eye=1536x1536 at (0.00, 0.00, 14.61) garden=True time=47.4.
+12-26 03:45:42.811  6771  6790 I Unity   : [Meridian] 42.0 fps, max frame 92 ms. XR True stereo=True eye=1536x1536 at (0.00, 0.00, 14.61) garden=True time=57.0.
+12-26 03:45:52.813  6771  6790 I Unity   : [Meridian] 58.2 fps, max frame 50 ms. XR True stereo=True eye=1536x1536 at (0.00, 0.00, 14.61) garden=True time=67.0.
+12-26 03:46:02.818  6771  6790 I Unity   : [Meridian] 56.1 fps, max frame 67 ms. XR True stereo=True eye=1536x1536 at (0.00, 0.00, 14.61) garden=True time=77.0.
+12-26 03:46:12.819  6771  6790 I Unity   : [Meridian] 56.7 fps, max frame 48 ms. XR True stereo=True eye=1536x1536 at (0.00, 0.00, 14.61) garden=True time=87.0.

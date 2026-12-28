@@ -1,4 +1,5 @@
 using UnityEngine;
+using StationInvaders.BioRefuge;
 using StationInvaders.Crew;
 using StationInvaders.Morphing;
 
@@ -37,6 +38,7 @@ namespace StationInvaders.CleanerBot
 
         GluePresence presence;
         GlueMorphController morph;
+        BioRefugeShelter refugeShelter;
         bool searched;
 
         public Vector3 Position { get { return bodyPoint != null ? bodyPoint.position : transform.position; } }
@@ -49,6 +51,8 @@ namespace StationInvaders.CleanerBot
             if (presence == null) presence = GetComponentInParent<GluePresence>();
             morph = GetComponent<GlueMorphController>();
             if (morph == null) morph = GetComponentInParent<GlueMorphController>();
+            refugeShelter = GetComponent<BioRefugeShelter>();
+            if (refugeShelter == null) refugeShelter = GetComponentInParent<BioRefugeShelter>();
         }
 
         /// <summary>True when the glue is flattened (parade: s'aplatir), so the brush passes over it.</summary>
@@ -81,6 +85,7 @@ namespace StationInvaders.CleanerBot
                 FindComponents();
                 if (hidden) return true;
                 if (presence != null && !presence.IsInTheOpen) return true;
+                if (refugeShelter != null && refugeShelter.IsHiddenFromCleaner) return true;
                 return false;
             }
         }

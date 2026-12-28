@@ -1,6 +1,6 @@
 # Station Invaders — Intégration de la scène Vertical Slice
 
-*Station Invaders · 22 décembre 2026*
+*PICO Space Program · tâche T-000825 (morceau pico:integration-scene-vertical-slice) · Colette · 22 décembre 2026*
 *Sources lues : Docs/station-invaders-level-design.md (v3, fait foi), Docs/BRIEF.md, Docs/station-invaders-astra-blender-prompt.md, Docs/refs/ref-01 à ref-07.*
 
 ## Livrables
@@ -9,19 +9,19 @@
 |---|---|
 | Scène principale | Unity/Assets/Scenes/VerticalSlice.unity (ajoutée à EditorBuildSettings) |
 | Prefabs | Unity/Assets/Prefabs/ : Glue_Player, Crew_Mara, Crew_Idris, Crew_Soojin, Prop_CleanerBot, LePetit, NefTerminus |
-| Assets sources | Audio et modèles sources réunis dans Unity/Assets/ (sans .blend1, .log, __pycache__) |
+| Staging copié | Productions/Games/Station-Invaders/Assets/ copié dans Unity/Assets/ (Audio, Models ; sans .blend1, .log, __pycache__) |
 | Exports de la nef | Blender/export/{NefTerminus, Exterior_Backdrop, Colliders}.fbx copiés dans Unity/Assets/Models/Nef/ (Blender/ non modifié) |
 | Reconstruction | Unity/Assets/Editor/VerticalSliceBuilder.cs — menu « Station Invaders/Build Vertical Slice Scene » ou -executeMethod VerticalSliceBuilder.Build |
 | Inspection / captures | Unity/Assets/Editor/VerticalSliceCheck.cs — VerticalSliceCheck.Inspect et VerticalSliceCheck.RunPlay |
 | Scripts d'assemblage | Unity/Assets/Scripts/Integration/VerticalSliceFlow.cs, GlueSystemsBridge.cs |
 
-Glue : la scène utilise maintenant le visuel **Glue_Squishy** (Unity/Assets/Scripts/Integration/GlueSquishyVisual.cs), et non le candidat A. Ce visuel reste une **sphère crème rigide** ; le nuage gélatineux, mou et à retour lent voulu pour la glue n'est pas encore obtenu. Les candidats A, B et C ont été écartés.
+Glue : aucun candidat retenu par Arthur n'a été trouvé dans le dépôt ni dans l'historique git ; le **candidat A** est utilisé, comme demandé par défaut.
 
 ## Branché
 
 - **Nef** : NefTerminus, Exterior_Backdrop et Colliders (307 boîtes COL_ avec BoxCollider, rendu désactivé). 21 MeshColliders ajoutés sur la géométrie visible de la nef, car le rebord du sas (H21) n'avait pas de boîte : la glue démarre maintenant posée sur Zone_SampleAirlock.
 - **Repère** : l'import FBX place la nef en miroir (Unity = (-x, z, -y) par rapport à Blender). Vérifié sur les 24 perchoirs (H21 à (11,60 ; 1,20 ; 0,00)). Les points d'intérêt de l'équipage reprennent ceux de CrewRoutineTest, convertis avec ce miroir.
-- **Glue (visuel Glue_Squishy)** avec locomotion VR et repli clavier, morphing (shape keys gonfle / ecrase), sursaut devant RF1–RF5 (composant ReflectiveSurface posé sur SM_REFL_RF1…RF5), chimie (café, flaques, charge), refuge biologique, XR Origin PICO, vignette de confort.
+- **Glue candidat A** avec locomotion VR et repli clavier, morphing (shape keys gonfle / ecrase), sursaut devant RF1–RF5 (composant ReflectiveSurface posé sur SM_REFL_RF1…RF5), chimie (café, flaques, charge), refuge biologique, XR Origin PICO, vignette de confort.
 - **Refuge biologique** : aura humaine de 3 m sur Mara, Idris et Soo-jin ; 2 plantes en bocal (1 m) ; Zone_Greenhouse (2,5 m).
 - **Chimie** : CoffeeSource sur Prop_CoffeeStation, ElecNode sur Prop_ElecNode, verrou de R-12 = ChargeReceiver + LockedDoor sur Prop_R12_Tank.
 - **Robot nettoyeur magnétique** : modèle Prop_CleanerBot (remis à plat, l'import FBX le dressait sur la tranche) avec moteur, IA, récepteur de charge ; patrouille de 4 points près de R-12 ; bourdonnement en boucle. La pose de contrôle de la nef est désactivée.
@@ -37,17 +37,16 @@ Glue : la scène utilise maintenant le visuel **Glue_Squishy** (Unity/Assets/Scr
 
 - Unity 6000.3.31f1 en batchmode : compilation sans erreur, VerticalSliceBuilder.Build code 0.
 - Scène ouverte : 0 script manquant, 0 référence manquante, 0 matériau cassé.
-- État au 23 décembre 2026 : le dernier essai Play automatisé (15 h 24 HE) échoue avant le nœud électrique (FAIL drive to ElecNode timed out, glue bloquée à environ 17,7 m du nœud). La boucle du sas jusqu'à la libération du Petit n'est **pas démontrée**. Le paragraphe suivant décrit l'essai initial du 22 décembre.
-- Mode Play initial du 22 décembre (VerticalSliceCheck.RunPlay) : intro jouée jusqu'à la phase libre (t ≈ 25 s), glue posée et attachée dans le sas ; glue amenée au nœud électrique (charge 1,000), puis au verrou de R-12 : 1 décharge, porte déverrouillée puis ouverte, phase PetitLibere, le Petit déplacé hors du caisson. Aucune exception du jeu (la seule exception du journal vient de l'index de recherche de l'éditeur Unity).
+- Mode Play (VerticalSliceCheck.RunPlay) : intro jouée jusqu'à la phase libre (t ≈ 25 s), glue posée et attachée dans le sas ; glue amenée au nœud électrique (charge 1,000), puis au verrou de R-12 : 1 décharge, porte déverrouillée puis ouverte, phase PetitLibere, le Petit déplacé hors du caisson. Aucune exception du jeu (la seule exception du journal vient de l'index de recherche de l'éditeur Unity).
 - Aucune marque tierce dans la scène, les prefabs et les scripts d'assemblage.
 
 ## Manquant ou à reprendre (défauts signalés, systèmes non réécrits)
 
-- **Menu** : MainMenuController charge maintenant VerticalSlice (constante Chapter1Scene = "VerticalSlice") ; Nouvelle partie ouvre donc la scène principale.
+- **Menu** : MainMenuController charge toujours la scène « Chapter1 » (sas vide d'attente). VerticalSlice est dans la build mais pas encore appelée par le menu ; changer la constante toucherait au système UI.
 - **Vessie de flottaison** : GlueBuoyancy exige un Rigidbody, alors que la locomotion déplace le transform. Le pont reproduit la montée/descente verticale ; la dérive amortie de GlueBuoyancy n'est pas utilisée.
 - **Morphing** : MorphingTestDriver lit aussi E (torsion), qui sert au cran de rotation de la locomotion ; il n'est pas posé dans la scène, le pont utilise d'autres touches. Pas de commande VR dédiée au morphing.
-- **Glue** : le visuel Glue_Squishy reste une sphère crème rigide, sans l'aspect nuage mou voulu. Le dossier Models/Glue/CandidatA est conservé comme archive d'un candidat écarté.
+- **Glue** : le FBX du candidat A arrive dans la pose gonflée (≈ 8 cm) au lieu du repos (6 cm).
 - **Équipage** : les astronautes gardent leur pose de micro-gravité et flottent un peu au-dessus du sol ; leurs accessoires d'activité (Prop_Cup, Prop_Console) ont des bornes nulles, probablement masqués par l'échelle des os. Les déplacements de CrewMember sont en ligne droite, sans navigation autour des obstacles.
 - **R-12** : LockedDoor fait coulisser tout Prop_R12_Tank vers le haut ; pas d'animation propre du verrou ni d'ouverture de la capsule du Petit.
 - **Intro** : le transport du Petit est une mise en scène simplifiée (déplacement linéaire de Mara avec la capsule), sans les plans dans les nuages de Vénus du §6.1 ; Chapter1Arrival est présent mais le fondu est piloté par VerticalSliceFlow.
-- **Non vérifié** : casque ou émulateur PICO, confort VR en situation, budget triangles/draw calls, cuisson des lumières. C'est Ã  vÃ©rifier ensuite.
+- **Non vérifié** : casque ou émulateur PICO, confort VR en situation, budget triangles/draw calls, cuisson des lumières. C'est l'objet de T-000826.

@@ -1,5 +1,4 @@
 using System.IO;
-using System.Linq;
 using ByteDance.PICO.XR;
 using Unity.XR.CoreUtils;
 using UnityEditor;
@@ -12,7 +11,7 @@ using StationInvaders.UI;
 
 namespace StationInvaders.UI.EditorTools
 {
-    /// <summary>Builds the MainMenu and Chapter1 scenes and the UI prefabs. Re-runnable.</summary>
+    /// <summary>Builds the MainMenu and Chapter1 scenes and the UI prefabs (T-000823). Re-runnable.</summary>
     public static class MainMenuSceneBuilder
     {
         const string MenuScene = "Assets/Scenes/MainMenu.unity";
@@ -38,7 +37,6 @@ namespace StationInvaders.UI.EditorTools
             AssetDatabase.Refresh();
             BuildMenu();
             BuildChapter();
-            RegisterScenes();
             AssetDatabase.SaveAssets();
             Log("BUILD DONE");
         }
@@ -305,16 +303,6 @@ namespace StationInvaders.UI.EditorTools
             EditorSceneManager.MarkSceneDirty(scene);
             EditorSceneManager.SaveScene(scene, ChapterScene);
             Log("Saved " + ChapterScene);
-        }
-
-        static void RegisterScenes()
-        {
-            var list = EditorBuildSettings.scenes.ToList();
-            list.RemoveAll(x => x.path == MenuScene || x.path == ChapterScene);
-            list.Insert(0, new EditorBuildSettingsScene(ChapterScene, true));
-            list.Insert(0, new EditorBuildSettingsScene(MenuScene, true));
-            EditorBuildSettings.scenes = list.ToArray();
-            Log("Build scenes: " + string.Join(", ", EditorBuildSettings.scenes.Select(x => x.path)));
         }
     }
 }

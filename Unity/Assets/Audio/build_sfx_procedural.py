@@ -1,4 +1,4 @@
-# build_sfx_procedural.py — Station Invaders
+# build_sfx_procedural.py — Station Invaders (PICO Space Program), T-000816
 # Synthese procedurale originale des SFX de la glue et de l'ambiance de la nef Terminus.
 # Aucun echantillon externe : tout est genere par ce script (numpy, stdlib wave).
 # Usage : python build_sfx_procedural.py [dossier_sortie]   (defaut : dossier du script)

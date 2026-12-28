@@ -1,4 +1,4 @@
-﻿"""Prepare static batches for delivery without changing the working scene."""
+"""Prepare static batches for delivery without changing the working scene."""
 import json
 import struct
 from .kit import *
@@ -99,7 +99,7 @@ def deliver(scene):
             nodes = {n["name"]:n for n in doc["nodes"]}
             assert len([k for k in nodes if k.startswith("Grip_H")])==48
             assert all(k in nodes for k in ("Prop_BioPlant","Zone_Greenhouse","Zone_SampleAirlock",
-                       "Prop_CleanerBot_PoseNef","Prop_CoffeeStation","Prop_CoffeePuddle","Prop_ElecNode",
+                       "Prop_CleanerBot","Prop_CoffeeStation","Prop_CoffeePuddle","Prop_ElecNode",
                        "Prop_R12_Tank","Prop_R12_Silhouette","Char_Pip_Guardian",
                        *[f"SM_REFL_RF{i}" for i in range(1,6)]))
             assert not any(k.startswith("REF_") for k in nodes)

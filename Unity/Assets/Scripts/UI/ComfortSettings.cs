@@ -10,6 +10,13 @@ namespace StationInvaders.UI
     /// </summary>
     public static class ComfortSettings
     {
+        const string KeyConfigured = "StationInvaders.Comfort.Configured";
+        public static bool Configured
+        {
+            get { return PlayerPrefs.GetInt(KeyConfigured, 0) == 1; }
+            set { PlayerPrefs.SetInt(KeyConfigured, value ? 1 : 0); }
+        }
+
         const string KeyVignette = "StationInvaders.Comfort.Vignette";
         const string KeySnapTurn = "StationInvaders.Comfort.SnapTurn";
         const string KeySnapAngle = "StationInvaders.Comfort.SnapAngle";

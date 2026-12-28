@@ -1,0 +1,21 @@
+PICO OS 6 virtual headset, 26 December 2026. Android instrumented route, right hand only.
+Route-261226-061255. SHA-256 6E614122C5063ED19EFC95CA22E7688B9E32E46932F204E1E09B84DBC3D47D6F
+only=True means that Noor was the only refuge at least once during the shared steps.
+Viewport x and y are normalized. Depth is in Unity units. Height and distance in metres.
+
+solo-right
+follow-noor capture
+40
+2 Enter
+3
+20 Turn:-31.5
+128
+455 W
+
+[Orbit QA] NOOR Entry n=404 t=12.13 distance=-0.013 inside=True safe=True only=False palm=(0.39, 0.69, 73.78) dew=(0.37, 0.64, 85.51) height=0.096 cold=0.00
+[Orbit QA] NOOR Dew n=413 t=12.43 distance=-0.096 inside=True safe=True only=False palm=(0.38, 0.70, 70.81) dew=(0.36, 0.66, 82.37) height=0.140 cold=0.00
+[Orbit QA] NOOR Hand n=448 t=13.60 distance=-0.414 inside=True safe=True only=False palm=(0.48, 0.73, 61.15) dew=(0.32, 0.71, 57.97) height=0.140 cold=0.00
+[Orbit QA] NOOR Point n=492 t=15.07 distance=-0.800 inside=True safe=True only=False palm=(0.39, 0.69, 72.49) dew=(0.49, 0.73, 54.40) height=0.140 cold=0.00
+[Orbit QA] NOOR Along n=529 t=16.30 distance=-0.766 inside=True safe=True only=True palm=(0.34, 0.68, 58.11) dew=(0.43, 0.71, 66.98) height=0.140 cold=0.00
+[Orbit QA] NOOR Stop n=628 t=19.60 distance=-0.670 inside=True safe=True only=True palm=(0.25, 0.69, 51.62) dew=(0.37, 0.71, 66.38) height=0.140 cold=0.00
+[Orbit QA] PASS Noor walk=3.36m together=3.87s alone=True dew=True hand=True pointed=True cold=False finishSheltered=True n=648 t=20.27 max=0.0310m

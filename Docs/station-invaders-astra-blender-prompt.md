@@ -8,7 +8,7 @@
 
 | Fichier | Rôle pour Astra |
 |---|---|
-| \`refs/ref-07-venus-baie-2049.png\` | **Fait foi pour la skybox Vénus et l'éclairage chaud doré.** Grande nef, baie pressurisée, nuages dorés de Vénus, robot nettoyeur, orbe Pip doré. |
+| \`refs/ref-07-venus-baie-2049.png\` | **Fait foi pour la skybox Vénus et l'éclairage chaud doré.** Grande nef, baie pressurisée, nuages dorés de Vénus, robot nettoyeur magnétique, orbe Pip doré. |
 | \`refs/ref-05-grande-nef-2049.png\` | Structure de la grande nef, 3 hauteurs, îlots. **La Terre visible est remplacée par Vénus (voir ref-07).** |
 | \`refs/ref-06-glue-oeuf-reflet.png\` | Échelle de la glue (~6 cm) et gag du reflet. Glue non modélisée. |
 | \`refs/ref-02-familier-inconfortable.png\` | Coin vie familier mais inconfortable ; **photo à rendre stylisée / non identifiable**. |
@@ -23,20 +23,20 @@
 
 ## PROMPT
 
-Tu modélises en Blender (4.x) la **grande nef de la station-relais / station d'étude de Terminus (2049), au-dessus des nuages de Vénus**, pour le jeu VR **Station Invaders**, export vers **Unity 6** (PICO OS 6, émulateur PICO). Travaille par **script Python Blender** reproductible et modulaire. Livre \`.blend\`, \`.glb\`, \`.fbx\`, le script, des rendus de contrôle et un rapport.
+Tu modélises en Blender (4.x) la **grande nef de la station-relais / station d'étude **Meridian** (2049), au-dessus des nuages de Vénus**, pour le jeu VR **Station Invaders**, export vers **Unity 6** (PICO OS 6, émulateur PICO). Travaille par **script Python Blender** reproductible et modulaire. Livre \`.blend\`, \`.glb\`, \`.fbx\`, le script, des rendus de contrôle et un rapport.
 
 ### 1. Zéro marque réelle
 - Aucun logo, aucune marque, aucun nom d'entreprise ou de service réel, aucun texte de marque.
 - Le robot-nettoyeur est un modèle générique de station, sans marque ni nom visible.
 - Photos personnelles : stylisées, silhouettes ou portraits floutés, non identifiables.
-- Noms autorisés si besoin de marquage : Terminus, Bromo, Halden Instruments, Talla, Guardian — de préférence remplacés par des pictogrammes neutres.
+- Noms autorisés si besoin de marquage : Meridian, Bromo, Halden Instruments, Talla, Guardian — de préférence remplacés par des pictogrammes neutres.
 
 ### 2. Style
 **Everyday Machines** : silhouettes lisibles, joints plausibles, biseaux nets, émail chaud, poignées sombres, métal brossé, accents saturés réservés aux commandes, arêtes légèrement exagérées. **Familier mais inconfortable**, **+10 % saturation**, ~10 % cartoon. Micro-gravité : vie et rangements sur sol, murs, passerelles et voûte.
 
 ### 3. Skybox et éclairage : Vénus
 - Derrière la grande baie panoramique pressurisée : **nuages tourbillonnants dorés, crème et ambre de Vénus**, nuances cuivrées. **Aucune Terre.**
-- Lumière **chaude et dorée** venant de la baie, cohérente avec la palette \`direction.json\`.
+- Lumière **chaude et dorée** venant de la baie, cohérente avec la palette de direction artistique du [README](../README.md).
 - Livre une skybox simple (image équirectangulaire ou cubemap 2048, ou sphère inversée texturée) dans \`Exterior_Backdrop\`.
 - Quai extérieur, bras robotisés et vaisseau amarré au-dessus des nuages, low-poly.
 
@@ -67,7 +67,7 @@ Racine de prefab et nom d'objet :
 |---|---|---|
 | \`Zone_SampleAirlock\` | sas de collecte d'échantillons de l'intro | \`Env_Structure\` / \`Zones\` |
 | \`Prop_R12_Tank\` | caisson objectif verrouillé, hublot, voyant ; contient le **petit de la glue** (petite forme visible en silhouette douce à travers le hublot, ~3 cm) | \`Props_Interactive\` |
-| \`Prop_CleanerBot_PoseNef\` | robot-nettoyeur magnétique, disque Ø ~0,45 m, hauteur ~0,15 m, brosse, petit voyant ; versions posées au sol et sur mur pour contrôle | \`Props_Interactive\` |
+| \`Prop_CleanerBot\` | robot-nettoyeur magnétique, disque Ø ~0,45 m, hauteur ~0,15 m, brosse, petit voyant ; versions posées au sol et sur mur pour contrôle | \`Props_Interactive\` |
 | \`Prop_CoffeeStation\` | station à café du coin vie, réservoir, bec, tasses | \`Props_Interactive\` |
 | \`Prop_CoffeePuddle\` | flaque / goutte de café (décals en apesanteur possibles sur murs), ~0,08–0,15 m | \`Props_Interactive\` |
 | \`Prop_ElecNode\` | panneau, câble ou contact électrique où la glue absorbe une charge | \`Props_Interactive\` |
@@ -121,7 +121,7 @@ StationInvaders_NefTerminus_Venus
 ├── Sticky_Surfaces
 ├── NonSticky_Surfaces
 ├── Reflective_Surfaces  RF1–RF5
-├── Props_Interactive    Prop_R12_Tank, Prop_CleanerBot_PoseNef, Prop_CoffeeStation, Prop_CoffeePuddle, Prop_ElecNode, …
+├── Props_Interactive    Prop_R12_Tank, Prop_CleanerBot, Prop_CoffeeStation, Prop_CoffeePuddle, Prop_ElecNode, …
 ├── Props_Static         Prop_BioPlant, Zone_Greenhouse, Char_Pip_Guardian, …
 ├── Vents_Routes
 ├── Exterior_Backdrop    skybox Vénus, quai, bras, vaisseau
@@ -137,7 +137,7 @@ Nommage général : \`SM_<Collection>_<Zone>_<Nom>_<nn>\` pour la structure ; le
 |---|---|
 | Structure + travées + passerelles | 45 000 |
 | Props statiques | 55 000 |
-| Props interactifs (dont robot nettoyeur, R-12, café, nœuds) | 22 000 |
+| Props interactifs (dont robot nettoyeur magnétique, R-12, café, nœuds) | 22 000 |
 | Gaines | 10 000 |
 | Surfaces réfléchissantes | 2 000 |
 | Décor extérieur + skybox | 10 000 |
@@ -168,7 +168,7 @@ Ajouts : \`M_Chrome_Mirror\` (RF2, RF4), \`M_Glass_Dark\` (RF1, RF3, RF5), \`M_C
 2. \`check-02-living-corner.png\` — coin vie et station à café.
 3. \`check-03-glue-egg-scale.png\` — hauteur de glue, sphère 0,06 m près d'une tasse et de RF2.
 4. \`check-04-sample-airlock.png\` — sas de collecte.
-5. \`check-05-r12-cleaner.png\` — R-12 perché et robot nettoyeur.
+5. \`check-05-r12-robot nettoyeur magnétique.png\` — R-12 perché et robot nettoyeur magnétique.
 6. \`check-06-section.png\` — 3 hauteurs.
 7. \`check-07-top.png\` — îlots et perchoirs.
 
@@ -176,7 +176,7 @@ Ajouts : \`M_Chrome_Mirror\` (RF2, RF4), \`M_Glass_Dark\` (RF1, RF3, RF5), \`M_C
 - [ ] **Vénus dehors, aucune Terre ; lumière chaude dorée.**
 - [ ] Sas de collecte présent.
 - [ ] R-12 à z ≈ 8,5 m avec le petit visible en silhouette.
-- [ ] Robot nettoyeur, station à café, flaques, nœuds électriques, plantes, serres, Pip présents et nommés.
+- [ ] robot nettoyeur magnétique, station à café, flaques, nœuds électriques, plantes, serres, Pip présents et nommés.
 - [ ] RF1–RF5 présentes.
 - [ ] 24 perchoirs.
 - [ ] Aucune marque réelle ; photos stylisées.

@@ -1,6 +1,6 @@
-# Station Invaders — VR main menu and game start
+# Station Invaders — VR main menu and game start (T-000823)
 
-Prophétie Production · PICO OS 6 · Unity 6 (6000.3.31f1) with the PICO SDK socle.
+Prophétie Production · PICO OS 6 · Unity 6 (6000.3.31f1) with the PICO SDK socle from T-000806.
 
 ## What is here
 
@@ -46,13 +46,13 @@ Settings are stored in PlayerPrefs under StationInvaders.Comfort.*, separate fro
 
 ## Credits
 
-A Prophétie Production game · Created by Steve Martineau · Prophétie Production · Terminus relay station, above the clouds of Venus · Acknowledgments. No third-party brand, logo or tool name. The team list in the brief is still *to be defined*.
+A Prophétie Production game · Created by Steve Martineau · Prophétie Production · Meridian relay station, above the clouds of Venus · Acknowledgments. No third-party brand, logo or tool name. The team list in the brief is still *to be defined*.
 
 ## Not done here / open
 
-- Gameplay of Chapter 1 (intro sequence, infiltration) is out of scope; Chapter1 is the starting scene that later integration can fill or replace. If it is replaced, keep the scene name Chapter1 or update MainMenuController.Chapter1Scene.
+- Gameplay of Chapter 1 (intro sequence, infiltration) is out of scope; Chapter1 is the starting scene that later integration (T-000825) can fill or replace. If it is replaced, keep the scene name Chapter1 or update MainMenuController.Chapter1Scene.
 - Menu sounds (hover, click) are not included: no interface sounds exist yet and no third-party sound may be used.
-- The sky outside the bay is still the plain exterior; the Venus skybox is described in `Assets/Art/VenusSkybox/VenusSkybox.md`.
+- The sky outside the bay is still the plain exterior; the Venus skybox is T-000824.
 - Studio logos at opening: to be defined in the brief.
 
 ## Verification

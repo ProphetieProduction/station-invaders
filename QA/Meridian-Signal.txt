@@ -1,0 +1,58 @@
+Android IL2CPP, PICO OS 6.3 emulator. 26 December 2026. Automated right-controller input, eye captures.
+SHA-256 4874B4CDB8668C3C23FBF01FFAB2A88526C8C96AF605A56C904E4DE8FD47B375
+Route-261226-082906 using Test-MeridianRoute.ps1 -Install -Solo -Clouds -Capture. Full log in Unity/Logs/StationPico.
+
+[Orbit QA] 30 Hz replay, steps=9 solo-right
+[Meridian] arrival=True stereo=True eye=0x0 tracked=450
+[Orbit costs] [Meridian] room=title n=4 tris~228248 | Conservatory crowns=29736 | Sister ship=20900 | Atrium ribs=14980 | Nursery crowns=14868 | Core samples=14566 | Crew jersey=13904 | Conservatory bromeliads=12888 | Residential terraces=12696 | Return capsule=9996 | Nursery bromeliads=8592 | Conservatory oxygen beds=8400 | Power field=8032 | other=58690
+[Meridian] budget room=title visible mesh slots~67 tris~228248 wall excludes=354/203798 distance slots=13 merged lab=117 crew=107 reused payload=12416944 B distant sections=0 saved tris~0 lock excluded tris~0 middle floors=0 saved floor tris~0
+[Orbit QA] CLOUD Family n=98 scene=1.43 clock=0.00 flat=0.00 grip=0.00 gate=False pos=(0.00, 0.00, -10.85) reunion=-1.00
+[Orbit QA] CLOUD photo=Cloud-8DF6354462D3CB0-Family.png
+[Orbit QA] CLOUD FamilyRight n=101 scene=1.53 clock=0.00 flat=0.00 grip=0.00 gate=False pos=(0.00, 0.00, -10.85) reunion=-1.00
+[Orbit QA] CLOUD photo=Cloud-8DF6354462D3CB0-FamilyRight.png
+[Orbit QA] CLOUD Echo n=164 scene=3.63 clock=0.00 flat=1.00 grip=0.00 gate=False pos=(0.00, 0.00, -10.85) reunion=-1.00
+[Orbit QA] CLOUD photo=Cloud-8DF6354462D3CB0-Echo.png
+[Orbit QA] CLOUD Intake n=271 scene=7.20 clock=0.00 flat=0.00 grip=0.00 gate=False pos=(0.00, 0.00, -10.85) reunion=-1.00
+[Orbit QA] CLOUD photo=Cloud-8DF6354462D3CB0-Intake.png
+[Orbit QA] CLOUD Ring n=365 scene=10.00 clock=0.00 flat=0.00 grip=0.00 gate=False pos=(0.00, 0.00, -10.85) reunion=-1.00
+[Orbit QA] CLOUD photo=Cloud-8DF6354462D3CB0-Ring.png
+[Meridian] 36.6 fps, max frame 293 ms. XR True stereo=True eye=1536x1536 at (0.00, 0.00, -10.85) garden=False time=0.0.
+[Orbit QA] CLOUD RingRight n=369 scene=10.00 clock=0.00 flat=0.00 grip=0.00 gate=False pos=(0.00, 0.00, -10.85) reunion=-1.00
+[Orbit QA] CLOUD photo=Cloud-8DF6354462D3CB0-RingRight.png
+[Orbit QA] CLOUD Hold n=401 scene=10.50 clock=0.00 flat=0.00 grip=1.00 gate=False pos=(0.00, 0.00, -10.85) reunion=-1.00
+[Orbit QA] CLOUD photo=Cloud-8DF6354462D3CB0-Hold.png
+[Orbit QA] CLOUD HoldRight n=404 scene=10.60 clock=0.00 flat=0.00 grip=1.00 gate=False pos=(0.00, 0.00, -10.85) reunion=-1.00
+[Orbit QA] CLOUD photo=Cloud-8DF6354462D3CB0-HoldRight.png
+[Orbit QA] CLOUD Bench n=526 scene=14.67 clock=0.00 flat=0.00 grip=0.00 gate=False pos=(0.00, 0.00, -10.85) reunion=-1.00
+[Orbit QA] CLOUD photo=Cloud-8DF6354462D3CB0-Bench.png
+[Orbit QA] CLOUD BenchRight n=530 scene=14.80 clock=0.00 flat=0.00 grip=0.00 gate=False pos=(0.00, 0.00, -10.85) reunion=-1.00
+[Orbit QA] CLOUD photo=Cloud-8DF6354462D3CB0-BenchRight.png
+[Orbit QA] CLOUD Hand n=582 scene=16.53 clock=0.00 flat=0.00 grip=0.00 gate=False pos=(0.00, 0.00, -10.85) reunion=-1.00
+[Orbit QA] CLOUD photo=Cloud-8DF6354462D3CB0-Hand.png
+[Orbit QA] CLOUD Lift n=615 scene=17.63 clock=0.00 flat=0.00 grip=0.00 gate=False pos=(0.00, 0.00, -10.85) reunion=-1.00
+[Orbit QA] CLOUD photo=Cloud-8DF6354462D3CB0-Lift.png
+[Orbit QA] CLOUD Walk n=667 scene=19.37 clock=0.00 flat=0.00 grip=0.00 gate=False pos=(0.00, 0.00, -10.85) reunion=-1.00
+[Orbit QA] CLOUD photo=Cloud-8DF6354462D3CB0-Walk.png
+[Orbit QA] CLOUD Signal n=730 scene=21.47 clock=0.00 flat=0.00 grip=0.00 gate=False pos=(0.00, 0.00, -10.85) reunion=-1.00
+[Orbit QA] CLOUD photo=Cloud-8DF6354462D3CB0-Signal.png
+[Orbit QA] CLOUD Answer n=793 scene=23.57 clock=0.00 flat=0.00 grip=0.00 gate=False pos=(0.00, 0.00, -10.85) reunion=-1.00
+[Orbit QA] CLOUD photo=Cloud-8DF6354462D3CB0-Answer.png
+[Meridian] 45.6 fps, max frame 323 ms. XR True stereo=True eye=1536x1536 at (0.00, 0.00, -10.85) garden=False time=0.0.
+[Meridian] departure (0.00, 0.00, 14.60) solo=True right=True left=False
+[Orbit costs] [Meridian] room=Meridian n=840 tris~228052 | Conservatory crowns=29736 | Sister ship=20900 | Atrium ribs=14980 | Nursery crowns=14868 | Core samples=14566 | Crew jersey=13904 | Conservatory bromeliads=12888 | Residential terraces=12696 | Return capsule=9996 | Nursery bromeliads=8592 | Conservatory oxygen beds=8400 | Power field=8032 | other=58494
+[Meridian] budget room=Meridian visible mesh slots~69 tris~228052 wall excludes=0/0 distance slots=135 merged lab=117 crew=107 reused payload=12416944 B distant sections=0 saved tris~0 lock excluded tris~0 middle floors=0 saved floor tris~0
+[Orbit QA] CLOUD Release n=843 scene=0.00 clock=0.00 flat=0.00 grip=0.00 gate=True pos=(0.00, 0.00, 14.60) reunion=-1.00
+[Orbit QA] CLOUD photo=Cloud-8DF6354462D3CB0-Release.png
+[Orbit QA] REUNION Start n=852 age=0.03 clock=0.03
+[Orbit QA] CLOUD Entry n=893 scene=0.00 clock=1.40 flat=0.00 grip=0.00 gate=False pos=(0.00, 0.00, 14.89) reunion=1.40
+[Orbit QA] CLOUD photo=Cloud-8DF6354462D3CB0-Entry.png
+[Orbit QA] CLOUD Reunion n=904 scene=0.00 clock=1.77 flat=0.00 grip=0.00 gate=False pos=(0.00, 0.00, 15.00) reunion=1.77
+[Orbit QA] CLOUD photo=Cloud-8DF6354462D3CB0-Reunion.png
+[Orbit QA] CLOUD Wake n=935 scene=0.00 clock=2.80 flat=0.00 grip=0.00 gate=False pos=(0.00, 0.00, 15.22) reunion=2.80
+[Orbit QA] CLOUD photo=Cloud-8DF6354462D3CB0-Wake.png
+[Orbit QA] CLOUD WakeRight n=938 scene=0.00 clock=2.90 flat=0.00 grip=0.00 gate=False pos=(0.00, 0.00, 15.22) reunion=2.90
+[Orbit QA] CLOUD photo=Cloud-8DF6354462D3CB0-WakeRight.png
+[Orbit QA] CLOUD Reply n=955 scene=0.00 clock=3.47 flat=0.00 grip=0.00 gate=False pos=(0.00, 0.00, 15.22) reunion=3.47
+[Orbit QA] CLOUD photo=Cloud-8DF6354462D3CB0-Reply.png
+[Orbit QA] REUNION End n=987 last=4.50 clock=4.53
+[Orbit QA] PASS Clouds family=True squeeze=True pause=True grip=True carry=True touch=True release=True clean=True n=998 t=4.90 max=0.0100m

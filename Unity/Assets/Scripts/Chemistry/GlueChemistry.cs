@@ -5,7 +5,7 @@ using UnityEngine;
 namespace StationInvaders.Chemistry
 {
     /// <summary>
-    /// Chemistry of the 6 cm glue: coffee and electric charge.
+    /// Chemistry of the 6 cm glue (T-000820): coffee and electric charge.
     ///
     /// Coffee (level design v3, section 9.5): absorbing coffee grows the glue slightly (+20 %) and gives a
     /// speed boost (about x1.5 for about 15 s). While boosted, the glue leaves coffee puddles behind it.
@@ -15,10 +15,10 @@ namespace StationInvaders.Chemistry
     /// leaks slowly (limited in time). Touching a receiver (door lock, access panel) discharges it:
     /// a full enough discharge opens the access or short-circuits the target.
     ///
-    /// Speed: <see cref="SpeedMultiplier"/> is the value other systems read. When the locomotion
+    /// Speed: <see cref="SpeedMultiplier"/> is the value other systems read. When the locomotion of T-000817
     /// (GlueSurfaceLocomotion, public field speedMultiplier) is on the same object, it is driven from here
     /// without editing that task's files. If another system also writes speedMultiplier, they must be combined
-    /// at assembly time.
+    /// at assembly time (T-000825).
     /// </summary>
     public class GlueChemistry : MonoBehaviour
     {
@@ -43,6 +43,8 @@ namespace StationInvaders.Chemistry
         public float puddleDrainPerSecond = 0.45f;
 
         [Header("Puddles")]
+        [Tooltip("Maximum travel per frame before the trail breaks, in scene units.")]
+        public float maxTrailStep = .30f;
         [Tooltip("Distance (m) travelled between two puddles.")]
         public float puddleSpacing = 0.14f;
         [Tooltip("Radius (m) of a new puddle.")]
@@ -135,7 +137,7 @@ namespace StationInvaders.Chemistry
             UpdateCoffeeSources();
             UpdatePuddles(body, dt);
             UpdateBoostAndVolume(dt);
-            UpdateElectric(body, dt);
+            if (!ExternalContacts) UpdateElectric(body, dt);
             ApplyVisuals(dt);
             DriveLocomotion();
 
@@ -159,7 +161,7 @@ namespace StationInvaders.Chemistry
                     lastPuddlePosition = body;
                     hasLastPuddle = true;
                 }
-                else if (Vector3.Distance(body, lastPosition) > 0.30f)
+                else if (Vector3.Distance(body, lastPosition) > maxTrailStep)
                 {
                     // Teleport or respawn: no puddle trail across the jump.
                     lastPuddlePosition = body;
@@ -291,6 +293,23 @@ namespace StationInvaders.Chemistry
                 }
             }
 
+            AdvanceCharge(IsCharging, dt);
+            CheckReceivers(body);
+        }
+
+        // Transform-driven worlds supply their own contacts and simulation clock.
+        public bool ExternalContacts { get; set; }
+
+        public void RestoreCharge(float amount)
+        {
+            Charge01 = Mathf.Clamp01(amount);
+            dischargeFlash = 0;
+            IsCharging = false;
+        }
+
+        public void AdvanceCharge(bool contact, float dt)
+        {
+            IsCharging = contact;
             if (IsCharging)
             {
                 float rate = chargeSeconds > 0f ? dt / chargeSeconds : 1f;
@@ -301,7 +320,10 @@ namespace StationInvaders.Chemistry
                 float leak = chargeHoldSeconds > 0f ? dt / chargeHoldSeconds : 0f;
                 Charge01 = Mathf.Max(0f, Charge01 - leak);
             }
+        }
 
+        void CheckReceivers(Vector3 body)
+        {
             // Touching a receiver discharges the capacitor into it.
             if (Charge01 > 0.001f)
             {
@@ -335,13 +357,20 @@ namespace StationInvaders.Chemistry
         bool DischargeInto(ChargeReceiver receiver)
         {
             if (receiver == null || Charge01 <= 0.001f) return false;
+            DrainCharge(receiver);
+            return true;
+        }
+
+        public float DrainCharge(ChargeReceiver receiver = null)
+        {
+            if (Charge01 <= 0f) return 0f;
             float given = Charge01;
             Charge01 = 0f;
             DischargeCount++;
             dischargeFlash = 0.4f;
-            receiver.ReceiveDischarge(given, this);
+            if (receiver != null) receiver.ReceiveDischarge(given, this);
             if (Discharged != null) Discharged(given);
-            return true;
+            return given;
         }
 
         void ApplyVisuals(float dt)

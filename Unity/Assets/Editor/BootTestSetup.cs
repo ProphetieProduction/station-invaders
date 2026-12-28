@@ -45,7 +45,6 @@ public static class BootTestSetup
         AssignMobileURPForAndroid();
         CreateScene();
 
-        EditorBuildSettings.scenes = new[] { new EditorBuildSettingsScene(ScenePath, true) };
         AssetDatabase.SaveAssets();
         Log("Configuration done.");
     }

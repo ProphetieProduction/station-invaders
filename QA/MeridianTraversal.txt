@@ -1,0 +1,210 @@
+# Meridian. Physical inputs at 30 Hz from the arrival screen.
+# Only 'photo' uses a separate camera. It cannot move the player.
+40
+shot
+2 Enter
+35
+shot
+3
+photo 0 4.6 15 0 6 36
+3
+photo -5.7 1.5 19 -6 1 22
+3
+photo 3.98 5.31 28.5 5 5 30
+3
+photo 0 1.43 39 0 4 47
+3
+photo -3 7.3 42 0 6 24
+3
+photo 0 2 -9 0 2 12
+3
+photo 0 1.43 18 -4 .92 17
+3
+photo -6.31 1.86 16.64 -8.75 2.11 12
+48 B
+shot
+12
+210 W
+# Same 700 continuous lateral steps. Look up at Noor without moving the player.
+92 A LeftShift
+photo -0.7 0.08 16.58 -3 1.07 18.45
+20 A LeftShift
+photo -0.7 0.08 16.58 -3 1.07 18.45
+18 A LeftShift
+photo -0.7 0.08 16.58 -3 1.07 18.45
+32 A LeftShift
+photo -0.7 0.08 16.58 -3 1.07 18.45
+538 A LeftShift
+56 T LeftShift
+5
+2 Q
+26
+530 W
+210 A
+2 Q
+8
+shot
+1125 D
+265 W
+# Fill from the plume before riding it.
+2 Q
+4
+shot
+84 Space
+shot
+204 Space
+30
+shot
+2 Q
+30
+146 A
+1 A Space
+190
+shot
+247 W
+163 A
+8
+shot
+2 J
+4
+2 K
+4
+2 K
+92
+shot
+1095 W
+10
+2 Q
+38
+shot
+41
+photo 0 1.15 40 0 1.51 44
+325 S
+14
+2 Q
+201
+shot
+299
+shot
+270
+shot
+home
+37 T
+15
+photo 2.51 1.20 -4.64 5.1 1.16 -5.17
+15
+shot
+297 D
+shot
+10
+297 A
+12
+# Isolation B, front approach and scan.
+844 W
+10
+91 D
+10
+shot
+192 W LeftShift
+12
+233 W
+27
+shot
+2 Q
+6
+shot
+6
+shot
+# Wait in the greenhouse field until day 2, while the world keeps running.
+380 T
+photo 1 5.9 -9 0 2 3
+652 T
+10
+234 S
+10
+191 S LeftShift
+10
+64 S
+10
+81 A
+15
+# Turn toward the lift. Project both grip points to the screen and draw with S.
+61 RightArrow
+30
+shot
+29 @-5.4,0.8,-11.95 !L
+33 @-5.55,0.8,-8.76 !L !R
+53 @-5.55,0.8,-8.76 !L !R S
+shot
+1 @-5.55,0.8,-8.76 !L !R Space
+40 Space
+shot
+75
+shot
+70
+shot
+# Ride to R-12. Keep the arrow key pressed until facing the upper bank.
+1 Q
+30
+shot
+245
+shot
+41 RightArrow
+20
+shot
+93 W
+10
+shot
+3 Q
+12
+shot
+93 S
+15
+shot
+# Wait on the car for automatic descent.
+672
+shot
+# Approach Halden, page Soo-jin and answer her.
+166 W
+12
+41 D
+12
+shot
+2 Q
+90
+shot
+26 RightArrow
+434
+shot
+# Look up at Soo-jin using Alt and 155 pixels of vertical mouse motion.
+10 LeftAlt ~15
+80 LeftAlt
+shot
+1 LeftAlt J
+15 LeftAlt
+1 LeftAlt K
+15 LeftAlt
+1 LeftAlt K
+20
+shot
+70
+photo -4.41 1.2 -6 -2.38 1.11 -6.5
+540
+shot
+# Optional answer after the crew conversation. The Windows check stops at the verdict.
+235
+2 Q
+21
+2 K
+14
+2 J
+14
+2 J
+197
+2 K
+16
+2 J
+16
+2 K
+140
+shot

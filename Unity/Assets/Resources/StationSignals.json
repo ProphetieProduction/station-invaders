@@ -1,0 +1,11 @@
+{
+  "crewComp": "CP-01",
+  "pip": "CP-04",
+  "hasBioBubble": false,
+  "echoRange": 3.0,
+  "glowRange": 8.0,
+  "listenSeconds": 1.6,
+  "investigateSeconds": 15,
+  "rechargeSeconds": 25,
+  "rackSeconds": 52
+}

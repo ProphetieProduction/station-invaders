@@ -23,6 +23,9 @@ namespace StationInvaders.Integration
     {
         public GlueSurfaceLocomotion locomotion;
         public GlueMorphController morph;
+        public GlueViscoelasticBody viscoelastic;
+        public GlueLoneEchoGrabber loneEchoGrabber;
+        public BioRefugeShelter refugeShelter;
         public GlueChemistry chemistry;
         public GlueVitality vitality;
         public CleanerBotGlueTarget cleanerTarget;
@@ -46,6 +49,9 @@ namespace StationInvaders.Integration
         {
             if (locomotion == null) locomotion = GetComponent<GlueSurfaceLocomotion>();
             if (morph == null) morph = GetComponent<GlueMorphController>();
+            if (viscoelastic == null) viscoelastic = GetComponent<GlueViscoelasticBody>();
+            if (loneEchoGrabber == null) loneEchoGrabber = GetComponent<GlueLoneEchoGrabber>();
+            if (refugeShelter == null) refugeShelter = GetComponent<BioRefugeShelter>();
             if (chemistry == null) chemistry = GetComponent<GlueChemistry>();
             if (vitality == null) vitality = GetComponent<GlueVitality>();
             if (cleanerTarget == null) cleanerTarget = GetComponent<CleanerBotGlueTarget>();
@@ -54,12 +60,14 @@ namespace StationInvaders.Integration
         void OnEnable()
         {
             if (vitality != null) vitality.ReturnedToRefuge += OnReturned;
+            if (locomotion != null) { locomotion.Landed += OnLocomotionLanded; locomotion.Launched += OnLocomotionLaunched; }
             TrySubscribeBot();
         }
 
         void OnDisable()
         {
             if (vitality != null) vitality.ReturnedToRefuge -= OnReturned;
+            if (locomotion != null) { locomotion.Landed -= OnLocomotionLanded; locomotion.Launched -= OnLocomotionLaunched; }
             if (subscribedBot != null) subscribedBot.GlueCaught -= OnGlueCaught;
             subscribedBot = null;
         }
@@ -114,6 +122,12 @@ namespace StationInvaders.Integration
 
             // 3. Buoyancy bladder on the transform.
             ApplyBuoyancy(dt);
+
+            // 4. Biological refuge calm glow & threat calming on the viscoelastic body.
+            if (viscoelastic != null && refugeShelter != null)
+            {
+                viscoelastic.RefugeCalm01 = refugeShelter.RefugeCalm01;
+            }
 
             expectedPosition = transform.position;
             hasExpected = true;
@@ -182,6 +196,22 @@ namespace StationInvaders.Integration
             if (best < float.MaxValue && best < 0.08f)
                 locomotion.ResetTo(bestPoint, bestNormal, heading);
             expectedPosition = transform.position;
+        }
+
+        void OnLocomotionLanded(Vector3 point, Vector3 surfNormal, float normalImpactSpeed)
+        {
+            if (viscoelastic != null)
+            {
+                viscoelastic.NotifyLanding(normalImpactSpeed, locomotion != null ? locomotion.gravity : 2.4f);
+            }
+        }
+
+        void OnLocomotionLaunched(Vector3 dir, float launchSpeed)
+        {
+            if (viscoelastic != null)
+            {
+                viscoelastic.NotifyLaunch(launchSpeed);
+            }
         }
 
         void OnReturned()

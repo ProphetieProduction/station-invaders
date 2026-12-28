@@ -1,5 +1,7 @@
+using System;
 using UnityEngine;
 using Unity.XR.CoreUtils;
+using StationInvaders.Morphing;
 
 namespace StationInvaders.Locomotion
 {
@@ -77,8 +79,14 @@ namespace StationInvaders.Locomotion
         public float MaxRealignSpeedSeen { get; private set; }
         public bool SnapInProgress { get { return snapRemaining != 0f; } }
         public string LastEvent { get; private set; }
+        public float LastLandingImpactSpeed { get; private set; }
+        /// <summary>Raised on zero-bounce landing: (surfacePoint, surfaceNormal, normalImpactSpeed).</summary>
+        public event Action<Vector3, Vector3, float> Landed;
+        /// <summary>Raised on throw or Lone Echo grab push-off: (launchDirection, launchSpeed).</summary>
+        public event Action<Vector3, float> Launched;
 
         GlueLocomotionInput input;
+        GlueMorphController morph;
         Vector3 normal = Vector3.up;
         Vector3 heading = Vector3.forward;
         Vector3 crawlVelocity;
@@ -97,6 +105,7 @@ namespace StationInvaders.Locomotion
         void Awake()
         {
             input = GetComponent<GlueLocomotionInput>();
+            morph = GetComponent<GlueMorphController>();
             ownColliders = GetComponentsInChildren<Collider>(true);
             if (viewCamera == null) viewCamera = Camera.main;
             normal = transform.up;
@@ -273,6 +282,18 @@ namespace StationInvaders.Locomotion
                 }
             }
 
+            // Low-overhead clearance check (e.g. 3.8 cm IVA floor handrail: blocks 6 cm rest glue, allows 2 cm flattened glue).
+            float bodyHeight = morph != null ? morph.CurrentHeight : (bodyRadius * 2f);
+            float crownOffset = Mathf.Max(0.005f, bodyHeight - rideHeight);
+            RaycastHit lowOverhead;
+            if (Physics.Raycast(centre + normal * crownOffset, dir, out lowOverhead, dist + bodyRadius * 0.65f, surfaceMask, QueryTriggerInteraction.Ignore)
+                && lowOverhead.collider != null && !IsOwn(lowOverhead.collider))
+            {
+                crawlVelocity = Vector3.zero;
+                LastEvent = "blocked-low-clearance";
+                return;
+            }
+
             transform.position = centre + step;
 
             if (!StickToSurface(false))
@@ -352,6 +373,25 @@ namespace StationInvaders.Locomotion
             ThrowCount++;
             LastThrowSpeed = speed;
             LastEvent = "throw";
+            Launched?.Invoke(dir, speed);
+        }
+
+        /// <summary>
+        /// Lone Echo grab-and-push launch from a handrail (e.g. H21) or station surface.
+        /// Respects VR comfort speed limits and feeds into the zero-bounce viscoelastic landing.
+        /// </summary>
+        public void LaunchFromGrab(Vector3 worldVelocity, Vector3 surfaceNormalOverride)
+        {
+            float speed = worldVelocity.magnitude;
+            if (speed < 0.05f) return;
+            Vector3 dir = worldVelocity / speed;
+            Vector3 pushNormal = surfaceNormalOverride.sqrMagnitude > 1e-4f ? surfaceNormalOverride.normalized : normal;
+            transform.position += pushNormal * 0.012f;
+            BeginFlight(dir * speed);
+            ThrowCount++;
+            LastThrowSpeed = speed;
+            LastEvent = "grab-launch";
+            Launched?.Invoke(dir, speed);
         }
 
         void BeginFlight(Vector3 v)
@@ -410,9 +450,12 @@ namespace StationInvaders.Locomotion
             State = GlueLocomotionState.Reattaching;
             reattachTimer = 0f;
             reattachFrom = bodyRotation;
+            float normalImpact = Mathf.Abs(Vector3.Dot(incoming, normal));
+            LastLandingImpactSpeed = normalImpact;
             AttachCount++;
             LastAttachNormal = normal;
             LastEvent = "attach";
+            Landed?.Invoke(surfacePoint, normal, normalImpact);
         }
 
         void UpdateReattaching(GlueLocomotionInput.Intent it, float dt)

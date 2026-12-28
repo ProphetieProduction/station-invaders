@@ -4,6 +4,9 @@
 
 # Station Invaders — Unity 6 + 3D sources + Android build artifacts
 
+# Local sync snapshots, outside the versioned Unity sources.
+/_backup-sync-????-??-??/
+
 # ---- Unity generated folders ----
 /[Ll]ibrary/
 /[Tt]emp/
@@ -134,6 +137,8 @@ Unity/.utmp/
 !Unity/**/*.playable
 !Unity/**/*.preset
 !Unity/**/*.signal
+!Unity/Assets/Resources/StationFittings/*.stationpbr
+!Unity/Assets/Resources/StationFittings/*.bytes
 !Unity/**/*.ttf
 !Unity/**/*.otf
 !Unity/**/*.wav
@@ -153,3 +158,17 @@ Unity/**/*.csproj
 Unity/**/*.sln
 Unity/**/*.slnx
 Unity/.vsconfig
+
+# Inputs read directly by the Unity builders and importers.
+!/LevelDesign/tableau-*/greybox/pieces/*.obj
+!/LevelDesign/tableau-*/greybox/pieces/*.mtl
+!/Unity/Assets/Models/**/*.blend
+
+# ScenePreviewCapture writes disposable review frames here. Keep authored art visible.
+/Unity/Captures/*.png
+
+!/QA/station-art.cjs
+!/QA/station-comparison.cjs
+!/LevelDesign/Terminus/deck-finish.cjs
+!/LevelDesign/Terminus/DeckEnamel.glb
+!/LevelDesign/Terminus/DeckEnamel.json

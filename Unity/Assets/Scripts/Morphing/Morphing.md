@@ -1,6 +1,6 @@
 # Morphing — Vessie de flottaison, changement de forme et sursaut devant le reflet
 
-*Station Invaders*
+*Station Invaders · PICO Space Program · tâche T-000818 (morceau pico:sys-vessie-morphing)*
 *Source de conception : `Docs/station-invaders-level-design.md` v3, §9.2, §9.3, §9.4 et §11 (fait foi), `Docs/BRIEF.md`, `Docs/station-invaders-astra-blender-prompt.md` (surfaces `SM_REFL_RF1`…`RF5`), ref-04 (forme et matière de la glue), ref-06 (glue taille œuf et gag du reflet), ref-07 (baie sur Vénus).*
 
 ## Principe

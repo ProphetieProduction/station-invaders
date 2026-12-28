@@ -1,4 +1,4 @@
-﻿"""Render controls. All staging objects live outside export collections."""
+"""Render controls. All staging objects live outside export collections."""
 from .kit import *
 from . import routes
 
@@ -7,7 +7,7 @@ shots = [
     ("living-corner",(-8.364,-3.535,1.735),(-9.635,-5.787,1.51),25),
     ("glue-egg-scale",(-9.722,-5.12,.94),(-9.623,-5.556,.949),37),
     ("sample-airlock",(-6.796,1.471,2.44),(-11.774,-.408,1.652),25),
-    ("r12-cleaner",(-5.556,.744,9.431),(-7.631,1.681,8.957),27),
+    ("r12-cleanerbot",(-5.556,.744,9.431),(-7.631,1.681,8.957),27),
     ("section",(0,37,7.03),(0,0,6),-26.7),
     ("top",(0,0,37),(0,0,0),-27.3),
     ("upper-garden",(.784,2.1,5.794),(5.097,-4.959,2.461),19),
@@ -78,7 +78,7 @@ def init(scene):
         ob.empty_display_type = 'CUBE'
         ob.empty_display_size = size/2
         ob.scale = (.31,.22,1) if name=="Human" else (1,1,1)
-    robot = bpy.data.objects["Prop_CleanerBot_PoseNef"]
+    robot = bpy.data.objects["Prop_CleanerBot"]
     for name,pos in (("Wall",(3,-6.918,3.617)),("Floor",(-6.608,-1.412,0))):
         ob = place(REF,"REF_Sweeper_"+name,robot.data,pos)
         if name=="Wall":

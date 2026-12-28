@@ -1,7 +1,7 @@
 # Station Invaders — Méthode de level design modulaire fondée sur la recherche
 
-*Station Invaders · Prophétie Production · dossier de référence, 22 décembre 2026*
-*Rédigé en réponse au retour de Steve du 22 décembre 2026 : « Level design égale recherche en profondeur. Un vrai travail de fond. »*
+*PICO Space Program · Prophétie Production · dossier de référence, 22 décembre 2026*
+*Préparé pour Arthur (chargé de projet) en réponse au retour de Steve du 22 décembre 2026 : « Level design égale recherche en profondeur. Un vrai travail de fond. »*
 
 > Portée : comment passer d'une nef générée d'un seul bloc (avec des « perchoirs déjà placés ») à une station **basée sur de vraies architectures**, dessinée en **blueprints cotés**, puis **assemblée pièce par pièce** avec un kit modulaire. Le document s'appuie sur le level design v3 (`station-invaders-level-design.md`) sans le contredire : même nef 24 × 14 × 12 m, 6 travées de 4 m, 3 hauteurs, glue ~6 cm, Vénus, palette v3, budget PICO v3.
 
@@ -24,7 +24,7 @@
 
 ## 1. Phase 1 — Recherche : les vraies architectures retenues
 
-Règle : les références servent à **mesurer et comprendre la logique technique**. Aucun logo, nom d'agence ou de société réelle n'apparaît dans le jeu (règle stricte PICO : zéro marque tierce). Dans le jeu, tout porte les noms de l'univers (Terminus, Halden Instruments, Bromo, Talla).
+Règle : les références servent à **mesurer et comprendre la logique technique**. Aucun logo, nom d'agence ou de société réelle n'apparaît dans le jeu (règle stricte PICO : zéro marque tierce). Dans le jeu, tout porte les noms de l'univers (Meridian, Halden Instruments, Bromo, Talla).
 
 ### 1.1 Tableau des cotes réelles vérifiées
 
@@ -154,7 +154,7 @@ Proposition de nommage : `SM_SI_<Couche>_<Famille>_<Taille>_<Variante>`, par exe
 |---|---|---|---|
 | **1 · Structural** | coque, travées, planchers-grilles, voûte, cadre de baie, sas | 1 m / 4 m | segment de coque 4 m, plancher-grille 1 × 1 m, anneau de travée, cadre de baie |
 | **2 · Architectural** | garde-corps, cloisons, racks, poignées IVA, panneaux muraux, gaines, chemins de câbles, portes, hublots | 25 cm | rack Bromo 2 × 1 × 0,86 m, garde-corps 1 m, poignée IVA 14–50 cm, panneau matelassé, panneau bois plaqué |
-| **3 · Set dressing & storytelling** | objets de vie : tasses, carnets, sangles, velcro, plantes en bocal, mini-serres, photos stylisées, outils, linge, taches, autocollants Terminus/Halden (sans marque réelle) | libre, aimanté aux sockets de dressing | tasse à couvercle 12 cm, plante en bocal, carnet, sangle |
+| **3 · Set dressing & storytelling** | objets de vie : tasses, carnets, sangles, velcro, plantes en bocal, mini-serres, photos stylisées, outils, linge, taches, autocollants Meridian/Halden (sans marque réelle) | libre, aimanté aux sockets de dressing | tasse à couvercle 12 cm, plante en bocal, carnet, sangle |
 
 La couche 3 porte **le charme et l'histoire** : qui vit ici, ce qu'il a laissé, ce qu'il a réparé. C'est elle qui rend un lieu « habité » comme dans *Grounded*, et c'est elle qui manque le plus à une nef générée d'un bloc.
 
@@ -221,7 +221,7 @@ Steve : « les personnages sont pas au niveau ». Pistes, à articuler avec Gene
 **A. Pipeline « blueprint d'abord »**
 1. Recherche sourcée par zone (section 1) → planche de références.
 2. Blueprint coté de la zone (section 2.1) + `level.blueprint.json` (section 2.2).
-3. Validation du blueprint (cotes, micro-passages, boucles, refuges, lignes de lancer) **avant** toute modélisation.
+3. Validation du blueprint par Arthur (cotes, micro-passages, boucles, refuges, lignes de lancer) **avant** toute modélisation.
 
 **B. Kit modulaire Blender → Unity**
 - Blender : pièces séparées, une par fichier ou collection, pivot conforme, sockets nommés, UV sur trim sheets, échelle en mètres.
@@ -248,12 +248,12 @@ Contrôles du validateur :
 
 ### 6.2 Temps 2 — Vision studio : « le Genesis du level design »
 
-- Le format `level.blueprint.json`, la bibliothèque de kits et le validateur ne dépendent pas de Station Invaders : ils peuvent devenir un outil commun réutilisable par d'autres projets.
+- Le format `level.blueprint.json`, la bibliothèque de kits et le validateur ne dépendent pas de Station Invaders : ils deviennent un outil commun de Grok Engine, à côté de `Foundation/Genesis`.
 - **Bibliothèque de kits** par univers (stations, lofts, extérieurs martiens…), chaque kit avec sa fiche de recherche et ses cotes.
 - **Un blueprint par niveau**, versionné, relu comme un document de conception.
 - **Validateur configurable** par jeu (taille du joueur, budget plateforme, règles de marques).
 - Règle de production : pas d'assemblage sans blueprint validé ; pas de blueprint sans recherche sourcée.
-- À décider avec Steve (barre technique studio) : moteur cible de l'outil studio (Unity pour PICO, autre pour Genesis).
+- À décider avec Steve et Archi (barre technique studio) : moteur cible de l'outil studio (Unity pour PICO, autre pour Genesis).
 
 ---
 
@@ -268,7 +268,7 @@ Contrôles du validateur :
 
 ## 8. Bug audio : la cloche qui sonne sans arrêt (à traiter à part)
 
-- Constat de Steve pendant un test : une cloche sonne en boucle.
+- Constat de Steve pendant le test de The Sword : une cloche sonne en boucle.
 - Piste à vérifier en premier (hypothèse, non confirmée) : dans les SFX livrés (`pico-audio/SFX/SFX.md`), `SFX_R12_Resonance_Douce.wav` est décrit comme « trois notes cristallines (mi, si, sol) » et prévu « à placer en 3D sur `Prop_R12_Tank` ». Mesure sur la copie de la box : pics spectraux à ≈ 659 Hz et ≈ 988 Hz, soit bien mi et si ; durée 3,6 s, son qui s'éteint. Si ce one-shot est réglé en boucle (`loop`) ou redéclenché par un événement répété, il sonnerait comme une cloche sans fin. `SFX_Glue_Charge_Electrique.wav` finit aussi par un « petit tintement ».
 - Diagnostic proposé : en Play, lister les `AudioSource` actives et leur clip, repérer celles en boucle ; vérifier `loop`, les déclencheurs répétés (`InvokeRepeating`, événements d'animation, timers) et les doublons de sources.
 - Critère de correction : plus aucune cloche en boucle pendant une session complète ; la résonance de R-12, si elle est gardée, reste un appel ponctuel et espacé.
@@ -324,8 +324,8 @@ Contrôles du validateur :
 - « Draw Call Cost Analysis », Meta Horizon Developers — https://developers.meta.com/horizon/documentation/unity/po-draw-call-analysis/
 
 **Documents internes du projet**
-- [`station-invaders-level-design.md`](station-invaders-level-design.md) (v3)
-- [`../Unity/Assets/Audio/SFX.md`](../Unity/Assets/Audio/SFX.md)
+- `/workspace/pico-docs/station-invaders-level-design.md` (v3)
+- `/workspace/pico-audio/SFX.md`
 
 **Non vérifié / limites**
 - La taille des mailles triangulaires de Skylab n'est pas cotée dans les sources lues ; à coter au blueprint à partir de schémas techniques.
@@ -347,7 +347,7 @@ Contrôles du validateur :
 - **Realtime-CSG 2.0** ([Nuklear-Interactive/Realtime-CSG-2.0](https://github.com/Nuklear-Interactive/Realtime-CSG-2.0), MIT) / **Chisel** ([RadicalCSG/com.chisel](https://github.com/RadicalCSG/com.chisel), MIT) : alternatives greybox compatibles Unity 6.3+ (doublon avec ProBuilder).
 - **object-snapper** ([AFreoN/object-snapper](https://github.com/AFreoN/object-snapper), MIT) : collage sur surface simple, sans typage de sockets.
 - **driven-decals** ([Anatta336/driven-decals](https://github.com/Anatta336/driven-decals), MIT) : plan B si les decals projetés URP coûtent trop cher sur PICO.
-- **unity-mcp** ([CoplayDev/unity-mcp](https://github.com/CoplayDev/unity-mcp), MIT) : optionnel (à évaluer), jamais une dépendance obligatoire.
+- **unity-mcp** ([CoplayDev/unity-mcp](https://github.com/CoplayDev/unity-mcp), MIT) : optionnel (à évaluer avec Archi), jamais une dépendance obligatoire.
 
 ### Écartés
 - **TrenchBroom** ([TrenchBroom/TrenchBroom](https://github.com/TrenchBroom/TrenchBroom), GPL-3.0) : outil de brushes, pas un assembleur de kits à sockets ; gardé comme référence d'ergonomie.
@@ -401,7 +401,7 @@ Contrôles du validateur :
 | Étape | Rôle | Exécutant | Outillage local |
 |---|---|---|---|
 | 1. Recherche architecturale & cotes réelles | Synthèse sourcée + planche de références | **Modèle Frontier** | Web/sources locales |
-| 2. Blueprint coté & intention de jeu | Plan 2D, coupes, trajets 6 cm, `level.blueprint.json` | **Modèle Frontier** (validé par Steve) | `blueprint_check`, `blueprint_planche` |
+| 2. Blueprint coté & intention de jeu | Plan 2D, coupes, trajets 6 cm, `level.blueprint.json` | **Modèle Frontier** (validé Steve/Arthur) | `blueprint_check`, `blueprint_planche` |
 | 3. Greybox jouable | Volumes bruts pour tester l'échelle et les lancers | **Tout agent (recette)** | `unity_greybox` |
 | 4. Fiches des pièces du kit | Proportions, silhouette, rôle, sockets | **Modèle Frontier** | Fiches kit + trim sheets |
 | 5. Fabrication des pièces Blender | 1 script/fichier par pièce + `kit.json` | **Tout agent (recette)** | `kit_build` (Blender CLI) |
@@ -412,5 +412,5 @@ Contrôles du validateur :
 | 10. Validation automatique | 6 cm, collisions, budget VR, zéro marque | **Tout agent (recette)** | `unity_validate` |
 | 11. Captures standardisées | Grille de caméras fixes + hauteur 6 cm | **Tout agent (recette)** | `unity_capture` |
 | 12. Critique du charme & arbitrages | Regard artistique, lisibilité, âme du lieu | **Modèle Frontier** + Steve | Captures + build PICO |
-| 13. Conception & entretien des outils | Faire évoluer la chaîne comme `Fabrication` | **Modèle Frontier** | Scripts locaux studio |
-| 14. Corrections après refus | Mesurables = ouvrier ; goût/intention = frontier | **Selon le type** | Boucle fermée de relecture |
+| 13. Conception & entretien des outils | Faire évoluer la chaîne comme `Fabrication` | **Modèle Frontier** (Archi) | Scripts locaux studio |
+| 14. Corrections après refus | Mesurables = ouvrier ; goût/intention = frontier | **Selon le type** | Boucle fermée `taches.db` |

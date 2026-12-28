@@ -1,0 +1,23 @@
+Simulating window focus for the batch keyboard
+CLOUD n=48 touch=False active=True focus=True paused=False t=1,067 clock=0,000 echo=0,000 grip=0,00 entry=False
+CLOUD n=111 touch=False active=True focus=True paused=False t=3,167 clock=0,000 echo=1,000 grip=0,00 entry=False
+CLOUD n=190 touch=False active=True focus=True paused=False t=5,800 clock=0,000 echo=0,000 grip=0,00 entry=False
+CLOUD n=237 touch=False active=True focus=True paused=False t=7,367 clock=0,000 echo=0,000 grip=0,00 entry=False
+CLOUD n=283 touch=False active=True focus=True paused=False t=8,900 clock=0,000 echo=0,000 grip=0,00 entry=False
+CLOUD n=338 touch=False active=True focus=True paused=False t=10,000 clock=0,000 echo=0,000 grip=0,00 entry=False
+CLOUD n=361 touch=False active=True focus=True paused=False t=10,400 clock=0,000 echo=0,000 grip=1,00 entry=False
+CLOUD n=414 touch=False active=True focus=True paused=False t=12,167 clock=0,000 echo=0,000 grip=0,32 entry=False
+CLOUD n=482 touch=True active=True focus=True paused=False t=14,433 clock=0,000 echo=0,000 grip=0,00 entry=False
+CLOUD n=538 touch=True active=True focus=True paused=False t=16,300 clock=0,000 echo=0,000 grip=0,00 entry=False
+CLOUD n=560 touch=True active=True focus=True paused=False t=17,033 clock=0,000 echo=0,000 grip=0,00 entry=False
+CLOUD n=585 touch=True active=True focus=True paused=False t=17,867 clock=0,000 echo=0,000 grip=0,00 entry=False
+CLOUD n=626 touch=True active=True focus=True paused=False t=19,233 clock=0,000 echo=0,000 grip=0,00 entry=False
+CLOUD n=669 touch=True active=True focus=True paused=False t=20,667 clock=0,000 echo=0,000 grip=0,00 entry=False
+CLOUD n=705 touch=True active=True focus=True paused=False t=21,867 clock=0,000 echo=0,000 grip=0,00 entry=False
+CLOUD n=728 touch=True active=True focus=True paused=False t=22,633 clock=0,000 echo=0,000 grip=0,00 entry=False
+CLOUD n=737 touch=True active=True focus=True paused=False t=22,933 clock=0,000 echo=0,000 grip=0,00 entry=False
+CLOUD n=749 touch=True active=True focus=True paused=False t=23,333 clock=0,000 echo=0,000 grip=0,00 entry=False
+CLOUD n=762 touch=True active=True focus=True paused=False t=23,767 clock=0,000 echo=0,000 grip=0,00 entry=False
+CLOUD n=768 touch=True active=True focus=True paused=False t=23,967 clock=0,000 echo=0,000 grip=0,00 entry=False
+CLOUD n=822 touch=True active=False focus=True paused=False t=0,000 clock=0,100 echo=0,000 grip=0,00 entry=False
+PASS Cloud passage. Child=True echo=True pause=True hold=True carry=True touch=True release=True clean=True z=15,07 clock=2,00

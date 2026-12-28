@@ -1,6 +1,6 @@
-# Robot nettoyeur magnétique — IA et rondes
+# Robot nettoyeur magnétique — IA et rondes (T-000821)
 
-Station Invaders · scripts dans `Unity/Assets/Scripts/AI/CleanerBot/`.
+Station Invaders · PICO Space Program · scripts dans `Unity/Assets/Scripts/AI/CleanerBot/`.
 Source de conception : `Docs/station-invaders-level-design.md` v3, sections 8, 9.5, 9.6 et 10 (fait foi), `Docs/BRIEF.md`.
 Le robot est un robot nettoyeur générique de la station, sans nom ni logo de marque. Le modèle 3D est une autre tâche : ici un placeholder (disque d'environ 0,45 m, hauteur 0,15 m, brosse avant, aimants dessous, voyant).
 
@@ -12,7 +12,7 @@ Le robot est un robot nettoyeur générique de la station, sans nom ni logo de m
 | `CleanerBotMotor.cs` | Déplacement magnétique sur les surfaces : reste collé à la surface, garde son haut le long de la normale, passe du sol au mur et du mur au sol. Cinématique, quelques raycasts par image. |
 | `CleanerBotGlueTarget.cs` | Vue de la glue pour le robot. Lit `GluePresence` (équipage) et `GlueMorphController` (morphing) s'ils sont présents, sans les modifier. |
 | `CleanerBotPlaceholderVisual.cs` | Placeholder, couleur et clignotement du voyant selon l'état, brosse qui tourne, étiquette d'état (scène de test), bips synthétisés. |
-| `CleanerBotChargeReceiver.cs` | `ChargeReceiver` (chimie) posé sur le robot : une glue chargée qui le touche le court-circuite. |
+| `CleanerBotChargeReceiver.cs` | `ChargeReceiver` (chimie, T-000820) posé sur le robot : une glue chargée qui le touche le court-circuite. |
 | `CleanerBotCheck.cs` | Vérification automatique en mode Play (`-cleanerBotCheck`). |
 | `Editor/CleanerBotTestSceneBuilder.cs` | Construit `Assets/Scenes/CleanerBotTest.unity`. |
 | `Editor/CleanerBotCheckLauncher.cs` | Ouvre la scène de test en Play pour la vérification. |
@@ -40,7 +40,7 @@ Jamais mortel : une prise déclenche seulement `GlueCaught`. Le retour au dernie
 | Paramètre | Valeur | Note |
 |---|---|---|
 | `patrolSpeed` | 0,22 m/s | |
-| `puddleDetectRange` | 2,2 m | Flaques lues seulement par `CoffeePuddleRegistry.FindNearest`. |
+| `puddleDetectRange` | 2,2 m | Flaques lues seulement par `CoffeePuddleRegistry.FindNearest` (T-000820). |
 | `puddleChaseSpeed` | 0,34 m/s | |
 | `puddleSuckSeconds` | 1,4 s | |
 | `glueDetectRange` | 1,1 m | Glue à découvert seulement (`CleanerBotGlueTarget.IsDetectable`). |
