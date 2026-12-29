@@ -6,6 +6,12 @@
 
 At six centimeters wide, crossing a galley is an expedition. Away from living matter, the creature cannot survive long. It follows crew members inside their **mobile biological bubbles**, shelters near plants and greenhouses, and reads humans purely through voice tone, laughter, posture, routines, and gestures — with zero written human dialogue.
 
+## Links
+
+- [Devpost](https://devpost.com/software/station-invaders)
+- [Demo video](https://youtu.be/YdG1eXt3cDc)
+- [Release](https://github.com/ProphetieProduction/station-invaders/releases/tag/v0.1.0-preview)
+
 ## Core pillars
 
 - **Two-handed VR slingshot & soft body:** Plant both grips, pull, aim, release, cling to walls, flatten under doors, or drop into a cup. You can also wrap and carry rigid objects with your own mass.
@@ -54,7 +60,7 @@ station-invaders/
 
 ## Testing
 
-No public APK build is published yet. `Unity/README.md` describes the Unity project setup and emulator commands.
+A public preview APK, [v0.1.0-preview](https://github.com/ProphetieProduction/station-invaders/releases/tag/v0.1.0-preview), is available as a standalone PICO build tested in the PICO OS 6 emulator ([direct download](https://github.com/ProphetieProduction/station-invaders/releases/download/v0.1.0-preview/StationInvaders-Preview.apk)). `Unity/README.md` describes the Unity project setup and emulator commands.
 
 ## Design documents
 
